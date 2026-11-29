@@ -1,0 +1,180 @@
+{
+ "id": "a014",
+ "theme": "自己効力感",
+ "ending": "B",
+ "hud": {
+  "ja": "GET EXCITED",
+  "en": "GET EXCITED"
+ },
+ "caption": {
+  "ja": "本番前のドキドキは「ワクワクしてきた」と言い換える💓 ハーバードの研究で、スピーチも歌もうまくいった方法。保存して緊張する日に思い出して📌 App Storeで「Lock Do it」🔍 #自己効力感 #緊張対策 #心理学 #LockDoit",
+  "en": "Nervous before a big moment? Don't say \"calm down\", say \"I'm excited\" 💓 A Harvard study found it helped people speak and sing better. Save this for your next big day 📌 Search \"Lock Do it\" on the App Store 🔍 #confidence #anxietytips #psychology #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "think",
+    "to": "slump",
+    "cloud": "どうしよう…",
+    "cloud_en": "What if I mess up?"
+   },
+   "ja": {
+    "text": "本番の前、心臓がドキドキ。\n「自分には無理かも」と思ってしまう。",
+    "hl": "無理かも"
+   },
+   "en": {
+    "text": "Heart racing before you go on?\nYou think: \"I can't do this.\"",
+    "hl": "I can't do this"
+   }
+  },
+  {
+   "scene": "split",
+   "args": {
+    "left": "不安",
+    "right": "ワクワク",
+    "left_en": "NERVOUS",
+    "right_en": "EXCITED",
+    "left_pose": "stand",
+    "right_pose": "cheer"
+   },
+   "ja": {
+    "text": "でもそのドキドキ、\n体の中では「ワクワク」とほぼ同じ。",
+    "hl": "ワクワク"
+   },
+   "en": {
+    "text": "But nerves and excitement\nfeel almost the same in your body.",
+    "hl": "excitement"
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "体のサイン",
+    "big_en": "BODY SIGNALS",
+    "sub": "ALBERT BANDURA"
+   },
+   "ja": {
+    "text": "Albert Banduraによると、\n体の感じ方で「できる」感覚は変わる。",
+    "hl": "「できる」感覚",
+    "say": "バンデューラによると、体の感じ方で、できる感覚は変わる。"
+   },
+   "en": {
+    "text": "Albert Bandura said how you read\nyour body shapes your confidence.",
+    "hl": "shapes your confidence"
+   }
+  },
+  {
+   "scene": "clock",
+   "args": {
+    "spin": 2,
+    "label": "ONE PHRASE"
+   },
+   "ja": {
+    "text": "ハーバードのAlison Wood Brooksが、\n話す前の「ひと言」を比べた。",
+    "hl": "ひと言",
+    "say": "ハーバードの研究で、話す前のひと言を比べた。"
+   },
+   "en": {
+    "text": "Alison Wood Brooks at Harvard\ntested one phrase before a speech.",
+    "hl": "one phrase"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "落ち着こう",
+     "不安だ",
+     "ワクワクしてる"
+    ],
+    "items_en": [
+     "I'm calm",
+     "I'm anxious",
+     "I'm excited"
+    ],
+    "tick": false
+   },
+   "ja": {
+    "text": "「落ち着こう」と言った人より、\n「ワクワクしてる」と言った人のほうが",
+    "hl": "ワクワクしてる"
+   },
+   "en": {
+    "text": "People who said \"I'm excited\"\ninstead of \"I'm calm\"...",
+    "hl": "I'm excited"
+   }
+  },
+  {
+   "scene": "bars",
+   "args": {
+    "values": [
+     3,
+     5,
+     8
+    ],
+    "labels": [
+     "不安",
+     "落ち着く",
+     "ワクワク"
+    ],
+    "labels_en": [
+     "ANXIOUS",
+     "CALM",
+     "EXCITED"
+    ],
+    "hl": 2
+   },
+   "ja": {
+    "text": "自信がありそうに見え、話も伝わった。\n歌の実験でも、点数が上がった。",
+    "hl": "点数が上がった"
+   },
+   "en": {
+    "text": "came across more confident.\nKaraoke scores went up, too.",
+    "hl": "more confident"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "cheer",
+    "cloud": "ワクワクしてきた！",
+    "cloud_en": "I'm excited!"
+   },
+   "ja": {
+    "text": "緊張したら、\n「ワクワクしてきた」と口に出す。",
+    "hl": "ワクワクしてきた"
+   },
+   "en": {
+    "text": "Nervous? Don't fight it.\nSay out loud: \"I'm excited.\"",
+    "hl": "I'm excited"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホを開くと、人と比べて、\nまた不安が戻ってくる。",
+    "hl": "不安が戻ってくる"
+   },
+   "en": {
+    "text": "But one scroll of comparison\nand the fear comes right back.",
+    "hl": "fear comes right back"
+   }
+  },
+  {
+   "scene": "stairs",
+   "args": {
+    "steps": 5
+   },
+   "ja": {
+    "text": "ドキドキは、挑戦している証拠。\nその一歩が「自分はできる」を育てる。",
+    "hl": "挑戦している証拠"
+   },
+   "en": {
+    "text": "Nerves mean you're trying.\nEach try builds \"I can do it.\"",
+    "hl": "I can do it"
+   }
+  }
+ ]
+}

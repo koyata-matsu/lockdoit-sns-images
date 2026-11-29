@@ -1,0 +1,161 @@
+{
+ "id": "a015",
+ "theme": "行動・先延ばし",
+ "ending": "C",
+ "hud": {
+  "ja": "POMODORO",
+  "en": "POMODORO"
+ },
+ "caption": {
+  "ja": "「3時間がんばる」より「25分だけ」🍅 ポモドーロ・テクニックで先延ばしをやめる。保存して今日やってみて📌 App Storeで「Lock Do it」🔍 #ポモドーロ #勉強法 #集中力 #先延ばし #LockDoit",
+  "en": "Can't start a 3-hour task? Try 25 minutes 🍅 The Pomodoro Technique: focus 25, rest 5, repeat. Save this and try it today 📌 Search \"Lock Do it\" on the App Store 🔍 #pomodoro #studytips #focus #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "clock",
+   "args": {
+    "spin": 5,
+    "label": "3 HOURS LATER"
+   },
+   "ja": {
+    "text": "「今日は3時間がんばる」と決めたのに、\n結局ほとんど手がつかなかった。",
+    "hl": "手がつかなかった",
+    "say": "今日はさんじかんがんばる、と決めたのに、結局ほとんど手がつかなかった。"
+   },
+   "en": {
+    "text": "\"I'll study for 3 hours today.\"\nThen you barely started.",
+    "hl": "barely started"
+   }
+  },
+  {
+   "scene": "boulder",
+   "args": {
+    "split": false,
+    "label": "3 HOURS"
+   },
+   "ja": {
+    "text": "長すぎる時間は、大きな岩みたいに\n重く見えて、始める気が出ない。",
+    "hl": "重く見えて"
+   },
+   "en": {
+    "text": "A long block of time feels\nlike a boulder. Too heavy to start.",
+    "hl": "Too heavy to start"
+   }
+  },
+  {
+   "scene": "book",
+   "args": {
+    "title": "The Pomodoro Technique",
+    "author": "Francesco Cirillo"
+   },
+   "ja": {
+    "text": "Francesco Cirilloが大学生のときに\n考えた「ポモドーロ・テクニック」。",
+    "hl": "ポモドーロ・テクニック",
+    "say": "フランチェスコ・シリロが大学生のときに考えた、ポモドーロ・テクニック。"
+   },
+   "en": {
+    "text": "As a student, Francesco Cirillo\ncreated the Pomodoro Technique.",
+    "hl": "Pomodoro Technique"
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "25分",
+    "big_en": "25 MIN",
+    "sub": "FOCUS → 5 MIN BREAK"
+   },
+   "ja": {
+    "text": "やり方はかんたん。\n25分だけ集中して、5分休む。",
+    "hl": "25分だけ",
+    "say": "やり方はかんたん。にじゅうごふんだけ集中して、ごふん休む。"
+   },
+   "en": {
+    "text": "It's simple: focus for 25 minutes,\nthen take a 5-minute break.",
+    "hl": "25 minutes"
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {
+    "label": "POMODORO = TOMATO"
+   },
+   "ja": {
+    "text": "名前はイタリア語で「トマト」。\nトマト型のキッチンタイマーから。",
+    "hl": "トマト型"
+   },
+   "en": {
+    "text": "\"Pomodoro\" is Italian for tomato,\nafter his tomato kitchen timer.",
+    "hl": "tomato kitchen timer"
+   }
+  },
+  {
+   "scene": "stairs",
+   "args": {
+    "steps": 4,
+    "label": "4 ROUNDS"
+   },
+   "ja": {
+    "text": "これを4回くり返したら、\n15〜30分、長めに休む。",
+    "hl": "長めに休む",
+    "say": "これをよんかいくり返したら、じゅうごふんから、さんじゅっぷん、長めに休む。"
+   },
+   "en": {
+    "text": "After four rounds,\ntake a longer 15-30 minute break.",
+    "hl": "longer"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "タイマー25分",
+     "1つのことだけ",
+     "終わったら休む"
+    ],
+    "items_en": [
+     "25-min timer",
+     "One thing only",
+     "Then rest"
+    ]
+   },
+   "ja": {
+    "text": "「3時間」じゃなく「25分だけ」なら、\n今すぐ始められる。",
+    "hl": "今すぐ始められる",
+    "say": "さんじかん、じゃなく、にじゅうごふんだけ、なら、今すぐ始められる。"
+   },
+   "en": {
+    "text": "Not \"3 hours.\" Just \"25 minutes.\"\nYou can start that right now.",
+    "hl": "start that right now"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でも休けいのつもりでスマホを開くと、\n5分のはずが30分に。",
+    "hl": "30分に",
+    "say": "でも休けいのつもりでスマホを開くと、ごふんのはずが、さんじゅっぷんに。"
+   },
+   "en": {
+    "text": "But grab your phone on a break,\nand 5 minutes turns into 30.",
+    "hl": "turns into 30"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "sit",
+    "to": "cheer"
+   },
+   "ja": {
+    "text": "やる時間と休む時間を、先に決める。\nそれだけで、始めるのがラクになる。",
+    "hl": "始めるのがラク"
+   },
+   "en": {
+    "text": "Set work time and rest time first.\nStarting gets so much easier.",
+    "hl": "so much easier"
+   }
+  }
+ ]
+}
