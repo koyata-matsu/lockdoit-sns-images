@@ -1,0 +1,165 @@
+{
+ "id": "a016",
+ "theme": "本の内容",
+ "ending": "A",
+ "hud": {
+  "ja": "HABIT LOOP",
+  "en": "HABIT LOOP"
+ },
+ "caption": {
+  "ja": "やめたい習慣は「やめる」より「入れかえる」🔁 『The Power of Habit』の習慣のループ。保存して今日から試してみて📌 App Storeで「Lock Do it」🔍 #習慣化 #読書 #スマホ依存 #自己啓発 #LockDoit",
+  "en": "Don't just quit a bad habit. Replace it 🔁 The habit loop from The Power of Habit by Charles Duhigg. Save this for later 📌 Search \"Lock Do it\" on the App Store 🔍 #habits #booktok #selfimprovement #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "phone",
+    "cloud": "またやってる…",
+    "cloud_en": "Not again..."
+   },
+   "ja": {
+    "text": "「もうやめよう」と思っても、\n気づいたらまたスマホを開いてる。",
+    "hl": "気づいたら"
+   },
+   "en": {
+    "text": "You swear you'll stop.\nThen you're scrolling again.",
+    "hl": "scrolling again"
+   }
+  },
+  {
+   "scene": "book",
+   "args": {
+    "title": "The Power of Habit",
+    "author": "Charles Duhigg"
+   },
+   "ja": {
+    "text": "Charles Duhiggの本\n『The Power of Habit』によると、",
+    "hl": "The Power of Habit",
+    "say": "チャールズ・デュヒッグの本、パワー・オブ・ハビットによると、"
+   },
+   "en": {
+    "text": "In The Power of Habit,\nCharles Duhigg explains why.",
+    "hl": "The Power of Habit"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "きっかけ",
+     "行動",
+     "ごほうび"
+    ],
+    "items_en": [
+     "Cue",
+     "Routine",
+     "Reward"
+    ]
+   },
+   "ja": {
+    "text": "習慣は「きっかけ→行動→ごほうび」\nの3つがぐるぐる回る輪っか。",
+    "hl": "きっかけ→行動→ごほうび",
+    "say": "習慣は、きっかけ、行動、ごほうび、のみっつが、ぐるぐる回る輪っか。"
+   },
+   "en": {
+    "text": "Every habit is a loop:\ncue → routine → reward.",
+    "hl": "cue → routine → reward",
+    "say": "Every habit is a loop: cue, routine, reward."
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "スマホなら、ヒマ→開く→新しい情報。\nこれが毎日何度も回ってる。",
+    "hl": "毎日何度も",
+    "say": "スマホなら、ヒマ、開く、新しい情報。これが毎日なんども回ってる。"
+   },
+   "en": {
+    "text": "Bored → open app → something new.\nThat loop runs all day.",
+    "hl": "all day",
+    "say": "Bored, open the app, something new. That loop runs all day."
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {
+    "label": "GOLDEN RULE"
+   },
+   "ja": {
+    "text": "コツは、きっかけとごほうびは\nそのまま、行動だけ入れかえること。",
+    "hl": "行動だけ入れかえる"
+   },
+   "en": {
+    "text": "The key: keep the cue and reward.\nJust swap the routine.",
+    "hl": "swap the routine"
+   }
+  },
+  {
+   "scene": "split",
+   "args": {
+    "left": "ヒマ→スマホ",
+    "right": "ヒマ→本を1ページ",
+    "left_en": "Bored → phone",
+    "right_en": "Bored → 1 page",
+    "left_pose": "slump",
+    "right_pose": "cheer"
+   },
+   "ja": {
+    "text": "たとえば、ヒマになったら\nスマホじゃなく、本を1ページ。",
+    "hl": "本を1ページ",
+    "say": "たとえば、ヒマになったら、スマホじゃなく、本をいちページ。"
+   },
+   "en": {
+    "text": "Bored? Instead of your phone,\nread one page.",
+    "hl": "read one page"
+   }
+  },
+  {
+   "scene": "target",
+   "args": {
+    "label": "REAL REWARD"
+   },
+   "ja": {
+    "text": "自分が本当にほしいのは何か考える。\n息ぬき？だれかとのつながり？",
+    "hl": "本当にほしい"
+   },
+   "en": {
+    "text": "Ask what you really crave.\nA break? Connection?",
+    "hl": "really crave"
+   }
+  },
+  {
+   "scene": "chain",
+   "args": {
+    "n": 10,
+    "miss": 7,
+    "label": "OLD LOOP"
+   },
+   "ja": {
+    "text": "でもスマホを開いた瞬間、\n通知で元の輪っかに逆もどり。",
+    "hl": "逆もどり"
+   },
+   "en": {
+    "text": "But open your phone once,\nand you're back in the old loop.",
+    "hl": "back in the old loop"
+   }
+  },
+  {
+   "scene": "stairs",
+   "args": {
+    "steps": 5,
+    "label": "NEW LOOP"
+   },
+   "ja": {
+    "text": "やめるより、入れかえる。\nそれが習慣を変える近道。",
+    "hl": "入れかえる"
+   },
+   "en": {
+    "text": "Don't just quit. Replace.\nThat's how habits change.",
+    "hl": "Replace."
+   }
+  }
+ ]
+}

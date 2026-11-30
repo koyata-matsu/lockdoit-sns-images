@@ -270,6 +270,42 @@
     "slot": null
    },
    "created": "2026-11-29"
+  },
+  {
+   "id": "a016",
+   "theme": "本の内容",
+   "title_ja": "『The Power of Habit』習慣は「やめる」より「入れかえる」",
+   "title_en": "The Power of Habit: don't quit a habit, replace it",
+   "ending": "A",
+   "ja": {
+    "file": "videos/auto/out/a016_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a016_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-11-30"
+  },
+  {
+   "id": "a017",
+   "theme": "自己啓発",
+   "title_ja": "完璧より、まず終わらせる（60点で一度仕上げる）",
+   "title_en": "Done is better than perfect",
+   "ending": "B",
+   "ja": {
+    "file": "videos/auto/out/a017_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a017_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-11-30"
   }
  ]
 }

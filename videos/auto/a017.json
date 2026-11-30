@@ -1,0 +1,164 @@
+{
+ "id": "a017",
+ "theme": "自己啓発",
+ "ending": "B",
+ "hud": {
+  "ja": "DONE > PERFECT",
+  "en": "DONE > PERFECT"
+ },
+ "caption": {
+  "ja": "「完璧にしてから」で止まってない？✅ 完璧より、まず終わらせる。60点で一度仕上げるコツ。保存して今日やってみて📌 App Storeで「Lock Do it」🔍 #完璧主義 #自己啓発 #習慣化 #勉強法 #LockDoit",
+  "en": "Stuck waiting for perfect? ✅ Done is better than perfect: finish a 60% version, then improve it. Save this for later 📌 Search \"Lock Do it\" on the App Store 🔍 #perfectionism #productivity #selfimprovement #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "think",
+    "cloud": "まだ完璧じゃない…",
+    "cloud_en": "Not perfect yet..."
+   },
+   "ja": {
+    "text": "「もっと良くしてから」と思って、\n結局ずっと手をつけられないまま。",
+    "hl": "ずっと手をつけられない"
+   },
+   "en": {
+    "text": "\"I'll do it when it's perfect.\"\nAnd it never gets done.",
+    "hl": "never gets done"
+   }
+  },
+  {
+   "scene": "boulder",
+   "args": {
+    "split": false,
+    "label": "PERFECT"
+   },
+   "ja": {
+    "text": "完璧をめざすほど、仕上げに時間が\nかかって、始めるのも重くなる。",
+    "hl": "始めるのも重くなる"
+   },
+   "en": {
+    "text": "Chasing perfect makes everything\nslower, and harder to start.",
+    "hl": "harder to start"
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "DONE",
+    "sub": "IS BETTER THAN PERFECT"
+   },
+   "ja": {
+    "text": "Facebookのオフィスに貼られた言葉、\n「完璧より、まず終わらせろ」。",
+    "hl": "まず終わらせろ",
+    "say": "フェイスブックのオフィスに貼られた言葉、完璧より、まず終わらせろ。"
+   },
+   "en": {
+    "text": "Facebook's office had a poster:\n\"Done is better than perfect.\"",
+    "hl": "Done is better than perfect."
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {
+    "label": "FEEDBACK"
+   },
+   "ja": {
+    "text": "終わらせてみるから、どこを直せば\nいいか、はじめてわかる。",
+    "hl": "はじめてわかる"
+   },
+   "en": {
+    "text": "Only after you finish do you see\nwhat really needs fixing.",
+    "hl": "what really needs fixing"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "60点で終わらせる",
+     "時間を決める",
+     "あとで直す"
+    ],
+    "items_en": [
+     "Finish at 60%",
+     "Set a time limit",
+     "Polish later"
+    ]
+   },
+   "ja": {
+    "text": "まず60点で、一度終わらせる。\n時間を決めて、直すのはあとから。",
+    "hl": "60点",
+    "say": "まず、ろくじってんで、一度終わらせる。時間を決めて、直すのはあとから。"
+   },
+   "en": {
+    "text": "Finish a 60% version first.\nSet a time limit. Polish later.",
+    "hl": "60% version",
+    "say": "Finish a sixty percent version first. Set a time limit. Polish later."
+   }
+  },
+  {
+   "scene": "split",
+   "args": {
+    "left": "100点まで待つ",
+    "right": "60点で出して直す",
+    "left_en": "Wait for 100%",
+    "right_en": "60%, then fix",
+    "left_pose": "slump",
+    "right_pose": "cheer"
+   },
+   "ja": {
+    "text": "1回で完璧をねらうより、\n何回も直すほうが、良いものになる。",
+    "hl": "何回も直す"
+   },
+   "en": {
+    "text": "Fixing it again and again\nbeats one \"perfect\" try.",
+    "hl": "again and again"
+   }
+  },
+  {
+   "scene": "clock",
+   "args": {
+    "spin": 3,
+    "label": "30 MIN"
+   },
+   "ja": {
+    "text": "勉強も部屋の片づけも、\n「30分でここまで」と区切ってみる。",
+    "hl": "30分でここまで",
+    "say": "勉強も部屋の片づけも、さんじゅっぷんでここまで、と区切ってみる。"
+   },
+   "en": {
+    "text": "Studying, cleaning, anything:\n\"30 minutes, then I'm done.\"",
+    "hl": "30 minutes"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でも迷ってるあいだにスマホを開くと、\nその日はもう終わらない。",
+    "hl": "もう終わらない"
+   },
+   "en": {
+    "text": "But reach for your phone mid-task,\nand nothing gets done.",
+    "hl": "nothing gets done"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "cheer",
+    "hero": true
+   },
+   "ja": {
+    "text": "完璧じゃなくていい。\n終わらせた人が、前に進める。",
+    "hl": "終わらせた人"
+   },
+   "en": {
+    "text": "It doesn't have to be perfect.\nFinished moves you forward.",
+    "hl": "Finished"
+   }
+  }
+ ]
+}
