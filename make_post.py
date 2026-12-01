@@ -8,6 +8,8 @@
                  "slides": ["1枚目 / 改行", ...], "caption": "説明文"}
   No.101以降は post.json のかわりに番号だけでもOK:
   python3 make_post.py 107      ← data/posts_extra.json から読む
+  英語版（TikTok @sequiylas71 用）:
+  python3 make_post.py en107    ← data/posts_en.json から読む → posts/EN107/
 
 できあがり: posts/No030/1.jpg 2.jpg ... と caption.txt
 画像のURL: https://raw.githubusercontent.com/koyata-matsu/lockdoit-sns-images/main/posts/No030/1.jpg
@@ -25,7 +27,7 @@ REPO_RAW = "https://raw.githubusercontent.com/koyata-matsu/lockdoit-sns-images/m
 
 
 def photo_dir(post):
-    text = " ".join(post.get("slides", [])[:1]) + " " + post.get("account", "") + " " + post.get("theme", "")
+    text = " ".join(post.get("slides", [])[:1]) + " " + post.get("account", "") + " " + post.get("theme", "") + " " + post.get("theme_ja", "")
     if any(k in text for k in ("瞑想", "呼吸", "マインドフル")):
         return "meditation"
     if any(k in text for k in ("勉強", "受験", "テスト", "資格", "復習")):
@@ -46,7 +48,7 @@ def pick_photo(post):
     d = photo_dir(post)
     files = sorted(p.relative_to(ASSETS).as_posix() for p in (ASSETS / "photos" / d).glob("*.jpg"))
     used = json.loads(USED.read_text()) if USED.exists() else {}
-    key = f"No{post['no']}"
+    key = f"EN{post['no']}" if post.get("lang") == "en" else f"No{post['no']}"
     if key in used and used[key] in files:  # 作り直しのときは同じ写真
         return used[key]
     counts = {f: 0 for f in files}
@@ -61,6 +63,12 @@ def pick_photo(post):
 
 
 def load(arg):
+    if arg.lower().startswith("en") and arg[2:].isdigit():
+        en = json.loads((HERE / "data" / "posts_en.json").read_text(encoding="utf-8"))
+        for p in en["posts"]:
+            if p["no"] == int(arg[2:]):
+                return {**p, "lang": "en"}
+        sys.exit(f"EN{arg[2:]} は posts_en.json に無い")
     if arg.isdigit():
         extra = json.loads((HERE / "data" / "posts_extra.json").read_text(encoding="utf-8"))
         for p in extra["posts"]:
@@ -82,9 +90,12 @@ def apply_override(post):
 
 
 def main():
-    post = apply_override(load(sys.argv[1]))
+    post = load(sys.argv[1])
+    if post.get("lang") != "en":  # 日本語の手直しを英語版に混ぜない
+        post = apply_override(post)
     post["photo"] = pick_photo(post)
-    out = HERE / "posts" / f"No{int(post['no']):03d}"
+    prefix = "EN" if post.get("lang") == "en" else "No"
+    out = HERE / "posts" / f"{prefix}{int(post['no']):03d}"
     for old in out.glob("*.jpg"):
         old.unlink()
     files = render(post, out, ASSETS)
