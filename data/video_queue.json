@@ -171,13 +171,15 @@
    "ending": "A",
    "ja": {
     "file": "videos/auto/out/a010_ja.mp4",
-    "status": "review",
-    "slot": null
+    "status": "ok",
+    "slot": null,
+    "approved": "2026-12-01"
    },
    "en": {
     "file": "videos/auto/out/a010_en.mp4",
-    "status": "review",
-    "slot": null
+    "status": "ok",
+    "slot": null,
+    "approved": "2026-12-01"
    },
    "created": "2026-11-27"
   },
@@ -189,13 +191,15 @@
    "ending": "B",
    "ja": {
     "file": "videos/auto/out/a011_ja.mp4",
-    "status": "review",
-    "slot": null
+    "status": "ok",
+    "slot": null,
+    "approved": "2026-12-01"
    },
    "en": {
     "file": "videos/auto/out/a011_en.mp4",
-    "status": "review",
-    "slot": null
+    "status": "ok",
+    "slot": null,
+    "approved": "2026-12-01"
    },
    "created": "2026-11-27"
   },
@@ -243,13 +247,15 @@
    "ending": "B",
    "ja": {
     "file": "videos/auto/out/a014_ja.mp4",
-    "status": "review",
-    "slot": null
+    "status": "ok",
+    "slot": null,
+    "approved": "2026-12-01"
    },
    "en": {
     "file": "videos/auto/out/a014_en.mp4",
-    "status": "review",
-    "slot": null
+    "status": "ok",
+    "slot": null,
+    "approved": "2026-12-01"
    },
    "created": "2026-11-29"
   },
@@ -261,13 +267,15 @@
    "ending": "C",
    "ja": {
     "file": "videos/auto/out/a015_ja.mp4",
-    "status": "review",
-    "slot": null
+    "status": "ok",
+    "slot": null,
+    "approved": "2026-12-01"
    },
    "en": {
     "file": "videos/auto/out/a015_en.mp4",
-    "status": "review",
-    "slot": null
+    "status": "ok",
+    "slot": null,
+    "approved": "2026-12-01"
    },
    "created": "2026-11-29"
   },
@@ -279,13 +287,15 @@
    "ending": "A",
    "ja": {
     "file": "videos/auto/out/a016_ja.mp4",
-    "status": "review",
-    "slot": null
+    "status": "ok",
+    "slot": null,
+    "approved": "2026-12-01"
    },
    "en": {
     "file": "videos/auto/out/a016_en.mp4",
-    "status": "review",
-    "slot": null
+    "status": "ok",
+    "slot": null,
+    "approved": "2026-12-01"
    },
    "created": "2026-11-30"
   },
@@ -297,13 +307,15 @@
    "ending": "B",
    "ja": {
     "file": "videos/auto/out/a017_ja.mp4",
-    "status": "review",
-    "slot": null
+    "status": "ok",
+    "slot": null,
+    "approved": "2026-12-01"
    },
    "en": {
     "file": "videos/auto/out/a017_en.mp4",
-    "status": "review",
-    "slot": null
+    "status": "ok",
+    "slot": null,
+    "approved": "2026-12-01"
    },
    "created": "2026-11-30"
   }
