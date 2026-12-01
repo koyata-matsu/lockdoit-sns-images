@@ -1,0 +1,160 @@
+{
+ "id": "a019",
+ "theme": "自己効力感",
+ "ending": "A",
+ "hud": {
+  "ja": "SELF-TALK",
+  "en": "SELF-TALK"
+ },
+ "caption": {
+  "ja": "本番前、「僕には無理」ってつぶやいてない？🗣️ 自分を名前で呼んで励ますと落ち着ける、という心理学の研究。保存して大事な日の前に思い出して📌 App Storeで「Lock Do it」🔍 #自己効力感 #緊張対策 #心理学 #LockDoit VOICEVOX:青山龍星",
+  "en": "Do you tell yourself \"I can't do this\" before big moments? 🗣️ Psychologist Ethan Kross found that talking to yourself by name helps you stay calm. Save this for your next big day 📌 Search \"Lock Do it\" on the App Store 🔍 #confidence #selftalk #psychology #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "think",
+    "cloud": "僕なんか無理…",
+    "cloud_en": "I can't do this..."
+   },
+   "ja": {
+    "text": "大事な場面の前、心の中で\n「僕には無理」ってつぶやいてない？",
+    "hl": "僕には無理"
+   },
+   "en": {
+    "text": "Before a big moment, do you\ntell yourself \"I can't do this\"?",
+    "hl": "I can't do this"
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {
+    "label": "SELF-TALK"
+   },
+   "ja": {
+    "text": "その心の中のひとりごとが、\n「自分はできる」感覚を左右します。",
+    "hl": "「自分はできる」感覚"
+   },
+   "en": {
+    "text": "That inner voice shapes\nhow capable you feel.",
+    "hl": "how capable you feel"
+   }
+  },
+  {
+   "scene": "book",
+   "args": {
+    "title": "Chatter",
+    "author": "Ethan Kross"
+   },
+   "ja": {
+    "text": "心理学者 Ethan Kross が見つけた、\nシンプルなコツがある。",
+    "hl": "シンプルなコツ",
+    "say": "心理学者イーサン・クロスが見つけた、シンプルなコツがある。"
+   },
+   "en": {
+    "text": "Psychologist Ethan Kross found\na simple trick.",
+    "hl": "a simple trick"
+   }
+  },
+  {
+   "scene": "split",
+   "args": {
+    "left": "僕は無理だ",
+    "right": "ユウキならできる",
+    "left_en": "I can't",
+    "right_en": "Alex, you got this",
+    "left_pose": "slump",
+    "right_pose": "cheer"
+   },
+   "ja": {
+    "text": "「僕は」じゃなくて、自分の名前で\n「ユウキ、いけるよ」と話しかける。",
+    "hl": "自分の名前で",
+    "say": "僕は、じゃなくて、自分の名前で、ユウキ、いけるよ、と話しかける。"
+   },
+   "en": {
+    "text": "Instead of \"I\", use your name:\n\"Alex, you've got this.\"",
+    "hl": "use your name"
+   }
+  },
+  {
+   "scene": "target",
+   "args": {
+    "label": "CALMER"
+   },
+   "ja": {
+    "text": "実験では、名前で話しかけた人のほうが\n緊張が少なく、スピーチもうまくいった。",
+    "hl": "スピーチもうまくいった"
+   },
+   "en": {
+    "text": "In studies, people who did this\nfelt calmer and spoke better.",
+    "hl": "spoke better"
+   }
+  },
+  {
+   "scene": "door",
+   "args": {
+    "label": "STEP BACK"
+   },
+   "ja": {
+    "text": "名前で呼ぶと、友だちに声をかけるように\n少し離れて自分を見られるから。",
+    "hl": "友だちに声をかける"
+   },
+   "en": {
+    "text": "Your name adds a little distance,\nlike advising a friend.",
+    "hl": "advising a friend"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "テスト前",
+     "プレゼン前",
+     "やる気が出ない朝"
+    ],
+    "items_en": [
+     "Before a test",
+     "Before a talk",
+     "Slow mornings"
+    ]
+   },
+   "ja": {
+    "text": "テスト前やプレゼン前、朝起きて\nやる気が出ないときに試してみて。",
+    "hl": "試してみて"
+   },
+   "en": {
+    "text": "Try it before a test, a talk,\nor on a slow morning.",
+    "hl": "Try it"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホを開くと、すごい人の投稿と\n比べて、また「僕なんか」に戻る。",
+    "hl": "「僕なんか」"
+   },
+   "en": {
+    "text": "But scroll others' highlights,\nand the doubt creeps back.",
+    "hl": "the doubt"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "cheer",
+    "hero": true
+   },
+   "ja": {
+    "text": "いちばん近くで励ませるのは、\n自分自身。今日から名前で呼んでみて。",
+    "hl": "自分自身"
+   },
+   "en": {
+    "text": "The closest coach you have\nis you. Call yourself by name.",
+    "hl": "is you"
+   }
+  }
+ ]
+}

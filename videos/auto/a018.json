@@ -1,0 +1,177 @@
+{
+ "id": "a018",
+ "theme": "ToDo・やることの整理",
+ "ending": "C",
+ "hud": {
+  "ja": "TO-DO BEFORE BED",
+  "en": "TO-DO BEFORE BED"
+ },
+ "caption": {
+  "ja": "寝る前に明日のことを考えて眠れない人へ🌙 寝る前5分、明日のToDoを書くだけで早く眠れたという研究。保存して今夜やってみて📌 App Storeで「Lock Do it」🔍 #睡眠 #ToDoリスト #習慣化 #LockDoit VOICEVOX:青山龍星",
+  "en": "Can't sleep because tomorrow keeps spinning in your head? 🌙 A study found writing tomorrow's to-do list for 5 minutes before bed helped people fall asleep faster. Save this for tonight 📌 Search \"Lock Do it\" on the App Store 🔍 #sleep #todolist #productivity #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "sit",
+    "cloud": "明日あれもやらなきゃ…",
+    "cloud_en": "Tomorrow I need to..."
+   },
+   "ja": {
+    "text": "ベッドに入っても、明日のことが\n頭をぐるぐるして眠れない。",
+    "hl": "眠れない"
+   },
+   "en": {
+    "text": "In bed, but tomorrow's tasks\nkeep spinning in your head.",
+    "hl": "keep spinning"
+   }
+  },
+  {
+   "scene": "clock",
+   "args": {
+    "spin": 2,
+    "label": "5 MIN"
+   },
+   "ja": {
+    "text": "アメリカの大学の実験で、寝る前に\n5分だけ明日のToDoを書いた人は…",
+    "hl": "5分だけ",
+    "say": "アメリカの大学の実験で、寝る前に、ごふんだけ明日のトゥドゥーを書いた人は。"
+   },
+   "en": {
+    "text": "Baylor study: write tomorrow's\nto-dos for 5 minutes before bed...",
+    "hl": "5 minutes",
+    "say": "A Baylor University study: write tomorrow's to-dos for five minutes before bed."
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "-9 MIN",
+    "sub": "FELL ASLEEP FASTER"
+   },
+   "ja": {
+    "text": "「今日やったこと」を書いた人より、\n約9分早く眠れた。",
+    "hl": "約9分早く",
+    "say": "今日やったこと、を書いた人より、やく、きゅうふん早く眠れた。"
+   },
+   "en": {
+    "text": "They fell asleep ~9 min faster\nthan people who listed done tasks.",
+    "hl": "~9 min faster",
+    "say": "They fell asleep about nine minutes faster than people who listed done tasks."
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {
+    "label": "HEAD → PAPER"
+   },
+   "ja": {
+    "text": "研究者は、頭の中の「やらなきゃ」を\n紙に移せるからだと考えています。",
+    "hl": "紙に移せる"
+   },
+   "en": {
+    "text": "Researchers think it's because\nworries move from head to paper.",
+    "hl": "head to paper"
+   }
+  },
+  {
+   "scene": "bars",
+   "args": {
+    "values": [
+     4,
+     7,
+     11
+    ],
+    "labels": [
+     "",
+     "",
+     ""
+    ],
+    "label": "MORE DETAIL = FASTER SLEEP"
+   },
+   "ja": {
+    "text": "しかも、くわしく書いた人ほど\n早く眠れる傾向がありました。",
+    "hl": "くわしく書いた人ほど"
+   },
+   "en": {
+    "text": "And the more specific the list,\nthe faster they fell asleep.",
+    "hl": "more specific"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "寝る前の5分",
+     "明日やることを書く",
+     "具体的に書く"
+    ],
+    "items_en": [
+     "5 min before bed",
+     "Write tomorrow's tasks",
+     "Be specific"
+    ]
+   },
+   "ja": {
+    "text": "やり方は簡単。寝る前の5分で、\n明日やることを具体的に書くだけ。",
+    "hl": "具体的に",
+    "say": "やり方は簡単。寝る前のごふんで、明日やることを具体的に書くだけ。"
+   },
+   "en": {
+    "text": "Simple: 5 minutes before bed,\nwrite tomorrow's tasks in detail.",
+    "hl": "in detail",
+    "say": "Simple: five minutes before bed, write tomorrow's tasks in detail."
+   }
+  },
+  {
+   "scene": "split",
+   "args": {
+    "left": "勉強する",
+    "right": "英単語を20個",
+    "left_en": "Study",
+    "right_en": "20 vocab words",
+    "left_pose": "think",
+    "right_pose": "cheer"
+   },
+   "ja": {
+    "text": "「勉強」じゃなくて「英単語を20個」。\n「掃除」じゃなくて「机の上だけ」。",
+    "hl": "英単語を20個",
+    "say": "勉強、じゃなくて、えいたんごを、にじゅっこ。掃除、じゃなくて、机の上だけ。"
+   },
+   "en": {
+    "text": "Not \"study\" but \"20 vocab words.\"\nNot \"clean\" but \"just my desk.\"",
+    "hl": "20 vocab words",
+    "say": "Not study, but twenty vocab words. Not clean, but just my desk."
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でも、書いたあとにスマホを開くと、\nまた頭が冴えてしまう。",
+    "hl": "スマホを開く"
+   },
+   "en": {
+    "text": "But open your phone after that,\nand your brain wakes right up.",
+    "hl": "wakes right up"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "cheer",
+    "hero": true
+   },
+   "ja": {
+    "text": "明日のことは紙にあずけて、\n今夜はぐっすり眠ろう。",
+    "hl": "紙にあずけて"
+   },
+   "en": {
+    "text": "Leave tomorrow on paper.\nTonight, just sleep.",
+    "hl": "Leave tomorrow on paper."
+   }
+  }
+ ]
+}

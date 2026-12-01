@@ -318,6 +318,42 @@
     "approved": "2026-12-01"
    },
    "created": "2026-11-30"
+  },
+  {
+   "id": "a018",
+   "theme": "ToDo・やることの整理",
+   "title_ja": "寝る前5分で明日のToDoを書くと早く眠れる",
+   "title_en": "Write tomorrow's to-dos before bed to fall asleep faster",
+   "ending": "C",
+   "ja": {
+    "file": "videos/auto/out/a018_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a018_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-01"
+  },
+  {
+   "id": "a019",
+   "theme": "自己効力感",
+   "title_ja": "自分を名前で呼んで励ます（距離をとったセルフトーク）",
+   "title_en": "Talk to yourself by name to feel calmer and more capable",
+   "ending": "A",
+   "ja": {
+    "file": "videos/auto/out/a019_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a019_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-01"
   }
  ]
 }
