@@ -1,0 +1,156 @@
+{
+ "id": "a021",
+ "theme": "本の内容",
+ "ending": "C",
+ "hud": {
+  "ja": "NOT YET",
+  "en": "NOT YET"
+ },
+ "caption": {
+  "ja": "「自分には向いてない」ってすぐあきらめてない？🌱 Carol Dweck の名著『Mindset』から、魔法の言葉「まだ」。保存して、くじけそうな日に見返して📌 App Storeで「Lock Do it」🔍 #マインドセット #自己啓発 #本紹介 #LockDoit VOICEVOX:青山龍星",
+  "en": "Ever quit because \"I'm just not good at this\"? 🌱 From Carol Dweck's \"Mindset\": the power of one little word, yet. Save this for the days you want to give up 📌 Search \"Lock Do it\" on the App Store 🔍 #mindset #growthmindset #booktok #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "slump",
+    "cloud": "向いてない…",
+    "cloud_en": "Not my thing..."
+   },
+   "ja": {
+    "text": "「自分には向いてない」って、\nすぐあきらめてない？",
+    "hl": "向いてない"
+   },
+   "en": {
+    "text": "Do you quit fast, thinking\n\"I'm just not good at this\"?",
+    "hl": "not good at this"
+   }
+  },
+  {
+   "scene": "book",
+   "args": {
+    "title": "Mindset",
+    "author": "Carol Dweck"
+   },
+   "ja": {
+    "text": "心理学者 Carol Dweck の本\n『Mindset』の話です。",
+    "hl": "Mindset",
+    "say": "心理学者キャロル・ドゥエックの本、マインドセットの話です。"
+   },
+   "en": {
+    "text": "This is from \"Mindset\"\nby psychologist Carol Dweck.",
+    "hl": "Mindset"
+   }
+  },
+  {
+   "scene": "split",
+   "args": {
+    "left": "決まっている",
+    "right": "のびる",
+    "left_en": "Fixed",
+    "right_en": "Can grow",
+    "left_pose": "slump",
+    "right_pose": "cheer"
+   },
+   "ja": {
+    "text": "能力は生まれつき決まっている、\nと考えるか。のびる、と考えるか。",
+    "hl": "のびる"
+   },
+   "en": {
+    "text": "Do you see ability as fixed,\nor as something that grows?",
+    "hl": "something that grows"
+   }
+  },
+  {
+   "scene": "boulder",
+   "args": {
+    "split": false,
+    "label": "FAIL"
+   },
+   "ja": {
+    "text": "「決まってる」と思う人は、\n失敗を「才能がない証拠」と感じる。",
+    "hl": "才能がない証拠"
+   },
+   "en": {
+    "text": "If it's fixed, every failure\nfeels like proof you lack talent.",
+    "hl": "proof"
+   }
+  },
+  {
+   "scene": "stairs",
+   "args": {
+    "steps": 6,
+    "label": "GROWTH"
+   },
+   "ja": {
+    "text": "「のびる」と思う人は、\n失敗を「練習の途中」と考える。",
+    "hl": "練習の途中"
+   },
+   "en": {
+    "text": "If it grows, a failure is\njust part of practice.",
+    "hl": "part of practice"
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "まだ",
+    "big_en": "YET"
+   },
+   "ja": {
+    "text": "コツは、ひとこと\n「まだ」をつけること。",
+    "hl": "「まだ」"
+   },
+   "en": {
+    "text": "The trick: add one word,\n\"yet.\"",
+    "hl": "yet"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "think",
+    "cloud": "まだできないだけ",
+    "cloud_en": "Can't do it... yet"
+   },
+   "ja": {
+    "text": "「できない」じゃなくて、\n「まだできない」と言いかえる。",
+    "hl": "まだできない"
+   },
+   "en": {
+    "text": "Not \"I can't do it,\"\nbut \"I can't do it yet.\"",
+    "hl": "yet"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホを開くと、できる人ばかり\n目に入って、また比べてしまう。",
+    "hl": "また比べてしまう"
+   },
+   "en": {
+    "text": "But open your phone, and it's all\npeople who already made it.",
+    "hl": "already made it"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "cheer",
+    "hero": true
+   },
+   "ja": {
+    "text": "できないのは、まだ途中なだけ。\n今日も一歩、進めばいい。",
+    "hl": "まだ途中",
+    "say": "できないのは、まだ途中なだけ。きょうも一歩、進めばいい。"
+   },
+   "en": {
+    "text": "You're not bad at it.\nYou're just not there yet.",
+    "hl": "not there yet"
+   }
+  }
+ ]
+}

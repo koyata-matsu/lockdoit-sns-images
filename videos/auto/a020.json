@@ -1,0 +1,180 @@
+{
+ "id": "a020",
+ "theme": "行動・先延ばし",
+ "ending": "B",
+ "hud": {
+  "ja": "20-SECOND RULE",
+  "en": "20-SECOND RULE"
+ },
+ "caption": {
+  "ja": "やる気はあるのに手が動かない…それ、置き場所のせいかも🎸 ハーバードの研究者 Shawn Achor の「20秒ルール」。保存して部屋を見直すときに使って📌 App Storeで「Lock Do it」🔍 #先延ばし #習慣化 #勉強垢 #LockDoit VOICEVOX:青山龍星",
+  "en": "Want to do it but never start? It might be where you keep things 🎸 Shawn Achor's 20-second rule: make good habits 20 seconds easier, bad ones 20 seconds harder. Save this for your next room reset 📌 Search \"Lock Do it\" on the App Store 🔍 #procrastination #habits #productivity #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "think",
+    "cloud": "めんどくさ…",
+    "cloud_en": "Ugh..."
+   },
+   "ja": {
+    "text": "ギターを毎日弾くと決めたのに、\nすぐやめた心理学者がいます。",
+    "hl": "すぐやめた"
+   },
+   "en": {
+    "text": "A psychologist vowed to play\nguitar daily, then quickly quit.",
+    "hl": "quickly quit"
+   }
+  },
+  {
+   "scene": "book",
+   "args": {
+    "title": "The Happiness Advantage",
+    "author": "Shawn Achor"
+   },
+   "ja": {
+    "text": "ハーバードで幸せを研究した\nShawn Achor です。",
+    "hl": "Shawn Achor",
+    "say": "ハーバードで幸せを研究した、ショーン・エイカーです。"
+   },
+   "en": {
+    "text": "That's Shawn Achor,\na Harvard happiness researcher.",
+    "hl": "Shawn Achor"
+   }
+  },
+  {
+   "scene": "door",
+   "args": {
+    "label": "CLOSET"
+   },
+   "ja": {
+    "text": "原因は、ギターがクローゼットの\n奥にしまってあったこと。",
+    "hl": "クローゼット"
+   },
+   "en": {
+    "text": "The reason? His guitar was\ntucked away in a closet.",
+    "hl": "in a closet"
+   }
+  },
+  {
+   "scene": "clock",
+   "args": {
+    "spin": 1,
+    "label": "20 SEC"
+   },
+   "ja": {
+    "text": "取り出すのに、たった20秒。\nその20秒が、やる気をくじく。",
+    "hl": "20秒",
+    "say": "取り出すのに、たったにじゅうびょう。そのにじゅうびょうが、やる気をくじく。"
+   },
+   "en": {
+    "text": "Just 20 seconds to grab it.\nThat was enough to stop him.",
+    "hl": "20 seconds"
+   }
+  },
+  {
+   "scene": "split",
+   "args": {
+    "left": "クローゼットの中",
+    "right": "リビングの真ん中",
+    "left_en": "In the closet",
+    "right_en": "In the living room",
+    "left_pose": "slump",
+    "right_pose": "cheer"
+   },
+   "ja": {
+    "text": "そこでギターを、リビングの\n真ん中に出しっぱなしにした。",
+    "hl": "出しっぱなし"
+   },
+   "en": {
+    "text": "So he left it out, right in\nthe middle of the living room.",
+    "hl": "left it out"
+   }
+  },
+  {
+   "scene": "chain",
+   "args": {
+    "n": 21
+   },
+   "ja": {
+    "text": "すると、毎日弾けるように\nなったそうです。",
+    "hl": "毎日弾ける",
+    "say": "すると、まいにち弾けるようになったそうです。"
+   },
+   "en": {
+    "text": "And he started playing\nevery single day.",
+    "hl": "every single day"
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {
+    "label": "20-SECOND RULE"
+   },
+   "ja": {
+    "text": "やりたいことは20秒近づけて、\nやめたいことは20秒遠ざける。",
+    "hl": "20秒近づけて",
+    "say": "やりたいことはにじゅうびょう近づけて、やめたいことはにじゅうびょう遠ざける。"
+   },
+   "en": {
+    "text": "Make good habits 20 seconds\ncloser, bad ones 20 seconds away.",
+    "hl": "20 seconds"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "本を開いて置く",
+     "勉強道具を出す",
+     "服を前の晩に用意"
+    ],
+    "items_en": [
+     "Leave the book open",
+     "Set out your notes",
+     "Lay out clothes"
+    ]
+   },
+   "ja": {
+    "text": "本は机に開いておく。\n勉強道具は出しっぱなしでいい。",
+    "hl": "出しっぱなし",
+    "say": "本はつくえに開いておく。勉強道具は出しっぱなしでいい。"
+   },
+   "en": {
+    "text": "Leave your book open.\nKeep your study stuff out.",
+    "hl": "Leave your book open"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホはいつも手の中。\n0秒で開けてしまう。",
+    "hl": "0秒で開けて",
+    "say": "でもスマホはいつも手の中。ゼロびょうで開けてしまう。"
+   },
+   "en": {
+    "text": "But your phone is always in hand.\nZero seconds to open.",
+    "hl": "Zero seconds"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "cheer",
+    "hero": true
+   },
+   "ja": {
+    "text": "やる気より、置き場所。\n今日、ひとつだけ動かしてみて。",
+    "hl": "置き場所",
+    "say": "やる気より、置き場所。きょう、ひとつだけ動かしてみて。"
+   },
+   "en": {
+    "text": "Not willpower. Placement.\nMove one thing today.",
+    "hl": "Placement"
+   }
+  }
+ ]
+}
