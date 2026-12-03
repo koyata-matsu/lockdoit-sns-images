@@ -1,0 +1,79 @@
+[
+ {
+  "st": "think",
+  "text": "やめたいのに<br>やめられない習慣",
+  "say": "やめたいのに、やめられない習慣。"
+ },
+ {
+  "st": "book",
+  "open": 1,
+  "text": "世界的ベストセラー<br><span class=k>『Atomic Habits』</span>には",
+  "say": "世界的ベストセラー、アトミック・ハビッツには、",
+  "sub": "James Clear 著<br>邦題『ジェームズ・クリアー式 複利で伸びる1つの習慣』"
+ },
+ {
+  "st": "book",
+  "opened": 1,
+  "text": "こう書かれています",
+  "say": "こう書かれています。"
+ },
+ {
+  "st": "think",
+  "text": "悪い習慣は<br>意志でやめるものではない",
+  "say": "悪い習慣は、意志でやめるものではない。"
+ },
+ {
+  "st": "door",
+  "text": "まず<span class=k>「見えなくする」</span>",
+  "say": "まず、見えなくする。"
+ },
+ {
+  "st": "lock",
+  "text": "そして<span class=k>「面倒にする」</span>",
+  "say": "そして、面倒にする。"
+ },
+ {
+  "st": "stairs",
+  "step": -1,
+  "text": "逆に、良い習慣は",
+  "say": "逆に、良い習慣は、"
+ },
+ {
+  "st": "stairs",
+  "step": 0,
+  "timer": 1,
+  "text": "<span class=y>2分</span>で終わるところまで<br>小さくする",
+  "say": "二分で終わるところまで、小さくする。"
+ },
+ {
+  "st": "stairs",
+  "step": 0,
+  "timer": 1,
+  "text": "本を読むなら<br><span class=y>1ページだけ</span>",
+  "say": "本を読むなら、一ページだけ。"
+ },
+ {
+  "st": "stairs",
+  "step": 0,
+  "timer": 1,
+  "text": "勉強なら<br><span class=y>ノートを開くだけ</span>",
+  "say": "勉強なら、ノートを開くだけ。"
+ },
+ {
+  "st": "stairs",
+  "step": 4,
+  "text": "大切なのは<br>毎日始めること",
+  "say": "大切なのは、毎日始めること。"
+ },
+ {
+  "st": "lock",
+  "text": "スマホは<span class=k>面倒に</span><br>勉強は<span class=y>2分に</span>",
+  "say": "スマホは面倒に。勉強は二分に。",
+  "logo": "Lock Do It<small>ToDoが終わるまでSNSを開けない</small>"
+ },
+ {
+  "st": "end",
+  "text": "あなたがやめたい習慣は<br>何ですか？",
+  "say": "あなたがやめたい習慣は、何ですか？"
+ }
+]
