@@ -1,0 +1,163 @@
+{
+ "id": "a022",
+ "theme": "自己啓発",
+ "ending": "A",
+ "hud": {
+  "ja": "FRESH START",
+  "en": "FRESH START"
+ },
+ "caption": {
+  "ja": "「来年から本気出す」って何回言った？🗓 人は区切りの日に始めやすい「フレッシュスタート効果」。区切りは自分で今日つくれます。保存して、始めたい日に見返して📌 App Storeで「Lock Do it」🔍 #自己啓発 #習慣化 #目標達成 #LockDoit VOICEVOX:青山龍星",
+  "en": "How many times have you said \"I'll start next year\"? 🗓 The fresh start effect: we start more easily on landmark days. But you can make today one. Save this for the day you want to begin 📌 Search \"Lock Do it\" on the App Store 🔍 #selfimprovement #habits #motivation #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "slump",
+    "cloud": "来年から本気出す",
+    "cloud_en": "Next year, for real"
+   },
+   "ja": {
+    "text": "「来年から本気出す」って、\nもう何回言いました？",
+    "hl": "来年から本気出す",
+    "say": "らいねんから本気出す、って、もう何回言いました？"
+   },
+   "en": {
+    "text": "How many times have you said\n\"I'll start next year\"?",
+    "hl": "next year"
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {
+    "label": "FRESH START"
+   },
+   "ja": {
+    "text": "人は「区切りの日」に、\n新しいことを始めやすい。",
+    "hl": "区切りの日"
+   },
+   "en": {
+    "text": "We find it easier to start\nsomething on \"fresh start\" days.",
+    "hl": "fresh start"
+   }
+  },
+  {
+   "scene": "clock",
+   "args": {
+    "spin": 2,
+    "label": "MON / 1ST / B-DAY"
+   },
+   "ja": {
+    "text": "月曜、月はじめ、誕生日のあとは\nジムに行く人が増えるという研究も。",
+    "hl": "ジムに行く人が増える",
+    "say": "月曜、つきはじめ、誕生日のあとは、ジムに行く人が増えるという研究も。"
+   },
+   "en": {
+    "text": "Mondays, new months, birthdays:\ngym visits go up after them.",
+    "hl": "gym visits go up"
+   }
+  },
+  {
+   "scene": "door",
+   "args": {
+    "label": "NEW CHAPTER"
+   },
+   "ja": {
+    "text": "区切りがあると、「前の自分」と\n線を引けるからです。",
+    "hl": "線を引ける",
+    "say": "区切りがあると、まえの自分と、線を引けるからです。"
+   },
+   "en": {
+    "text": "A landmark draws a line\nbetween you and your past self.",
+    "hl": "draws a line"
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "TODAY",
+    "sub": "NO NEED TO WAIT"
+   },
+   "ja": {
+    "text": "でも、区切りは1月1日まで\n待たなくていい。",
+    "hl": "待たなくていい",
+    "say": "でも、区切りは、いちがつ、ついたちまで、待たなくていい。"
+   },
+   "en": {
+    "text": "But you don't have to wait\nfor January 1st.",
+    "hl": "don't have to wait"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "think",
+    "cloud": "今日から第2章",
+    "cloud_en": "Today: Chapter 2"
+   },
+   "ja": {
+    "text": "「今日から第2章」と、\n自分で区切りを作ればいい。",
+    "hl": "自分で区切り",
+    "say": "きょうから、だいにしょう、と、自分で区切りを作ればいい。"
+   },
+   "en": {
+    "text": "Just declare it yourself:\n\"Today is Chapter 2.\"",
+    "hl": "Chapter 2"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "今日の日付を書く",
+     "始めることを1つ",
+     "今日だけやる"
+    ],
+    "items_en": [
+     "Write today's date",
+     "Pick one thing",
+     "Do it just today"
+    ]
+   },
+   "ja": {
+    "text": "紙に今日の日付と、\n始めることを1つだけ書く。",
+    "hl": "1つだけ",
+    "say": "紙に、きょうの日付と、始めることを、ひとつだけ書く。"
+   },
+   "en": {
+    "text": "Write today's date and\nthe one thing you'll start.",
+    "hl": "one thing"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホを開いた瞬間、\nその決意は通知に流される。",
+    "hl": "通知に流される"
+   },
+   "en": {
+    "text": "Then you open your phone,\nand notifications wash it away.",
+    "hl": "wash it away"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "cheer",
+    "hero": true
+   },
+   "ja": {
+    "text": "始める日は、いつでも\n「今日」にできる。",
+    "hl": "「今日」",
+    "say": "始める日は、いつでも、きょうにできる。"
+   },
+   "en": {
+    "text": "Your fresh start can be\nany day. Make it today.",
+    "hl": "Make it today"
+   }
+  }
+ ]
+}

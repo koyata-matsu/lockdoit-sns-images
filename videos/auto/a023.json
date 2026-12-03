@@ -1,0 +1,174 @@
+{
+ "id": "a023",
+ "theme": "ToDo・やることの整理",
+ "ending": "B",
+ "hud": {
+  "ja": "ACTION WORDS",
+  "en": "ACTION WORDS"
+ },
+ "caption": {
+  "ja": "ToDoに書いたのに進まない人へ✍️ 「レポート」より「見出しを3つ書く」。ToDoは動作で書くと、始めるのがぐっと楽になります。保存して、明日のToDoを書くときに見返して📌 App Storeで「Lock Do it」🔍 #ToDoリスト #先延ばし #タスク管理 #LockDoit VOICEVOX:青山龍星",
+  "en": "Your to-do list just sits there? ✍️ Write each task as a physical action: not \"report\" but \"write 3 headings.\" Starting gets so much easier. Save this for when you write tomorrow's list 📌 Search \"Lock Do it\" on the App Store 🔍 #todolist #procrastination #productivity #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "slump",
+    "cloud": "なんか進まない…",
+    "cloud_en": "Why am I stuck..."
+   },
+   "ja": {
+    "text": "ToDoに書いたのに、\nなぜか全然進まない。",
+    "hl": "全然進まない",
+    "say": "トゥドゥーに書いたのに、なぜか全然進まない。"
+   },
+   "en": {
+    "text": "It's on your to-do list,\nbut it just won't move.",
+    "hl": "won't move"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "レポート",
+     "部屋の片付け",
+     "勉強"
+    ],
+    "items_en": [
+     "Report",
+     "Clean room",
+     "Study"
+    ],
+    "tick": false
+   },
+   "ja": {
+    "text": "それ、「レポート」みたいに\nざっくり書いてませんか？",
+    "hl": "ざっくり"
+   },
+   "en": {
+    "text": "Did you write something vague,\nlike \"report\"?",
+    "hl": "vague"
+   }
+  },
+  {
+   "scene": "boulder",
+   "args": {
+    "split": false,
+    "label": "TOO BIG"
+   },
+   "ja": {
+    "text": "ざっくりした作業は重く感じて、\n脳が後回しにしてしまう。",
+    "hl": "後回し"
+   },
+   "en": {
+    "text": "Vague tasks feel heavy,\nso your brain puts them off.",
+    "hl": "puts them off"
+   }
+  },
+  {
+   "scene": "split",
+   "args": {
+    "left": "ざっくり",
+    "right": "具体的",
+    "left_en": "Vague",
+    "right_en": "Concrete",
+    "left_pose": "slump",
+    "right_pose": "cheer"
+   },
+   "ja": {
+    "text": "実験でも、具体的に考えた人ほど\n課題を早く提出しました。",
+    "hl": "早く提出"
+   },
+   "en": {
+    "text": "In a study, people who thought\nconcretely turned work in sooner.",
+    "hl": "sooner"
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {
+    "label": "ACTION WORDS"
+   },
+   "ja": {
+    "text": "コツは、ToDoを\n「体の動き」で書くこと。",
+    "hl": "「体の動き」",
+    "say": "コツは、トゥドゥーを、体の動きで書くこと。"
+   },
+   "en": {
+    "text": "The trick: write each to-do\nas a physical action.",
+    "hl": "physical action"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "見出しを3つ書く",
+     "机の上だけ片付ける",
+     "問題集を1ページ"
+    ],
+    "items_en": [
+     "Write 3 headings",
+     "Clear the desk only",
+     "Do 1 workbook page"
+    ]
+   },
+   "ja": {
+    "text": "「レポート」→「見出しを3つ書く」\n「勉強」→「問題集を1ページ」",
+    "hl": "見出しを3つ書く",
+    "say": "レポート、じゃなくて、見出しを、みっつ書く。勉強、じゃなくて、問題集を、いちページ。"
+   },
+   "en": {
+    "text": "\"Report\" → \"Write 3 headings.\"\n\"Study\" → \"Do 1 page.\"",
+    "hl": "Write 3 headings",
+    "say": "Not \"report,\" but \"write three headings.\" Not \"study,\" but \"do one page.\""
+   }
+  },
+  {
+   "scene": "stairs",
+   "args": {
+    "steps": 5,
+    "label": "SMALL STEPS"
+   },
+   "ja": {
+    "text": "すぐ手が動く大きさにすると、\n始めるのがぐっと楽になる。",
+    "hl": "ぐっと楽"
+   },
+   "en": {
+    "text": "Shrink it until your hands can\nmove, and starting gets easy.",
+    "hl": "starting gets easy"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホを開いた瞬間、\nその一歩が後回しになる。",
+    "hl": "後回し"
+   },
+   "en": {
+    "text": "Then you open your phone,\nand that first step slips away.",
+    "hl": "slips away"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "cheer",
+    "hero": true
+   },
+   "ja": {
+    "text": "書き方を変えるだけで、\nToDoは動き出す。",
+    "hl": "動き出す",
+    "say": "書き方を変えるだけで、トゥドゥーは動き出す。"
+   },
+   "en": {
+    "text": "Change how you write it,\nand your to-do list starts moving.",
+    "hl": "starts moving"
+   }
+  }
+ ]
+}
