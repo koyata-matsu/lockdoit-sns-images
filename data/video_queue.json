@@ -426,6 +426,75 @@
     "slot": null
    },
    "created": "2026-12-03"
+  },
+  {
+   "id": "r3d01",
+   "theme": "3Dリール（Predy風）",
+   "title_ja": "机にスマホを置くだけで集中が落ちる？📱",
+   "title_en": "",
+   "ending": "",
+   "ja": {
+    "file": "videos/reel3d/r3d01_ja.mp4",
+    "status": "ok",
+    "slot": null
+   },
+   "en": {
+    "file": null,
+    "status": "skip",
+    "slot": null
+   },
+   "caption": {
+    "ja": "机にスマホを置くだけで、頭の“使える量”が減っていた実験（Ward et al. 2017）。勉強中は別の部屋へ📌 保存して今日やってみて。App Storeで「Lock Do it」🔍 #勉強法 #集中力 #スマホ依存 #LockDoit VOICEVOX:青山龍星"
+   },
+   "priority": 1,
+   "created": "2026-12-03",
+   "note": "こやた 12/3 20:39 ボードで「OK、予約して」。次の動画枠で優先して入れる"
+  },
+  {
+   "id": "r3d02",
+   "theme": "3Dリール（Predy風）",
+   "title_ja": "「いつ・どこで」を決めるだけで提出率32%→71%📅",
+   "title_en": "",
+   "ending": "",
+   "ja": {
+    "file": "videos/reel3d/r3d02_ja.mp4",
+    "status": "ok",
+    "slot": null
+   },
+   "en": {
+    "file": null,
+    "status": "skip",
+    "slot": null
+   },
+   "caption": {
+    "ja": "やる気より「いつ・どこで」。Gollwitzer & Brandstätter（1997）の実験。明日のやることを時間と場所まで書いてみて📌 App Storeで「Lock Do it」🔍 #先延ばし #習慣化 #心理学 #LockDoit VOICEVOX:青山龍星"
+   },
+   "priority": 1,
+   "created": "2026-12-03",
+   "note": "こやた 12/3 20:39 ボードで「OK、予約して」。次の動画枠で優先して入れる"
+  },
+  {
+   "id": "r3d03",
+   "theme": "3Dリール（Predy風）",
+   "title_ja": "『Atomic Habits』悪い習慣は「面倒」にする📚",
+   "title_en": "",
+   "ending": "",
+   "ja": {
+    "file": "videos/reel3d/r3d03_ja.mp4",
+    "status": "ok",
+    "slot": null
+   },
+   "en": {
+    "file": null,
+    "status": "skip",
+    "slot": null
+   },
+   "caption": {
+    "ja": "James Clear『Atomic Habits』より。悪い習慣は見えなくして面倒に、良い習慣は2分で終わるまで小さく。保存して見返してな📌 App Storeで「Lock Do it」🔍 #習慣化 #本紹介 #AtomicHabits #LockDoit VOICEVOX:青山龍星"
+   },
+   "priority": 1,
+   "created": "2026-12-03",
+   "note": "こやた 12/3 20:39 ボードで「OK、予約して」。次の動画枠で優先して入れる"
   }
  ]
 }
