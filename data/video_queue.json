@@ -495,6 +495,42 @@
    "priority": 1,
    "created": "2026-12-03",
    "note": "こやた 12/3 20:39 ボードで「OK、予約して」。次の動画枠で優先して入れる"
+  },
+  {
+   "id": "a024",
+   "theme": "自己効力感",
+   "title_ja": "寝る前の「できたことリスト」（進捗の法則）",
+   "title_en": "The done list: count your small wins",
+   "ending": "C",
+   "ja": {
+    "file": "videos/auto/out/a024_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a024_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-04"
+  },
+  {
+   "id": "a025",
+   "theme": "行動・先延ばし",
+   "title_ja": "明日の自分は他人？（未来の自分を大事にする）",
+   "title_en": "Future you is a stranger to your brain",
+   "ending": "A",
+   "ja": {
+    "file": "videos/auto/out/a025_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a025_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-04"
   }
  ]
 }

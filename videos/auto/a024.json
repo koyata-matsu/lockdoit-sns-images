@@ -1,0 +1,39 @@
+{
+ "id": "a024",
+ "theme": "自己効力感",
+ "ending": "C",
+ "hud": {"ja": "DONE LIST", "en": "DONE LIST"},
+ "caption": {
+  "ja": "「今日も何もできなかった」と思う夜に📝 寝る前に「できたこと」を3つ書くだけ。小さな前進が見えると、自信がたまっていきます。保存して今夜やってみて📌 App Storeで「Lock Do it」🔍 #自己肯定感 #習慣化 #自己啓発 #LockDoit VOICEVOX:青山龍星",
+  "en": "Feel like you did nothing today? 📝 Before bed, write down 3 things you DID get done. Seeing small progress builds real confidence. Save this for tonight 📌 Search \"Lock Do it\" on the App Store 🔍 #selfconfidence #smallwins #productivity #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "slump", "cloud": "今日も何も…", "cloud_en": "Did nothing again..."},
+   "ja": {"text": "寝る前に「今日も何も\nできなかった」と思う。", "hl": "何も"},
+   "en": {"text": "Before bed, you think:\n\"I got nothing done today.\"", "hl": "nothing done"}},
+  {"scene": "checklist", "args": {"items": ["勉強3時間", "部屋の片付け", "運動"], "items_en": ["Study 3 hours", "Clean my room", "Work out"], "tick": false},
+   "ja": {"text": "でもそれ、やれなかったことばかり\n見ているだけかもしれない。", "hl": "やれなかったこと"},
+   "en": {"text": "But maybe you're only looking\nat what you didn't do.", "hl": "didn't do"}},
+  {"scene": "book", "args": {"title": "The Progress Principle", "author": "Teresa Amabile"},
+   "ja": {"text": "ハーバードの研究で、\n約1万2千件の日記を調べると…", "hl": "日記", "say": "ハーバードの研究で、やく、いちまんにせんけんの日記を調べると。"},
+   "en": {"text": "A Harvard study looked at\nabout 12,000 daily diary entries.", "hl": "12,000"}},
+  {"scene": "stairs", "args": {"steps": 5, "label": "SMALL WINS"},
+   "ja": {"text": "やる気が一番上がったのは、\n小さくても前に進めた日だった。", "hl": "前に進めた日"},
+   "en": {"text": "People felt best on days they made\nprogress, even small progress.", "hl": "progress"}},
+  {"scene": "bulb", "args": {"label": "DONE LIST"},
+   "ja": {"text": "だからおすすめは、\n「できたことリスト」。", "hl": "できたことリスト"},
+   "en": {"text": "So try a \"done list.\"", "hl": "done list"}},
+  {"scene": "checklist", "args": {"items": ["メールを1通返した", "洗濯物をたたんだ", "本を5ページ読んだ"], "items_en": ["Replied to 1 email", "Folded the laundry", "Read 5 pages"]},
+   "ja": {"text": "寝る前に、今日できたことを\n3つ書くだけ。", "hl": "3つ書く", "say": "寝る前に、今日できたことを、みっつ書くだけ。"},
+   "en": {"text": "Before bed, write down\n3 things you got done today.", "hl": "3 things"}},
+  {"scene": "battery", "args": {"from": 0.2, "to": 0.9, "label": "CONFIDENCE"},
+   "ja": {"text": "小さなことでいい。「できた」が\n見えると、自信がたまっていく。", "hl": "自信"},
+   "en": {"text": "Tiny things count. Seeing them\nslowly builds your confidence.", "hl": "confidence"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホばかり見ていた日は、\n書けることが何も残らない。", "hl": "何も残らない"},
+   "en": {"text": "But on days lost to your phone,\nthere's nothing left to write.", "hl": "nothing left"}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "hero": true},
+   "ja": {"text": "今日の小さな「できた」を、\n明日の自信に。", "hl": "明日の自信"},
+   "en": {"text": "Turn today's small wins\ninto tomorrow's confidence.", "hl": "tomorrow's confidence"}}
+ ]
+}

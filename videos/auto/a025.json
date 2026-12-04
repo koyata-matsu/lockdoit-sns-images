@@ -1,0 +1,39 @@
+{
+ "id": "a025",
+ "theme": "行動・先延ばし",
+ "ending": "A",
+ "hud": {"ja": "FUTURE SELF", "en": "FUTURE SELF"},
+ "caption": {
+  "ja": "「明日の自分がやるし」が口ぐせの人へ⏰ 脳は未来の自分を他人のように感じている、という研究があります。明日の自分のために、今夜ひとつだけ準備を。保存して見返して📌 App Storeで「Lock Do it」🔍 #先延ばし #習慣化 #自己啓発 #LockDoit VOICEVOX:青山龍星",
+  "en": "Always leaving it for \"future me\"? ⏰ Research suggests your brain treats your future self a bit like a stranger. Do one small thing tonight to help tomorrow's you. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #procrastination #futureself #productivity #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "phone", "cloud": "明日の自分がやる", "cloud_en": "Future me will do it"},
+   "ja": {"text": "「明日の自分がやるし」\nって、つい後回しにする。", "hl": "明日の自分"},
+   "en": {"text": "\"Future me will handle it.\"\nSo you put it off again.", "hl": "Future me"}},
+  {"scene": "split", "args": {"left": "今日の自分", "right": "明日の自分", "left_en": "Today", "right_en": "Tomorrow", "left_pose": "sit", "right_pose": "slump"},
+   "ja": {"text": "実は脳は、未来の自分を\nまるで他人のように感じている。", "hl": "他人"},
+   "en": {"text": "Your brain sees your future self\nalmost like a stranger.", "hl": "stranger"}},
+  {"scene": "bulb", "args": {"label": "BRAIN SCAN"},
+   "ja": {"text": "脳を調べた研究では、\n他人を思うときと似た反応が出た。", "hl": "似た反応"},
+   "en": {"text": "In brain scans, future you looks\na lot like someone else.", "hl": "someone else"}},
+  {"scene": "boulder", "args": {"split": false, "label": "FOR TOMORROW"},
+   "ja": {"text": "だから面倒なことを、\n平気で明日に押しつけてしまう。", "hl": "押しつけて"},
+   "en": {"text": "That's why it's so easy to dump\nthe hard stuff on tomorrow.", "hl": "dump"}},
+  {"scene": "title", "args": {"big": "未来の自分", "big_en": "FUTURE YOU", "sub": "FUTURE SELF"},
+   "ja": {"text": "コツは、明日の自分を\n「大事な人」だと思うこと。", "hl": "大事な人"},
+   "en": {"text": "The fix: treat tomorrow's you\nlike someone you care about.", "hl": "someone you care about"}},
+  {"scene": "checklist", "args": {"items": ["机を片付けておく", "明日のToDoを書く", "服を出しておく"], "items_en": ["Clear the desk", "Write tomorrow's to-dos", "Lay out clothes"]},
+   "ja": {"text": "明日の自分のために、\n今夜できる小さな準備をする。", "hl": "小さな準備"},
+   "en": {"text": "Do one small thing tonight\nto set tomorrow's you up.", "hl": "one small thing"}},
+  {"scene": "clock", "args": {"spin": 2, "label": "TONIGHT"},
+   "ja": {"text": "「明日の自分、喜ぶかな？」\nと考えてみる。", "hl": "喜ぶかな"},
+   "en": {"text": "Ask yourself:\n\"Will future me thank me?\"", "hl": "thank me"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開いた瞬間、\nまた明日の自分にツケが回る。", "hl": "ツケ"},
+   "en": {"text": "But open your phone, and the bill\ngoes to future you again.", "hl": "future you"}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "hero": true},
+   "ja": {"text": "明日の自分を助けられるのは、\n今日の自分だけ。", "hl": "今日の自分"},
+   "en": {"text": "Only today's you\ncan help tomorrow's you.", "hl": "today's you"}}
+ ]
+}
