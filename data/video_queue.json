@@ -435,8 +435,8 @@
    "ending": "",
    "ja": {
     "file": "videos/reel3d/r3d01_ja.mp4",
-    "status": "ok",
-    "slot": null
+    "status": "scheduled",
+    "slot": "2026-12-06 12:15"
    },
    "en": {
     "file": null,
@@ -458,8 +458,8 @@
    "ending": "",
    "ja": {
     "file": "videos/reel3d/r3d02_ja.mp4",
-    "status": "ok",
-    "slot": null
+    "status": "scheduled",
+    "slot": "2026-12-06 20:00"
    },
    "en": {
     "file": null,
