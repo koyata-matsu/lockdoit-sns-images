@@ -504,12 +504,12 @@
    "ending": "C",
    "ja": {
     "file": "videos/auto/out/a024_ja.mp4",
-    "status": "review",
+    "status": "ok",
     "slot": null
    },
    "en": {
     "file": "videos/auto/out/a024_en.mp4",
-    "status": "review",
+    "status": "ok",
     "slot": null
    },
    "created": "2026-12-04"
@@ -522,12 +522,12 @@
    "ending": "A",
    "ja": {
     "file": "videos/auto/out/a025_ja.mp4",
-    "status": "review",
+    "status": "ok",
     "slot": null
    },
    "en": {
     "file": "videos/auto/out/a025_en.mp4",
-    "status": "review",
+    "status": "ok",
     "slot": null
    },
    "created": "2026-12-04"
