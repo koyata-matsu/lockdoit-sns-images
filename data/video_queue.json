@@ -531,6 +531,42 @@
     "slot": null
    },
    "created": "2026-12-04"
+  },
+  {
+   "id": "a026",
+   "theme": "本の内容",
+   "title_ja": "『The 7 Habits』変えられることに集中（関心の輪と影響の輪）",
+   "title_en": "The 7 Habits: Circle of Concern vs. Circle of Influence",
+   "ending": "B",
+   "ja": {
+    "file": "videos/auto/out/a026_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a026_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-05"
+  },
+  {
+   "id": "a027",
+   "theme": "自己啓発",
+   "title_ja": "行き詰まったら5分歩く（歩くとアイデアが約60%増える）",
+   "title_en": "Stuck? Take a 5-minute walk",
+   "ending": "C",
+   "ja": {
+    "file": "videos/auto/out/a027_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a027_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-05"
   }
  ]
 }

@@ -1,0 +1,172 @@
+{
+ "id": "a027",
+ "theme": "自己啓発",
+ "ending": "C",
+ "hud": {
+  "ja": "WALK TO THINK",
+  "en": "WALK TO THINK"
+ },
+ "caption": {
+  "ja": "アイデアが出ないとき、机で粘ってない？🚶 スタンフォード大学の実験では、歩くとアイデアの数が平均約60%増えました。行き詰まったら5分だけ歩いてみて。保存して見返して📌 App Storeで「Lock Do it」🔍 #自己啓発 #アイデア #習慣化 #LockDoit VOICEVOX:青山龍星",
+  "en": "Stuck staring at your desk? 🚶 In a Stanford study, walking boosted creative ideas by about 60% on average. Next time you're stuck, take a 5-minute walk. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #selfimprovement #creativity #productivity #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "sit",
+    "cloud": "思いつかない…",
+    "cloud_en": "No ideas..."
+   },
+   "ja": {
+    "text": "アイデアが出ないとき、\n机でじっと考えてない？",
+    "hl": "じっと考えて"
+   },
+   "en": {
+    "text": "Out of ideas?\nStill sitting there, staring?",
+    "hl": "staring"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "walk"
+   },
+   "ja": {
+    "text": "実は、歩くだけで\nアイデアが出やすくなる。",
+    "hl": "歩くだけ"
+   },
+   "en": {
+    "text": "Turns out, just walking\nhelps ideas come.",
+    "hl": "just walking"
+   }
+  },
+  {
+   "scene": "bars",
+   "args": {
+    "values": [
+     100,
+     160
+    ],
+    "labels": [
+     "座る",
+     "歩く"
+    ],
+    "labels_en": [
+     "Sit",
+     "Walk"
+    ],
+    "hl": 1,
+    "label": "+60%"
+   },
+   "ja": {
+    "text": "スタンフォード大学の実験では、\nアイデアの数が平均約60%増えた。",
+    "hl": "約60%",
+    "say": "スタンフォード大学の実験では、アイデアの数が、平均やく60パーセント増えた。"
+   },
+   "en": {
+    "text": "In a Stanford study, walking\nraised creative ideas by ~60%.",
+    "hl": "~60%"
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {
+    "label": "AFTER WALKING"
+   },
+   "ja": {
+    "text": "しかも歩いたあと、座ってからも\n効果が少し残っていた。",
+    "hl": "効果が少し残って"
+   },
+   "en": {
+    "text": "And the boost lingered a bit,\neven after sitting back down.",
+    "hl": "lingered"
+   }
+  },
+  {
+   "scene": "door",
+   "args": {
+    "label": "INDOORS OK"
+   },
+   "ja": {
+    "text": "外でなくてもいい。\n室内を歩くだけでも効果があった。",
+    "hl": "室内",
+    "say": "外でなくてもいい。しつないを歩くだけでも、効果があった。"
+   },
+   "en": {
+    "text": "You don't even need to go out.\nWalking indoors worked too.",
+    "hl": "indoors"
+   }
+  },
+  {
+   "scene": "clock",
+   "args": {
+    "spin": 2,
+    "label": "5 MIN"
+   },
+   "ja": {
+    "text": "行き詰まったら、\n5分だけ歩いてみる。",
+    "hl": "5分だけ",
+    "say": "行き詰まったら、ごふんだけ歩いてみる。"
+   },
+   "en": {
+    "text": "When you're stuck,\nwalk for just 5 minutes.",
+    "hl": "5 minutes"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "問いを1つ決める",
+     "スマホは見ない",
+     "戻ったらメモ"
+    ],
+    "items_en": [
+     "Pick one question",
+     "No phone",
+     "Jot it down after"
+    ]
+   },
+   "ja": {
+    "text": "考えたい問いを1つ決めて、\nスマホは見ずに歩く。",
+    "hl": "スマホは見ずに",
+    "say": "考えたい問いを、ひとつ決めて、スマホは見ずに歩く。"
+   },
+   "en": {
+    "text": "Pick one question to think about,\nand walk without your phone.",
+    "hl": "without your phone"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホを開いた瞬間、\n頭の中がSNSでうまってしまう。",
+    "hl": "SNS",
+    "say": "でもスマホを開いた瞬間、頭の中が、エスエヌエスでうまってしまう。"
+   },
+   "en": {
+    "text": "But open your phone, and your mind\nfills right up with feeds.",
+    "hl": "feeds"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "walk",
+    "to": "cheer",
+    "hero": true
+   },
+   "ja": {
+    "text": "いいアイデアは、\n机の上より、歩く足もとから。",
+    "hl": "歩く足もと"
+   },
+   "en": {
+    "text": "Good ideas come from your feet,\nnot just your desk.",
+    "hl": "your feet"
+   }
+  }
+ ]
+}

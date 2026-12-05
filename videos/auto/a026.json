@@ -1,0 +1,162 @@
+{
+ "id": "a026",
+ "theme": "本の内容",
+ "ending": "B",
+ "hud": {
+  "ja": "CIRCLE OF INFLUENCE",
+  "en": "CIRCLE OF INFLUENCE"
+ },
+ "caption": {
+  "ja": "変えられないことで悩みがちな人へ🌀 『The 7 Habits』（7つの習慣）の「関心の輪」と「影響の輪」。悩みを2つに分けて、自分で変えられることだけに集中しよう。保存して見返して📌 App Storeで「Lock Do it」🔍 #7つの習慣 #自己啓発 #読書 #LockDoit VOICEVOX:青山龍星",
+  "en": "Stressing over things you can't change? 🌀 The Circle of Concern vs. the Circle of Influence from The 7 Habits by Stephen Covey. Put your energy where it actually works. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #7habits #selfimprovement #booktok #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "think",
+    "cloud": "どうしよう…",
+    "cloud_en": "What if...?"
+   },
+   "ja": {
+    "text": "「変えられないこと」で\n悩む時間、多くない？",
+    "hl": "変えられないこと",
+    "say": "変えられないことで、悩む時間、多くない？"
+   },
+   "en": {
+    "text": "Ever spend ages worrying about\nthings you can't change?",
+    "hl": "can't change"
+   }
+  },
+  {
+   "scene": "book",
+   "args": {
+    "title": "The 7 Habits",
+    "author": "Stephen Covey"
+   },
+   "ja": {
+    "text": "『The 7 Habits』では、\n悩みを2つの円に分ける。",
+    "hl": "2つの円",
+    "say": "セブン・ハビッツでは、悩みを、ふたつの円に分ける。"
+   },
+   "en": {
+    "text": "The 7 Habits splits your worries\ninto two circles.",
+    "hl": "two circles"
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "関心の輪",
+    "big_en": "CONCERN",
+    "sub": "CIRCLE OF CONCERN"
+   },
+   "ja": {
+    "text": "外側は「関心の輪」。\n気になるけど、変えられないこと。",
+    "hl": "関心の輪",
+    "say": "外側は、かんしんの輪。気になるけど、変えられないこと。"
+   },
+   "en": {
+    "text": "Outer circle: Concern.\nThings you can't control.",
+    "hl": "Concern"
+   }
+  },
+  {
+   "scene": "boulder",
+   "args": {
+    "split": false,
+    "label": "CAN'T CONTROL"
+   },
+   "ja": {
+    "text": "天気、他人の気持ち、過去。\nここで悩んでも、何も進まない。",
+    "hl": "何も進まない",
+    "say": "天気、他人の気持ち、過去。ここで悩んでも、何も進まない。"
+   },
+   "en": {
+    "text": "Weather. Other people. The past.\nWorrying there moves nothing.",
+    "hl": "moves nothing"
+   }
+  },
+  {
+   "scene": "target",
+   "args": {
+    "label": "CIRCLE OF INFLUENCE"
+   },
+   "ja": {
+    "text": "内側は「影響の輪」。\n自分の行動で変えられること。",
+    "hl": "影響の輪",
+    "say": "内側は、えいきょうの輪。自分の行動で変えられること。"
+   },
+   "en": {
+    "text": "Inner circle: Influence.\nWhat your actions can change.",
+    "hl": "Influence"
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {
+    "label": "FOCUS INSIDE"
+   },
+   "ja": {
+    "text": "うまくいく人は内側に集中する。\nすると、内側の円が広がっていく。",
+    "hl": "内側に集中"
+   },
+   "en": {
+    "text": "Effective people focus inside.\nAnd that circle starts to grow.",
+    "hl": "focus inside"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "今日2ページ読む",
+     "自分からあいさつ",
+     "早めに寝る"
+    ],
+    "items_en": [
+     "Read 2 pages today",
+     "Say hi first",
+     "Sleep early"
+    ]
+   },
+   "ja": {
+    "text": "悩みを「今日できること」に\n言いかえてみる。",
+    "hl": "今日できること",
+    "say": "悩みを、今日できることに、言いかえてみる。"
+   },
+   "en": {
+    "text": "Turn each worry into\nsomething you can do today.",
+    "hl": "do today"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホを開いた瞬間、\n他人のことで頭がいっぱいになる。",
+    "hl": "他人のこと"
+   },
+   "en": {
+    "text": "But open your phone, and you're\nlost in other people's lives.",
+    "hl": "other people's lives"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "cheer",
+    "hero": true
+   },
+   "ja": {
+    "text": "変えられることに集中すれば、\n毎日は少しずつ変わる。",
+    "hl": "変えられること"
+   },
+   "en": {
+    "text": "Focus on what you can change,\nand your days will change too.",
+    "hl": "what you can change"
+   }
+  }
+ ]
+}
