@@ -1,0 +1,177 @@
+{
+ "id": "a029",
+ "theme": "自己効力感",
+ "ending": "B",
+ "hud": {
+  "ja": "WORDS OF BELIEF",
+  "en": "WORDS OF BELIEF"
+ },
+ "caption": {
+  "ja": "「どうせ無理」と思う日に💬 人からの「できるよ」は、自信の源のひとつ（バンデューラの自己効力感）。言われてうれしかった言葉をメモに集めて、不安な日に読み返そう。保存して📌 App Storeで「Lock Do it」🔍 #自己効力感 #自己肯定感 #自己啓発 #LockDoit VOICEVOX:青山龍星",
+  "en": "Feeling like \"I can't do this\"? 💬 Encouragement from others is one of the sources of self-belief (Bandura's self-efficacy). Save kind words people tell you in a note and reread them on hard days. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #selfconfidence #selfbelief #mindset #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "slump",
+    "cloud": "どうせ無理…",
+    "cloud_en": "I can't do it..."
+   },
+   "ja": {
+    "text": "「どうせ自分には無理」って\n思うこと、ない？",
+    "hl": "どうせ自分には無理"
+   },
+   "en": {
+    "text": "Ever think,\n\"There's no way I can do this\"?",
+    "hl": "no way"
+   }
+  },
+  {
+   "scene": "book",
+   "args": {
+    "title": "Self-Efficacy",
+    "author": "Albert Bandura"
+   },
+   "ja": {
+    "text": "心理学者バンデューラは、\n「できる」感覚の育て方を研究した。",
+    "hl": "「できる」感覚",
+    "say": "心理学者バンデューラは、「できる」感覚の育て方を研究した。"
+   },
+   "en": {
+    "text": "Psychologist Albert Bandura\nstudied how \"I can\" grows.",
+    "hl": "\"I can\""
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "できるよ",
+    "big_en": "YOU CAN",
+    "sub": "VERBAL PERSUASION"
+   },
+   "ja": {
+    "text": "その源のひとつが、人からの\n「できるよ」という言葉。",
+    "hl": "「できるよ」"
+   },
+   "en": {
+    "text": "One source: someone telling you,\n\"You can do this.\"",
+    "hl": "\"You can do this.\""
+   }
+  },
+  {
+   "scene": "battery",
+   "args": {
+    "from": 0.25,
+    "to": 0.65,
+    "label": "CONFIDENCE"
+   },
+   "ja": {
+    "text": "信じてくれる人の言葉で、\n踏み出す勇気が出る。",
+    "hl": "踏み出す勇気"
+   },
+   "en": {
+    "text": "When someone believes in you,\nstarting gets easier.",
+    "hl": "starting gets easier"
+   }
+  },
+  {
+   "scene": "stairs",
+   "args": {
+    "steps": 4,
+    "label": "TRY IT"
+   },
+   "ja": {
+    "text": "ただ、言葉だけだと長続きしない。\n自分で小さく試すのがセット。",
+    "hl": "小さく試す"
+   },
+   "en": {
+    "text": "But words alone fade fast.\nPair them with a small try.",
+    "hl": "a small try"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "「助かったよ」",
+     "「さすが！」",
+     "「いつもありがとう」"
+    ],
+    "items_en": [
+     "\"That really helped\"",
+     "\"Nice work!\"",
+     "\"Thanks, as always\""
+    ],
+    "tick": false
+   },
+   "ja": {
+    "text": "おすすめは、言われてうれしかった\n言葉をメモに集めること。",
+    "hl": "メモに集める"
+   },
+   "en": {
+    "text": "Try this: save the kind words\npeople tell you in a note.",
+    "hl": "save the kind words"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "sit",
+    "to": "stand",
+    "cloud": "やれるかも",
+    "cloud_en": "Maybe I can"
+   },
+   "ja": {
+    "text": "不安な日に読み返すと、\n「やれるかも」が戻ってくる。",
+    "hl": "やれるかも"
+   },
+   "en": {
+    "text": "Reread them on hard days.\n\"Maybe I can\" comes back.",
+    "hl": "Maybe I can"
+   }
+  },
+  {
+   "scene": "target",
+   "args": {
+    "label": "TELL A FRIEND"
+   },
+   "ja": {
+    "text": "もうひとつ、仲間に「やるよ」と\n宣言して、終わったら報告。",
+    "hl": "宣言"
+   },
+   "en": {
+    "text": "Also: tell a friend your plan,\nand report back when it's done.",
+    "hl": "tell a friend"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホで人と比べるたびに、\n「どうせ無理」が増えていく。",
+    "hl": "人と比べる"
+   },
+   "en": {
+    "text": "But scrolling makes you compare,\nand \"I can't\" gets louder.",
+    "hl": "compare"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "cheer",
+    "hero": true
+   },
+   "ja": {
+    "text": "もらった「できるよ」を、\n自分の力に変えよう。",
+    "hl": "自分の力"
+   },
+   "en": {
+    "text": "Let their \"you can\"\nbecome your own strength.",
+    "hl": "your own strength"
+   }
+  }
+ ]
+}

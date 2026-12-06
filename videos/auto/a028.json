@@ -1,0 +1,175 @@
+{
+ "id": "a028",
+ "theme": "ToDo・やることの整理",
+ "ending": "A",
+ "hud": {
+  "ja": "PLANNING FALLACY",
+  "en": "PLANNING FALLACY"
+ },
+ "caption": {
+  "ja": "「30分で終わる」が2時間になるのは、あなたのせいじゃない⏰ 人はかかる時間を短く見積もるクセ（計画錯誤）があります。ToDoには1.5倍の時間を書いておこう。保存して見返して📌 App Storeで「Lock Do it」🔍 #ToDoリスト #時間管理 #タスク管理 #LockDoit VOICEVOX:青山龍星",
+  "en": "\"30 minutes\" turned into 2 hours again? ⏰ It's the planning fallacy: we all underestimate how long things take. Write 1.5x the time next to each to-do. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #todolist #timemanagement #productivity #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "clock",
+   "args": {
+    "spin": 4,
+    "red": true
+   },
+   "ja": {
+    "text": "「30分で終わる」と思ったのに、\n気づけば2時間。",
+    "hl": "2時間",
+    "say": "「さんじゅっぷんで終わる」と思ったのに、気づけば、にじかん。"
+   },
+   "en": {
+    "text": "\"This'll take 30 minutes.\"\nTwo hours later...",
+    "hl": "Two hours"
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "計画錯誤",
+    "big_en": "PLANNING FALLACY",
+    "sub": "WHY WE RUN LATE"
+   },
+   "ja": {
+    "text": "これは「計画錯誤」。人は\nかかる時間を短く見積もる。",
+    "hl": "短く見積もる",
+    "say": "これは、けいかくさくご。人は、かかる時間を、短く見積もる。"
+   },
+   "en": {
+    "text": "It's the \"planning fallacy.\"\nWe always guess too short.",
+    "hl": "underestimate"
+   }
+  },
+  {
+   "scene": "bars",
+   "args": {
+    "values": [
+     34,
+     56
+    ],
+    "labels": [
+     "予想",
+     "実際"
+    ],
+    "labels_en": [
+     "GUESS",
+     "ACTUAL"
+    ],
+    "hl": 1,
+    "label": "DAYS"
+   },
+   "ja": {
+    "text": "卒論の研究では、予想は平均34日。\nでも実際は約56日かかった。",
+    "hl": "約56日",
+    "say": "卒論の研究では、予想は平均、さんじゅうよっか。でも実際は、やく、ごじゅうろくにち、かかった。"
+   },
+   "en": {
+    "text": "In one study, students guessed\n34 days for a thesis. It took 56.",
+    "hl": "56"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "think",
+    "cloud": "次は大丈夫",
+    "cloud_en": "This time is different"
+   },
+   "ja": {
+    "text": "しかも「次はうまくいく」と\n毎回思ってしまう。",
+    "hl": "毎回"
+   },
+   "en": {
+    "text": "And every time, we think\n\"this time will be different.\"",
+    "hl": "every time"
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {
+    "label": "x 1.5"
+   },
+   "ja": {
+    "text": "だからコツは、見積もりを\n1.5倍にしておくこと。",
+    "hl": "1.5倍",
+    "say": "だからコツは、見積もりを、いってんごばいにしておくこと。"
+   },
+   "en": {
+    "text": "So here's the trick:\nmultiply your guess by 1.5.",
+    "hl": "1.5"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "メール 20分",
+     "資料づくり 90分",
+     "買い物 45分"
+    ],
+    "items_en": [
+     "Email: 20 min",
+     "Slides: 90 min",
+     "Groceries: 45 min"
+    ],
+    "tick": false
+   },
+   "ja": {
+    "text": "ToDoの横に、1.5倍した\n時間を書いておく。",
+    "hl": "時間を書いて",
+    "say": "トゥドゥーの横に、いってんごばいした時間を、書いておく。"
+   },
+   "en": {
+    "text": "Write that 1.5x time\nnext to each to-do.",
+    "hl": "1.5x time"
+   }
+  },
+  {
+   "scene": "boulder",
+   "args": {
+    "pieces": 4,
+    "label": "BREAK IT DOWN"
+   },
+   "ja": {
+    "text": "大きなタスクは小さく分けると、\n見積もりがずれにくい。",
+    "hl": "小さく分ける"
+   },
+   "en": {
+    "text": "Break big tasks into small steps.\nYour guesses get more accurate.",
+    "hl": "small steps"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホを開いた瞬間、\n見積もりは全部くずれる。",
+    "hl": "全部くずれる"
+   },
+   "en": {
+    "text": "But once you open your phone,\nall your estimates fall apart.",
+    "hl": "fall apart"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "cheer",
+    "hero": true
+   },
+   "ja": {
+    "text": "時間に余白を。予定どおりに\n終わる日が、きっと増える。",
+    "hl": "余白"
+   },
+   "en": {
+    "text": "Give your plans some room.\nYou'll finish on time more often.",
+    "hl": "some room"
+   }
+  }
+ ]
+}
