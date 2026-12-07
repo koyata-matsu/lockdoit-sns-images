@@ -1,0 +1,42 @@
+{
+ "id": "a030",
+ "theme": "行動・先延ばし",
+ "ending": "C",
+ "hud": {"ja": "MOOD, NOT LAZINESS", "en": "MOOD, NOT LAZINESS"},
+ "caption": {
+  "ja": "先延ばしは怠けじゃなく「イヤな気分から逃げたい」が原因🌀 気持ちに名前をつける・最初は開くだけ・前回の自分を許す、の3つで動き出せる。保存して📌 App Storeで「Lock Do it」🔍 #先延ばし #習慣化 #自己啓発 #LockDoit VOICEVOX:青山龍星",
+  "en": "Procrastination isn't laziness. It's escaping a bad feeling 🌀 Name the feeling, make step one tiny, and forgive last time. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #procrastination #productivity #habits #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "slump", "cloud": "あとでやろ…", "cloud_en": "Later..."},
+   "ja": {"text": "先延ばしするのは、\n怠けてるからじゃない。", "hl": "怠けてるからじゃない"},
+   "en": {"text": "You don't procrastinate\nbecause you're lazy.", "hl": "lazy"}},
+  {"scene": "title", "args": {"big": "気分", "big_en": "MOOD", "sub": "MOOD REPAIR"},
+   "ja": {"text": "研究では、イヤな気分から\n逃げたいのが原因とされる。", "hl": "イヤな気分"},
+   "en": {"text": "Research says it's about\nescaping a bad feeling.", "hl": "escaping a bad feeling"}},
+  {"scene": "boulder", "args": {"split": false, "label": "STILL THERE"},
+   "ja": {"text": "でも逃げても、やることは残る。\nあとでもっとしんどくなる。", "hl": "もっとしんどくなる"},
+   "en": {"text": "But the task is still there,\nand later it feels worse.", "hl": "feels worse"}},
+  {"scene": "bulb", "args": {"label": "LIGHTEN THE MOOD"},
+   "ja": {"text": "だから、やる気を出すより\n気分を軽くするのが近道。", "hl": "気分を軽くする"},
+   "en": {"text": "So don't chase motivation.\nLighten the feeling instead.", "hl": "Lighten the feeling"}},
+  {"scene": "checklist", "args": {"items": ["気持ちに名前をつける", "ファイルを開くだけ", "前回の自分を許す"], "items_en": ["Name the feeling", "Just open the file", "Forgive last time"]},
+   "ja": {"text": "やり方はかんたん、3つだけ。", "hl": "3つだけ", "say": "やり方はかんたん、みっつだけ。"},
+   "en": {"text": "Here are 3 easy ways.", "hl": "3 easy ways"}},
+  {"scene": "person", "args": {"pose": "think", "cloud": "めんどい", "cloud_en": "Ugh, boring"},
+   "ja": {"text": "1つ目、「めんどい」と\n気持ちに名前をつける。", "hl": "名前をつける", "say": "ひとつ目、めんどい、と気持ちに名前をつける。"},
+   "en": {"text": "One: name the feeling,\nlike \"This is boring.\"", "hl": "name the feeling"}},
+  {"scene": "stairs", "args": {"steps": 3, "label": "JUST OPEN IT"},
+   "ja": {"text": "2つ目、最初の一歩は\n「ファイルを開くだけ」。", "hl": "ファイルを開くだけ", "say": "ふたつ目、最初の一歩は、ファイルを開くだけ。"},
+   "en": {"text": "Two: make step one tiny,\nlike just opening the file.", "hl": "just opening the file"}},
+  {"scene": "battery", "args": {"from": 0.3, "to": 0.75, "label": "SELF-FORGIVENESS"},
+   "ja": {"text": "3つ目、前に先延ばしした\n自分を許す。次がラクになる。", "hl": "自分を許す", "say": "みっつ目、前に先延ばしした自分を許す。次がラクになる。"},
+   "en": {"text": "Three: forgive last time.\nNext time gets easier.", "hl": "forgive"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開いた瞬間、\n気分の逃げ道が無限に出てくる。", "hl": "逃げ道"},
+   "en": {"text": "But open your phone, and\nthere's an endless escape.", "hl": "endless escape"}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "hero": true},
+   "ja": {"text": "やる気を待たずに、\n気分を軽くして始めよう。", "hl": "気分を軽くして"},
+   "en": {"text": "Don't wait for motivation.\nLighten up, and begin.", "hl": "begin"}}
+ ]
+}

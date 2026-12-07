@@ -1,0 +1,42 @@
+{
+ "id": "a031",
+ "theme": "本の内容",
+ "ending": "A",
+ "hud": {"ja": "FAST & SLOW", "en": "FAST & SLOW"},
+ "caption": {
+  "ja": "バットとボールの問題、パッと答えた？⚾ 『Thinking, Fast and Slow』（Daniel Kahneman）の「速い頭」と「遅い頭」。大事な決めごとは頭が元気なときに、パッと出た答えには「ほんとに？」。保存して📌 App Storeで「Lock Do it」🔍 #本の紹介 #心理学 #自己啓発 #LockDoit VOICEVOX:青山龍星",
+  "en": "Did you say 10 cents? ⚾ Daniel Kahneman's \"Thinking, Fast and Slow\": your fast mind and your slow mind. Make big decisions when your mind is fresh, and ask \"Really?\" when an answer pops up. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #booktok #psychology #selfimprovement #lockdoit"
+ },
+ "lines": [
+  {"scene": "title", "args": {"big": "¥1,100", "big_en": "$1.10", "sub": "BAT + BALL"},
+   "ja": {"text": "バットとボールで1100円。\nバットはボールより1000円高い。", "hl": "1000円高い", "say": "バットとボールで、せんひゃくえん。バットはボールより、せんえん高い。"},
+   "en": {"text": "A bat and a ball cost $1.10.\nThe bat costs $1 more.", "hl": "$1 more"}},
+  {"scene": "person", "args": {"pose": "think", "cloud": "100円？", "cloud_en": "10 cents?"},
+   "ja": {"text": "ボールはいくら？\nパッと「100円」と思った？", "hl": "100円", "say": "ボールはいくら？パッと、ひゃくえん、と思った？"},
+   "en": {"text": "How much is the ball?\nDid you think 10 cents?", "hl": "10 cents"}},
+  {"scene": "bulb", "args": {"label": "¥50", "label_en": "5 CENTS"},
+   "ja": {"text": "正解は50円。\n速い頭が、まちがえた。", "hl": "50円", "say": "正解は、ごじゅうえん。速い頭が、まちがえた。"},
+   "en": {"text": "It's 5 cents.\nYour fast brain got fooled.", "hl": "5 cents"}},
+  {"scene": "book", "args": {"title": "Thinking, Fast and Slow", "author": "Daniel Kahneman"},
+   "ja": {"text": "ノーベル賞のKahnemanいわく、\n頭には2つのモードがある。", "hl": "2つのモード", "say": "ノーベル賞のカーネマンいわく、頭には、ふたつのモードがある。"},
+   "en": {"text": "Nobel winner Daniel Kahneman:\nyour mind has two modes.", "hl": "two modes"}},
+  {"scene": "split", "args": {"left": "速い頭", "right": "遅い頭", "left_en": "FAST", "right_en": "SLOW", "left_pose": "stand", "right_pose": "think"},
+   "ja": {"text": "速い頭は直感でラク。\n遅い頭はじっくり考えるけど疲れる。", "hl": "疲れる"},
+   "en": {"text": "Fast is easy and automatic.\nSlow thinks hard, but tires out.", "hl": "tires out"}},
+  {"scene": "battery", "args": {"from": 0.8, "to": 0.2, "label": "SLOW MODE"},
+   "ja": {"text": "疲れてると遅い頭が休んで、\n速い頭まかせになりやすい。", "hl": "速い頭まかせ"},
+   "en": {"text": "When you're tired, slow rests\nand fast takes over.", "hl": "fast takes over"}},
+  {"scene": "clock", "args": {"spin": 2, "label": "FRESH MIND"},
+   "ja": {"text": "だから大事な決めごとは、\n頭が元気な時間にする。", "hl": "頭が元気な時間"},
+   "en": {"text": "So make big decisions\nwhen your mind is fresh.", "hl": "mind is fresh"}},
+  {"scene": "target", "args": {"label": "SLOW DOWN"},
+   "ja": {"text": "パッと答えが出たら、\n一度「ほんとに？」と聞く。", "hl": "ほんとに？"},
+   "en": {"text": "When an answer pops up fast,\nask yourself, \"Really?\"", "hl": "Really?"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホは速い頭をつつく。\n気づけば指が勝手に開いてる。", "hl": "勝手に開いてる"},
+   "en": {"text": "But your phone pokes fast mode.\nYour thumb opens apps on its own.", "hl": "on its own"}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "hero": true},
+   "ja": {"text": "ここぞの場面では、\n遅い頭を呼び出そう。", "hl": "遅い頭を呼び出そう"},
+   "en": {"text": "When it matters,\ncall on your slow mind.", "hl": "slow mind"}}
+ ]
+}
