@@ -576,12 +576,12 @@
    "ending": "A",
    "ja": {
     "file": "videos/auto/out/a028_ja.mp4",
-    "status": "review",
+    "status": "ok",
     "slot": null
    },
    "en": {
     "file": "videos/auto/out/a028_en.mp4",
-    "status": "review",
+    "status": "ok",
     "slot": null
    },
    "created": "2026-12-06"
@@ -594,12 +594,12 @@
    "ending": "B",
    "ja": {
     "file": "videos/auto/out/a029_ja.mp4",
-    "status": "review",
+    "status": "ok",
     "slot": null
    },
    "en": {
     "file": "videos/auto/out/a029_en.mp4",
-    "status": "review",
+    "status": "ok",
     "slot": null
    },
    "created": "2026-12-06"
@@ -612,12 +612,12 @@
    "ending": "C",
    "ja": {
     "file": "videos/auto/out/a030_ja.mp4",
-    "status": "review",
+    "status": "ok",
     "slot": null
    },
    "en": {
     "file": "videos/auto/out/a030_en.mp4",
-    "status": "review",
+    "status": "ok",
     "slot": null
    },
    "created": "2026-12-07"
@@ -630,12 +630,12 @@
    "ending": "A",
    "ja": {
     "file": "videos/auto/out/a031_ja.mp4",
-    "status": "review",
+    "status": "ok",
     "slot": null
    },
    "en": {
     "file": "videos/auto/out/a031_en.mp4",
-    "status": "review",
+    "status": "ok",
     "slot": null
    },
    "created": "2026-12-07"
