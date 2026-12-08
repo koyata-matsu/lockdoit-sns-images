@@ -1,0 +1,42 @@
+{
+ "id": "a032",
+ "theme": "自己啓発",
+ "ending": "B",
+ "hud": {"ja": "GRATITUDE LETTER", "en": "GRATITUDE LETTER"},
+ "caption": {
+  "ja": "幸せになる練習で、いちばん効いたのは「感謝の手紙」✉️ 心理学者 Martin Seligman らの研究では、お世話になった人に手紙を書いて届けると、幸せな気分が上がって1か月ほど続いた。今日ひとり思い浮かべてみて。保存して📌 App Storeで「Lock Do it」🔍 #自己啓発 #心理学 #感謝 #LockDoit VOICEVOX:青山龍星",
+  "en": "The happiness exercise that worked best? A thank-you letter ✉️ In Martin Seligman's research, writing and delivering a gratitude letter boosted happiness, and it lasted about a month. Who would you write to? Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #selfimprovement #psychology #gratitude #lockdoit"
+ },
+ "lines": [
+  {"scene": "title", "args": {"big": "1通", "big_en": "1 LETTER", "sub": "GRATITUDE"},
+   "ja": {"text": "幸せになる練習で、\nいちばん効いたのは手紙。", "hl": "手紙", "say": "幸せになる練習で、いちばん効いたのは、手紙。"},
+   "en": {"text": "The happiness exercise that\nworked best? A letter.", "hl": "A letter"}},
+  {"scene": "bulb", "args": {"label": "SELIGMAN 2005"},
+   "ja": {"text": "心理学者Seligmanらが、\nいくつかの方法を比べた。", "hl": "比べた", "say": "心理学者のセリグマンらが、いくつかの方法を比べた。"},
+   "en": {"text": "Psychologist Martin Seligman\ncompared several exercises.", "hl": "compared"}},
+  {"scene": "person", "args": {"pose": "sit", "cloud": "ありがとう", "cloud_en": "THANK YOU"},
+   "ja": {"text": "お世話になった人に、\n感謝の手紙を書いて届ける。", "hl": "感謝の手紙"},
+   "en": {"text": "Write a thank-you letter\nto someone who helped you.", "hl": "thank-you letter"}},
+  {"scene": "battery", "args": {"from": 0.35, "to": 0.9, "label": "HAPPINESS"},
+   "ja": {"text": "すると幸せな気分が上がり、\n1か月ほど続いた。", "hl": "1か月ほど続いた", "say": "すると幸せな気分が上がり、いっかげつほど続いた。"},
+   "en": {"text": "Happiness went up, and the boost\nlasted about a month.", "hl": "about a month"}},
+  {"scene": "split", "args": {"left": "相手", "right": "自分", "left_en": "THEM", "right_en": "YOU", "left_pose": "cheer", "right_pose": "cheer"},
+   "ja": {"text": "感謝は、受け取る人だけでなく\n書いた自分も元気にする。", "hl": "書いた自分も"},
+   "en": {"text": "Gratitude lifts not just them,\nbut you, the writer.", "hl": "you, the writer"}},
+  {"scene": "checklist", "args": {"items": ["相手を1人決める", "具体的に書く", "届ける"], "items_en": ["Pick one person", "Be specific", "Deliver it"]},
+   "ja": {"text": "やり方は簡単。\n1人決めて、具体的に書く。", "hl": "具体的に書く", "say": "やり方は簡単。ひとり決めて、具体的に書く。"},
+   "en": {"text": "It's simple. Pick one person,\nand be specific.", "hl": "be specific"}},
+  {"scene": "clock", "args": {"spin": 1, "label": "10 MIN"},
+   "ja": {"text": "「あの一言に救われた」\nみたいに、10分でいい。", "hl": "10分でいい", "say": "あの一言に救われた、みたいに、じゅっぷんでいい。"},
+   "en": {"text": "Like \"Your words saved me.\"\nTen minutes is enough.", "hl": "Ten minutes"}},
+  {"scene": "door", "args": {"label": "DELIVER IT"},
+   "ja": {"text": "できれば会って読む。\n無理ならメッセージでもOK。", "hl": "メッセージでもOK", "say": "できれば会って読む。無理なら、メッセージでもオーケー。"},
+   "en": {"text": "Read it in person if you can.\nA message works too.", "hl": "A message works too"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開くと、\n人と比べる投稿ばかり。", "hl": "人と比べる投稿"},
+   "en": {"text": "But open your phone, and it's\nall posts to compare yourself to.", "hl": "compare"}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "hero": true},
+   "ja": {"text": "今日、ありがとうを\nひとつ言葉にしてみよう。", "hl": "ありがとう"},
+   "en": {"text": "Today, put one \"thank you\"\ninto words.", "hl": "thank you"}}
+ ]
+}

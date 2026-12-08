@@ -1,0 +1,42 @@
+{
+ "id": "a033",
+ "theme": "ToDo・やることの整理",
+ "ending": "C",
+ "hud": {"ja": "EAT THAT FROG", "en": "EAT THAT FROG"},
+ "caption": {
+  "ja": "ToDo、簡単なものから片づけてない？🐸 Brian Tracy『Eat That Frog!』の考え方：いちばん大事で気が重いタスク＝カエルを、朝いちばんに。前の夜にカエルを1つ決めておくのがコツ。保存して📌 App Storeで「Lock Do it」🔍 #ToDoリスト #タスク管理 #習慣化 #LockDoit VOICEVOX:青山龍星",
+  "en": "Do you start with the easy tasks? 🐸 Brian Tracy's \"Eat That Frog!\": do your most important, most dreaded task first thing in the morning. Pick tomorrow's frog the night before. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #productivity #todolist #timemanagement #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "think", "cloud": "簡単なのから", "cloud_en": "EASY ONES FIRST"},
+   "ja": {"text": "ToDo、簡単なものから\n片づけてない？", "hl": "簡単なもの", "say": "トゥドゥー、簡単なものから片づけてない？"},
+   "en": {"text": "Do you start your to-do list\nwith the easy stuff?", "hl": "easy stuff"}},
+  {"scene": "clock", "args": {"spin": 3, "label": "5 PM"},
+   "ja": {"text": "気づけば夕方、\n大事な1つが手つかず。", "hl": "手つかず", "say": "気づけば夕方、大事なひとつが手つかず。"},
+   "en": {"text": "By evening, the one big task\nis still untouched.", "hl": "still untouched"}},
+  {"scene": "battery", "args": {"from": 0.9, "to": 0.2, "label": "ENERGY"},
+   "ja": {"text": "夕方は疲れていて、\n重いことほど手がつかない。", "hl": "重いことほど"},
+   "en": {"text": "By then you're tired,\nand big tasks feel heavier.", "hl": "heavier"}},
+  {"scene": "book", "args": {"title": "Eat That Frog!", "author": "Brian Tracy"},
+   "ja": {"text": "Brian Tracyの本の答えは、\n「カエルを先に食べろ」。", "hl": "カエルを先に食べろ", "say": "ブライアン・トレーシーの本の答えは、カエルを先に食べろ。"},
+   "en": {"text": "Brian Tracy's answer:\n\"Eat that frog\" first.", "hl": "Eat that frog"}},
+  {"scene": "boulder", "args": {"split": false, "label": "THE FROG"},
+   "ja": {"text": "カエルとは、いちばん大事で\nいちばん気が重いタスク。", "hl": "いちばん気が重い"},
+   "en": {"text": "The frog is your most important,\nmost dreaded task.", "hl": "most dreaded"}},
+  {"scene": "target", "args": {"label": "ONE FROG"},
+   "ja": {"text": "前の夜に、明日のカエルを\n1つだけ決めておく。", "hl": "1つだけ", "say": "前の夜に、明日のカエルを、ひとつだけ決めておく。"},
+   "en": {"text": "The night before, pick\njust one frog for tomorrow.", "hl": "just one frog"}},
+  {"scene": "door", "args": {"label": "FROG FIRST"},
+   "ja": {"text": "朝はメールより先に、\nカエルから始める。", "hl": "カエルから始める"},
+   "en": {"text": "In the morning, before email,\nstart with the frog.", "hl": "start with the frog"}},
+  {"scene": "bars", "args": {"values": [9, 4, 3, 2], "labels": ["FROG", "B", "C", "D"], "hl": 0, "label": "AFTER THE FROG"},
+   "ja": {"text": "一番重いのが終われば、\nあとは下り坂。", "hl": "下り坂"},
+   "en": {"text": "Once the hardest is done,\nthe rest is downhill.", "hl": "downhill"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でも朝スマホを開くと、\nカエルはまた明日へ。", "hl": "また明日へ"},
+   "en": {"text": "But check your phone first,\nand the frog waits till tomorrow.", "hl": "tomorrow"}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "hero": true},
+   "ja": {"text": "明日の朝は、\nカエルから食べよう。", "hl": "カエルから"},
+   "en": {"text": "Tomorrow morning,\neat your frog first.", "hl": "eat your frog"}}
+ ]
+}
