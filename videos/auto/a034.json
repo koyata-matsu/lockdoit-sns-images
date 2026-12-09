@@ -1,0 +1,42 @@
+{
+ "id": "a034",
+ "theme": "自己効力感",
+ "ending": "A",
+ "hud": {"ja": "VOTE FOR YOURSELF", "en": "VOTE FOR YOURSELF"},
+ "caption": {
+  "ja": "「自分は続かない人」と思い込んでない？🗳️ James Clear『Atomic Habits』の考え方：1回の行動は、なりたい自分への「1票」。完璧じゃなくていい、多数決で勝てばいい。本1ページ・腕立て1回の小さな1票から。保存して📌 App Storeで「Lock Do it」🔍 #自己効力感 #習慣化 #AtomicHabits #LockDoit VOICEVOX:青山龍星",
+  "en": "Think you're \"just not a consistent person\"? 🗳️ From James Clear's \"Atomic Habits\": every action is a vote for the person you want to become. You don't need to be perfect, just win the majority. Start with tiny votes: one page, one push-up. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #atomichabits #selfbelief #habits #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "think", "cloud": "どうせ続かない", "cloud_en": "I always quit..."},
+   "ja": {"text": "「自分は続かない人だ」って\n思い込んでない？", "hl": "続かない人"},
+   "en": {"text": "Do you believe you're\n\"just not a consistent person\"?", "hl": "not a consistent person"}},
+  {"scene": "book", "args": {"title": "Atomic Habits", "author": "James Clear"},
+   "ja": {"text": "『Atomic Habits』の\nJames Clearはこう言う。", "hl": "Atomic Habits", "say": "アトミック・ハビッツの、ジェームズ・クリアーはこう言う。"},
+   "en": {"text": "James Clear puts it this way\nin \"Atomic Habits.\"", "hl": "Atomic Habits"}},
+  {"scene": "title", "args": {"big": "1票", "big_en": "1 VOTE", "sub": "IDENTITY"},
+   "ja": {"text": "1回の行動は、なりたい自分への\n「1票」になる。", "hl": "「1票」", "say": "いっかいの行動は、なりたい自分への、いっぴょうになる。"},
+   "en": {"text": "Every action is a vote\nfor who you want to become.", "hl": "a vote"}},
+  {"scene": "bars", "args": {"values": [1, 3, 6, 10], "labels": ["DAY 1", "DAY 7", "DAY 14", "DAY 30"], "hl": 3, "label": "VOTES"},
+   "ja": {"text": "票が集まるほど、\n「自分はできる」と信じられる。", "hl": "「自分はできる」"},
+   "en": {"text": "The more votes you collect,\nthe more you believe \"I can.\"", "hl": "\"I can.\""}},
+  {"scene": "split", "args": {"left": "全部ダメ", "right": "1票入った", "left_en": "ALL OR NOTHING", "right_en": "ONE MORE VOTE", "left_pose": "slump", "right_pose": "cheer"},
+   "ja": {"text": "完璧じゃなくていい。\n多数決で勝てばいい。", "hl": "多数決で勝てばいい"},
+   "en": {"text": "You don't need to be perfect.\nJust win the majority.", "hl": "win the majority"}},
+  {"scene": "checklist", "args": {"items": ["本を1ページ", "腕立て1回", "机を拭く"], "items_en": ["Read 1 page", "1 push-up", "Wipe the desk"]},
+   "ja": {"text": "まずは小さな1票から。\n本を1ページ、腕立て1回。", "hl": "小さな1票", "say": "まずは小さないっぴょうから。本をいちページ、腕立ていっかい。"},
+   "en": {"text": "Start with tiny votes.\nOne page. One push-up.", "hl": "tiny votes"}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "cloud": "読書する人、1票", "cloud_en": "+1 READER"},
+   "ja": {"text": "終わったら心の中で\n「読書する人、1票」。", "hl": "1票", "say": "終わったら心の中で、読書する人、いっぴょう。"},
+   "en": {"text": "When you're done, think:\n\"One vote for reader.\"", "hl": "One vote"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開くと、\nその1票が入らないまま夜に。", "hl": "1票が入らない", "say": "でもスマホを開くと、そのいっぴょうが入らないまま夜に。"},
+   "en": {"text": "But open your phone,\nand the day ends with no vote.", "hl": "no vote"}},
+  {"scene": "chain", "args": {"n": 21, "label": "VOTES"},
+   "ja": {"text": "1票ずつ重ねれば、\n「できる自分」は育っていく。", "hl": "「できる自分」", "say": "いっぴょうずつ重ねれば、できる自分は育っていく。"},
+   "en": {"text": "Vote by vote,\nthe \"I can\" version of you grows.", "hl": "\"I can\""}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "hero": true},
+   "ja": {"text": "今日、なりたい自分に\n1票入れよう。", "hl": "1票入れよう", "say": "今日、なりたい自分に、いっぴょう入れよう。"},
+   "en": {"text": "Today, cast one vote\nfor who you want to be.", "hl": "cast one vote"}}
+ ]
+}

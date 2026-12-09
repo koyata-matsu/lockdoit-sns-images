@@ -1,0 +1,42 @@
+{
+ "id": "a035",
+ "theme": "行動・先延ばし",
+ "ending": "B",
+ "hud": {"ja": "MINI DEADLINES", "en": "MINI DEADLINES"},
+ "caption": {
+  "ja": "締切まで1か月あるのに、前日に焦ってない？📅 Dan Arielyの学生の実験では、締切を等間隔に分けた組がいちばん成績が良く、最後に1つだけの組が最下位。大きな締切は週ごとのミニ締切に割って、カレンダーに日付で書こう。保存して📌 App Storeで「Lock Do it」🔍 #先延ばし #締切 #時間管理 #LockDoit VOICEVOX:青山龍星",
+  "en": "A month until the deadline, yet you panic the night before? 📅 In a study by Dan Ariely, students with evenly spaced deadlines did best, and those with one final deadline did worst. Split big deadlines into weekly mini deadlines and put them on your calendar. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #procrastination #productivity #timemanagement #lockdoit"
+ },
+ "lines": [
+  {"scene": "clock", "args": {"spin": 4, "label": "DEADLINE"},
+   "ja": {"text": "締切まで1か月あるのに、\nなぜか前日に焦ってない？", "hl": "前日に焦って", "say": "締切まで、いっかげつあるのに、なぜか前日に焦ってない？"},
+   "en": {"text": "A month until the deadline,\nyet you panic the night before?", "hl": "the night before"}},
+  {"scene": "person", "args": {"pose": "phone", "cloud": "まだ大丈夫", "cloud_en": "Plenty of time"},
+   "ja": {"text": "締切が遠いと、\n脳は「まだ大丈夫」と思う。", "hl": "「まだ大丈夫」"},
+   "en": {"text": "When a deadline is far away,\nyour brain says \"later.\"", "hl": "later"}},
+  {"scene": "book", "args": {"title": "Predictably Irrational", "author": "Dan Ariely"},
+   "ja": {"text": "行動経済学者Dan Arielyは、\n学生で実験した。", "hl": "実験", "say": "行動経済学者ダン・アリエリーは、学生で実験した。"},
+   "en": {"text": "Behavioral economist Dan Ariely\ntested this with students.", "hl": "tested"}},
+  {"scene": "bars", "args": {"values": [9, 6, 4], "labels": ["SPACED", "SELF-SET", "ONE"], "hl": 0, "label": "RESULTS"},
+   "ja": {"text": "締切を分けた組がいちばん良く、\n最後に1つだけの組が最下位。", "hl": "いちばん良く", "say": "締切を分けた組がいちばん良く、最後にひとつだけの組が最下位。"},
+   "en": {"text": "Spaced deadlines did best.\nOne final deadline did worst.", "hl": "did best"}},
+  {"scene": "boulder", "args": {"pieces": 4, "label": "1 MONTH"},
+   "ja": {"text": "だから大きな締切は、\n小さく割ろう。", "hl": "小さく割ろう"},
+   "en": {"text": "So break one big deadline\ninto small ones.", "hl": "small ones"}},
+  {"scene": "checklist", "args": {"items": ["1週目：構成", "2週目：下書き", "3週目：仕上げ"], "items_en": ["Week 1: Outline", "Week 2: Draft", "Week 3: Polish"]},
+   "ja": {"text": "週ごとに「ここまで」と\nミニ締切を決める。", "hl": "ミニ締切"},
+   "en": {"text": "Set a mini deadline\nfor each week.", "hl": "mini deadline"}},
+  {"scene": "target", "args": {"label": "ON THE CALENDAR"},
+   "ja": {"text": "ミニ締切は、カレンダーに\n日付で書いておく。", "hl": "日付で"},
+   "en": {"text": "Put each one on your calendar\nwith a date.", "hl": "with a date"}},
+  {"scene": "split", "args": {"left": "いつか", "right": "今週金曜", "left_en": "SOMEDAY", "right_en": "BY FRIDAY", "left_pose": "phone", "right_pose": "cheer"},
+   "ja": {"text": "「いつか」より\n「今週金曜まで」が動ける。", "hl": "「今週金曜まで」", "say": "いつかより、今週金曜までのほうが動ける。"},
+   "en": {"text": "\"By Friday\" moves you\nmore than \"someday.\"", "hl": "By Friday"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開くと、\nミニ締切もすぐ溶けていく。", "hl": "すぐ溶けていく"},
+   "en": {"text": "But open your phone,\nand mini deadlines melt away.", "hl": "melt away"}},
+  {"scene": "stairs", "args": {"steps": 4, "label": "STEP BY STEP"},
+   "ja": {"text": "締切を刻めば、\n1か月の仕事も前日に焦らない。", "hl": "締切を刻めば", "say": "締切を刻めば、いっかげつの仕事も前日に焦らない。"},
+   "en": {"text": "Slice your deadlines,\nand no more last-night panic.", "hl": "Slice your deadlines"}}
+ ]
+}

@@ -675,6 +675,42 @@
     "slot": null
    },
    "created": "2026-12-08"
+  },
+  {
+   "id": "a034",
+   "theme": "自己効力感",
+   "title_ja": "1回の行動は、なりたい自分への1票（Atomic Habits）",
+   "title_en": "Every action is a vote (Atomic Habits)",
+   "ending": "A",
+   "ja": {
+    "file": "videos/auto/out/a034_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a034_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-09"
+  },
+  {
+   "id": "a035",
+   "theme": "行動・先延ばし",
+   "title_ja": "大きな締切はミニ締切に割る（Arielyの実験）",
+   "title_en": "Split big deadlines into mini ones (Ariely)",
+   "ending": "B",
+   "ja": {
+    "file": "videos/auto/out/a035_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a035_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-09"
   }
  ]
 }
