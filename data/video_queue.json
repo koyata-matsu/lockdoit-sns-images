@@ -711,6 +711,42 @@
     "slot": null
    },
    "created": "2026-12-09"
+  },
+  {
+   "id": "a036",
+   "theme": "本の内容",
+   "title_ja": "『Grit』才能よりやり抜く力（むずかしいことルール）",
+   "title_en": "\"Grit\": Grit beats talent (the Hard Thing Rule)",
+   "ending": "C",
+   "ja": {
+    "file": "videos/auto/out/a036_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a036_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-10"
+  },
+  {
+   "id": "a037",
+   "theme": "自己啓発",
+   "title_ja": "人のためにお金・親切を使うと幸せになる（Dunnの実験）",
+   "title_en": "Spend on others to feel happier (Dunn's study)",
+   "ending": "A",
+   "ja": {
+    "file": "videos/auto/out/a037_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a037_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-10"
   }
  ]
 }

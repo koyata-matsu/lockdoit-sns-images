@@ -1,0 +1,42 @@
+{
+ "id": "a036",
+ "theme": "本の内容",
+ "ending": "C",
+ "hud": {"ja": "GRIT", "en": "GRIT"},
+ "caption": {
+  "ja": "才能があるのに続かない人、才能がなくても続く人。差は何？💪 心理学者Angela Duckworthの『Grit』によると、大事なのは「やり抜く力」。著者の家の「むずかしいことルール」は今日からまねできる。保存して📌 App Storeで「Lock Do it」🔍 #本の紹介 #やり抜く力 #習慣化 #LockDoit VOICEVOX:青山龍星",
+  "en": "Talent fades, grit stays. 💪 In \"Grit,\" psychologist Angela Duckworth shows passion and perseverance matter more than talent. Try her family's Hard Thing Rule starting today. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #booktok #grit #selfimprovement #lockdoit"
+ },
+ "lines": [
+  {"scene": "title", "args": {"big": "才能？", "big_en": "TALENT?", "sub": "WHAT REALLY MATTERS"},
+   "ja": {"text": "才能があるのに続かない人と、\n才能がなくても続く人。", "hl": "続く人"},
+   "en": {"text": "Some have talent but quit.\nSome don't, but keep going.", "hl": "keep going"}},
+  {"scene": "book", "args": {"title": "Grit", "author": "Angela Duckworth"},
+   "ja": {"text": "心理学者Duckworthの\n本『Grit』に答えがある。", "hl": "『Grit』", "say": "心理学者ダックワースの本、グリットに答えがある。"},
+   "en": {"text": "Psychologist Angela Duckworth\nanswers this in \"Grit.\"", "hl": "Grit"}},
+  {"scene": "split", "args": {"left": "才能", "right": "やり抜く力", "left_en": "TALENT", "right_en": "GRIT", "left_pose": "stand", "right_pose": "cheer"},
+   "ja": {"text": "大事なのは才能より、\n情熱と粘り強さ＝やり抜く力。", "hl": "やり抜く力", "say": "大事なのは才能より、情熱と粘り強さ。つまり、やり抜く力。"},
+   "en": {"text": "Not talent, but passion\nand perseverance: grit.", "hl": "grit"}},
+  {"scene": "stairs", "args": {"steps": 5, "label": "WEST POINT"},
+   "ja": {"text": "陸軍士官学校のきびしい訓練でも、\n残る人を当てたのはこの力。", "hl": "残る人", "say": "陸軍士官学校のきびしい訓練でも、最後まで残る人を当てたのは、この力。"},
+   "en": {"text": "At West Point, grit predicted\nwho survived tough training.", "hl": "who survived"}},
+  {"scene": "checklist", "args": {"items": ["1つ続ける", "区切りまでやめない", "自分で選ぶ"], "items_en": ["Do one hard thing", "Don't quit midway", "You choose it"]},
+   "ja": {"text": "著者の家には\n「むずかしいことルール」がある。", "hl": "むずかしいことルール"},
+   "en": {"text": "Her family follows\nthe \"Hard Thing Rule.\"", "hl": "Hard Thing Rule"}},
+  {"scene": "person", "args": {"pose": "think", "cloud": "何にしよう？", "cloud_en": "Which one?"},
+   "ja": {"text": "①練習がいるむずかしいことを、\nみんな1つ続ける。", "hl": "1つ続ける", "say": "ひとつ。練習がいるむずかしいことを、みんな、ひとつ続ける。"},
+   "en": {"text": "1. Everyone does one hard thing\nthat takes practice.", "hl": "one hard thing"}},
+  {"scene": "clock", "args": {"spin": 3, "label": "UNTIL THE SEASON ENDS"},
+   "ja": {"text": "②やめてもいい。でも、\nシーズンなど区切りまでは続ける。", "hl": "区切りまでは", "say": "ふたつ。やめてもいい。でも、シーズンなど区切りまでは続ける。"},
+   "en": {"text": "2. You can quit, but only\nat a natural stopping point.", "hl": "natural stopping point"}},
+  {"scene": "target", "args": {"label": "YOUR CHOICE"},
+   "ja": {"text": "③何をやるかは、\n自分で選ぶ。", "hl": "自分で選ぶ", "say": "みっつ。何をやるかは、自分で選ぶ。"},
+   "en": {"text": "3. You pick\nyour own hard thing.", "hl": "You pick"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開いた瞬間、\nその練習時間が消えていく。", "hl": "消えていく"},
+   "en": {"text": "But open your phone,\nand practice time disappears.", "hl": "disappears"}},
+  {"scene": "curve", "args": {},
+   "ja": {"text": "才能は選べないけど、\nやり抜く力は育てられる。", "hl": "育てられる"},
+   "en": {"text": "You can't choose talent,\nbut you can grow grit.", "hl": "grow grit"}}
+ ]
+}

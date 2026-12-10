@@ -1,0 +1,42 @@
+{
+ "id": "a037",
+ "theme": "自己啓発",
+ "ending": "A",
+ "hud": {"ja": "GIVE TO BE HAPPY", "en": "GIVE TO BE HAPPY"},
+ "caption": {
+  "ja": "もらったお金、自分に使う？人に使う？🎁 Elizabeth Dunnらの実験では、人のために使った人のほうが幸せに。金額は関係なし。Sonja Lyubomirskyの研究では、親切を1日にまとめて5つやると幸せが増えた。保存して📌 App Storeで「Lock Do it」🔍 #自己啓発 #幸せ #心理学 #LockDoit VOICEVOX:青山龍星",
+  "en": "Spend it on yourself, or on someone else? 🎁 In Elizabeth Dunn's study, people who spent on others felt happier, and the amount didn't matter. Sonja Lyubomirsky found doing 5 kind acts in one day boosted happiness. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #selfimprovement #happiness #psychology #lockdoit"
+ },
+ "lines": [
+  {"scene": "title", "args": {"big": "$5", "sub": "YOU or OTHERS?"},
+   "ja": {"text": "もらったお金、自分に使う？\n人に使う？幸せなのはどっち？", "hl": "幸せなのはどっち"},
+   "en": {"text": "Free money: spend it on you\nor on others? Which feels better?", "hl": "Which feels better"}},
+  {"scene": "clock", "args": {"spin": 2, "label": "BY 5 PM"},
+   "ja": {"text": "ある実験で、5ドルか20ドルを渡し、\nその日の夕方までに使ってもらった。", "hl": "その日の夕方まで", "say": "ある実験で、ごドルか、にじゅうドルを渡し、その日の夕方までに使ってもらった。"},
+   "en": {"text": "In one study, people got $5 or $20\nto spend by 5 p.m. that day.", "hl": "$5 or $20"}},
+  {"scene": "split", "args": {"left": "自分に", "right": "人に", "left_en": "ON ME", "right_en": "ON OTHERS", "left_pose": "phone", "right_pose": "cheer"},
+   "ja": {"text": "半分の人は自分のために、\n半分の人は人のために。", "hl": "人のために"},
+   "en": {"text": "Half spent it on themselves.\nHalf spent it on others.", "hl": "on others"}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "cloud": "うれしい", "cloud_en": "Feels good"},
+   "ja": {"text": "夜、より幸せだったのは\n人のために使った人たち。", "hl": "人のために使った", "say": "夜、より幸せだったのは、人のために使った人たち。"},
+   "en": {"text": "That evening, the happier ones\nhad spent it on others.", "hl": "the happier ones"}},
+  {"scene": "bulb", "args": {"label": "$5 = $20"},
+   "ja": {"text": "しかも金額は関係なかった。\n5ドルでも20ドルでも同じ。", "hl": "金額は関係なかった", "say": "しかも金額は関係なかった。ごドルでも、にじゅうドルでも同じ。"},
+   "en": {"text": "And the amount didn't matter.\n$5 worked just like $20.", "hl": "didn't matter"}},
+  {"scene": "book", "args": {"title": "The How of Happiness", "author": "Sonja Lyubomirsky"},
+   "ja": {"text": "お金じゃなくてもいい。\n親切そのものが効く。", "hl": "親切そのもの"},
+   "en": {"text": "It doesn't have to be money.\nKindness itself works.", "hl": "Kindness itself"}},
+  {"scene": "battery", "args": {"from": 0.3, "to": 0.9, "label": "HAPPINESS"},
+   "ja": {"text": "週に1日、親切を5つまとめて\nやった人は、幸せが増えた。", "hl": "5つまとめて", "say": "週にいちにち、親切をいつつ、まとめてやった人は、幸せが増えた。"},
+   "en": {"text": "People who did 5 kind acts\nin one day each week got happier.", "hl": "5 kind acts"}},
+  {"scene": "checklist", "args": {"items": ["コーヒーをおごる", "席をゆずる", "ありがとうを伝える"], "items_en": ["Buy someone coffee", "Give up your seat", "Say thank you"]},
+   "ja": {"text": "おごる、ゆずる、\n「ありがとう」を伝える。", "hl": "「ありがとう」"},
+   "en": {"text": "Buy a coffee, give up a seat,\nsay \"thank you.\"", "hl": "thank you"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを見てると、\n目の前の人に気づけない。", "hl": "気づけない"},
+   "en": {"text": "But eyes on your phone,\nyou miss the people around you.", "hl": "miss the people"}},
+  {"scene": "person", "args": {"pose": "walk", "to": "cheer", "hero": true},
+   "ja": {"text": "今日、だれかに小さな親切を。\nいちばん得するのは自分。", "hl": "得するのは自分", "say": "今日、だれかに小さな親切を。いちばん得するのは、自分。"},
+   "en": {"text": "Do one small kindness today.\nYou'll gain the most.", "hl": "You'll gain the most"}}
+ ]
+}
