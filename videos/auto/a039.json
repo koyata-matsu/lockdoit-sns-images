@@ -1,0 +1,42 @@
+{
+ "id": "a039",
+ "theme": "自己効力感",
+ "ending": "C",
+ "hud": {"ja": "PROXIMAL GOALS", "en": "PROXIMAL GOALS"},
+ "caption": {
+  "ja": "大きな目標ほど「無理かも」と思う…🎯 BanduraとSchunkの研究では、算数が苦手な子に「毎回6ページ」の近い目標を立てた子のほうが、力も自信も伸びた。ゴールは遠くていい、今日の一歩だけ決めよう。保存して📌 App Storeで「Lock Do it」🔍 #自己効力感 #目標達成 #心理学 #LockDoit VOICEVOX:青山龍星",
+  "en": "The bigger the goal, the more you doubt yourself 🎯 In Bandura & Schunk's study, kids with a near goal (6 pages each session) grew more in skill and confidence. Keep the goal far, just decide today's step. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #selfefficacy #goals #psychology #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "think", "to": "slump", "cloud": "無理かも…", "cloud_en": "Can't do it..."},
+   "ja": {"text": "大きな目標ほど、途中で\n「自分には無理かも」と思う。", "hl": "「自分には無理かも」"},
+   "en": {"text": "The bigger the goal, the more\nyou think, \"Maybe I can't.\"", "hl": "Maybe I can't"}},
+  {"scene": "title", "args": {"big": "42", "sub": "PAGES OF MATH"},
+   "ja": {"text": "ある研究で、算数が苦手な子に\n42ページの問題集を渡した。", "hl": "42ページ", "say": "ある研究で、算数が苦手な子に、よんじゅうにページの問題集を渡した。"},
+   "en": {"text": "In one study, kids who struggled\nwith math got a 42-page workbook.", "hl": "42-page workbook"}},
+  {"scene": "split", "args": {"left": "7回で全部", "right": "毎回6ページ", "left_en": "ALL 42 BY THE END", "right_en": "6 EACH TIME", "left_pose": "think", "right_pose": "cheer"},
+   "ja": {"text": "あるグループは「7回で全部」、\n別のグループは「毎回6ページ」。", "hl": "「毎回6ページ」", "say": "あるグループは、ななかいで全部。別のグループは、毎回ろくページ。"},
+   "en": {"text": "Group A: all 42 by session 7.\nGroup B: 6 pages each session.", "hl": "6 pages each session"}},
+  {"scene": "stairs", "args": {"steps": 7},
+   "ja": {"text": "毎回6ページの子たちは、\n算数の力も自信もぐんと伸びた。", "hl": "自信", "say": "毎回ろくページの子たちは、算数の力も、自信も、ぐんと伸びた。"},
+   "en": {"text": "The 6-a-session kids grew more\nin skill and in confidence.", "hl": "in confidence"}},
+  {"scene": "bulb", "args": {"label": "SMALL WIN = PROOF"},
+   "ja": {"text": "近い目標は、達成するたびに\n「できた」の証拠になるから。", "hl": "「できた」の証拠"},
+   "en": {"text": "Near goals give you proof,\n\"I did it,\" again and again.", "hl": "I did it"}},
+  {"scene": "boulder", "args": {"pieces": 5, "label": "BIG GOAL"},
+   "ja": {"text": "だから大きな目標は、\n今日の分に割っておく。", "hl": "今日の分"},
+   "en": {"text": "So cut your big goal\ninto today's piece.", "hl": "today's piece"}},
+  {"scene": "checklist", "args": {"items": ["今日：英単語20個", "今日：腕立て10回", "今日：本を10ページ"], "items_en": ["Today: 20 words", "Today: 10 push-ups", "Today: read 10 pages"]},
+   "ja": {"text": "「今月で本1冊」より\n「今日は10ページ」。", "hl": "「今日は10ページ」", "say": "今月で本いっさつ、より、今日はじゅっページ。"},
+   "en": {"text": "Not \"a book this month,\"\nbut \"10 pages today.\"", "hl": "10 pages today"}},
+  {"scene": "chain", "args": {"n": 14},
+   "ja": {"text": "毎日の小さな達成が、\n自信を少しずつ積み上げる。", "hl": "積み上げる"},
+   "en": {"text": "Small daily wins stack up\ninto real confidence.", "hl": "real confidence"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開いた瞬間、\n今日の分がどんどん後回しに。", "hl": "後回し"},
+   "en": {"text": "But once you open your phone,\ntoday's piece keeps slipping.", "hl": "keeps slipping"}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "hero": true},
+   "ja": {"text": "ゴールは遠くていい。\n今日の一歩だけ決めよう。", "hl": "今日の一歩"},
+   "en": {"text": "Keep the goal far.\nJust decide today's step.", "hl": "today's step"}}
+ ]
+}

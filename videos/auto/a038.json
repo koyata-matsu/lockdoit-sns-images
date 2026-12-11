@@ -1,0 +1,42 @@
+{
+ "id": "a038",
+ "theme": "ToDo・やることの整理",
+ "ending": "B",
+ "hud": {"ja": "TIME BLOCKING", "en": "TIME BLOCKING"},
+ "caption": {
+  "ja": "ToDoは書いたのに、気づけば夕方…⏰ リストには「何を」はあっても「いつ」がない。Cal Newportがすすめるタイムブロッキングで、ToDoをカレンダーの空き時間に置いてみよう。保存して📌 App Storeで「Lock Do it」🔍 #ToDo #時間管理 #タイムブロッキング #LockDoit VOICEVOX:青山龍星",
+  "en": "Wrote a to-do list, but nothing's done by evening? ⏰ Your list says what, never when. Try Cal Newport's time blocking: drop each to-do into a free calendar slot. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #productivity #timeblocking #todolist #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "stand", "to": "slump", "cloud": "また明日…", "cloud_en": "Tomorrow..."},
+   "ja": {"text": "ToDoは書いたのに、\n気づけば夕方。何も進まない。", "hl": "何も進まない", "say": "トゥドゥーは書いたのに、気づけば夕方。何も進まない。"},
+   "en": {"text": "You wrote a to-do list,\nbut by evening, nothing's done.", "hl": "nothing's done"}},
+  {"scene": "checklist", "args": {"items": ["企画書", "メール返信", "買い物"], "items_en": ["Proposal", "Emails", "Groceries"], "tick": false},
+   "ja": {"text": "リストには「何を」はあっても、\n「いつやるか」が書いてない。", "hl": "「いつやるか」"},
+   "en": {"text": "Your list says what to do,\nbut never when.", "hl": "never when"}},
+  {"scene": "clock", "args": {"spin": 3, "label": "PARKINSON'S LAW", "red": true},
+   "ja": {"text": "仕事は、あるだけの時間を\n使い切るまで膨らんでいく。", "hl": "膨らんでいく", "say": "仕事は、あるだけの時間を、使い切るまで、ふくらんでいく。"},
+   "en": {"text": "Work expands to fill\nall the time you give it.", "hl": "expands"}},
+  {"scene": "book", "args": {"title": "Deep Work", "author": "Cal Newport"},
+   "ja": {"text": "Cal Newportのおすすめは\n「タイムブロッキング」。", "hl": "「タイムブロッキング」", "say": "カル・ニューポートのおすすめは、タイムブロッキング。"},
+   "en": {"text": "Cal Newport's fix:\ntime blocking.", "hl": "time blocking"}},
+  {"scene": "checklist", "args": {"items": ["9:00 企画書", "11:00 メール返信", "16:00 買い物"], "items_en": ["9:00 Proposal", "11:00 Emails", "16:00 Groceries"]},
+   "ja": {"text": "ToDoを、カレンダーの\n空き時間に直接置いていく。", "hl": "空き時間", "say": "トゥドゥーを、カレンダーの空き時間に、直接置いていく。"},
+   "en": {"text": "Drop each to-do straight\ninto a free calendar slot.", "hl": "free calendar slot"}},
+  {"scene": "target", "args": {"label": "9:00 - 10:30"},
+   "ja": {"text": "大きい仕事は「9時〜10時半」と\n時間の箱に入れる。", "hl": "時間の箱", "say": "大きい仕事は、くじから、じゅうじはん、と、時間の箱に入れる。"},
+   "en": {"text": "Big task? Give it a box:\n9:00 to 10:30.", "hl": "Give it a box"}},
+  {"scene": "split", "args": {"left": "ずれた…", "right": "置き直す", "left_en": "OFF TRACK", "right_en": "RE-PLAN", "left_pose": "slump", "right_pose": "cheer"},
+   "ja": {"text": "予定がずれても失敗じゃない。\n残りの時間に置き直すだけ。", "hl": "置き直すだけ"},
+   "en": {"text": "Fell behind? That's not failure.\nJust move the rest.", "hl": "move the rest"}},
+  {"scene": "stairs", "args": {"steps": 5},
+   "ja": {"text": "「いつやるか」が決まると、\n迷わずに手が動く。", "hl": "迷わずに手が動く"},
+   "en": {"text": "Once you know when,\nyou stop deciding and start doing.", "hl": "start doing"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開いた瞬間、\nその時間の箱は溶けていく。", "hl": "溶けていく"},
+   "en": {"text": "But open your phone,\nand those time blocks melt away.", "hl": "melt away"}},
+  {"scene": "person", "args": {"pose": "walk", "to": "cheer", "hero": true},
+   "ja": {"text": "今夜、明日のToDoを\nカレンダーに置いてみよう。", "hl": "カレンダーに置いて", "say": "今夜、明日のトゥドゥーを、カレンダーに置いてみよう。"},
+   "en": {"text": "Tonight, put tomorrow's to-dos\non your calendar.", "hl": "on your calendar"}}
+ ]
+}

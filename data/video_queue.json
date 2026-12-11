@@ -747,6 +747,42 @@
     "slot": null
    },
    "created": "2026-12-10"
+  },
+  {
+   "id": "a038",
+   "theme": "ToDo・やることの整理",
+   "title_ja": "ToDoはリストよりカレンダーに置く（タイムブロッキング）",
+   "title_en": "Put your to-dos on the calendar (time blocking)",
+   "ending": "B",
+   "ja": {
+    "file": "videos/auto/out/a038_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a038_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-11"
+  },
+  {
+   "id": "a039",
+   "theme": "自己効力感",
+   "title_ja": "遠い目標より、今日の近い目標で自信を育てる（Bandura & Schunk）",
+   "title_en": "Near goals build confidence (Bandura & Schunk)",
+   "ending": "C",
+   "ja": {
+    "file": "videos/auto/out/a039_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a039_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-11"
   }
  ]
 }
