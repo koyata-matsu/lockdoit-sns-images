@@ -783,6 +783,42 @@
     "slot": null
    },
    "created": "2026-12-11"
+  },
+  {
+   "id": "a040",
+   "theme": "行動・先延ばし",
+   "title_ja": "新しい習慣はいつもの習慣にくっつける（習慣の積み重ね）",
+   "title_en": "Habit stacking: attach a new habit to an old one",
+   "ending": "A",
+   "ja": {
+    "file": "videos/auto/out/a040_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a040_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-12T18:52:15+09:00"
+  },
+  {
+   "id": "a041",
+   "theme": "本の内容",
+   "title_ja": "『Stolen Focus』集中は意志より仕組みで守る",
+   "title_en": "Stolen Focus: protect your focus with setup, not willpower",
+   "ending": "B",
+   "ja": {
+    "file": "videos/auto/out/a041_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a041_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-12T18:52:15+09:00"
   }
  ]
 }

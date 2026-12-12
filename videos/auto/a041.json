@@ -1,0 +1,42 @@
+{
+ "id": "a041",
+ "theme": "本の内容",
+ "ending": "B",
+ "hud": {"ja": "STOLEN FOCUS", "en": "STOLEN FOCUS"},
+ "caption": {
+  "ja": "集中できないのは意志が弱いから？📵 『Stolen Focus』のJohann Hariは「違う」と言う。多くのアプリは長く見続けるように作られている。彼は3か月ネットを断ち、戻ってからはスマホを時間つきの箱にしまった。自分を責めるより、仕組みを変えよう。保存して📌 App Storeで「Lock Do it」🔍 #集中力 #スマホ依存 #読書 #LockDoit VOICEVOX:青山龍星",
+  "en": "Can't focus? It may not be your willpower 📵 In Stolen Focus, Johann Hari explains how many apps are built to keep you scrolling. He went offline for 3 months, then kept his phone in a timed lock box. Stop blaming yourself, change your setup. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #focus #phoneaddiction #booktok #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "phone", "to": "slump", "cloud": "集中できない…", "cloud_en": "Can't focus..."},
+   "ja": {"text": "集中が続かないのは、\n自分の意志が弱いから？", "hl": "意志が弱い"},
+   "en": {"text": "Can't focus? Is it because\nyour willpower is weak?", "hl": "willpower is weak"}},
+  {"scene": "book", "args": {"title": "Stolen Focus", "author": "Johann Hari"},
+   "ja": {"text": "『Stolen Focus』で\nJohann Hariは「違う」と言う。", "hl": "「違う」", "say": "ストールン・フォーカスで、ヨハン・ハリは、違う、と言う。"},
+   "en": {"text": "In Stolen Focus, Johann Hari\nsays: not really.", "hl": "not really"}},
+  {"scene": "bulb", "args": {"label": "BUILT TO HOOK"},
+   "ja": {"text": "多くのアプリは、長く見続ける\nように作られているから。", "hl": "長く見続ける"},
+   "en": {"text": "Many apps are built to keep\nyou scrolling for longer.", "hl": "scrolling for longer"}},
+  {"scene": "title", "args": {"big": "3か月", "big_en": "3 MONTHS", "sub": "OFFLINE"},
+   "ja": {"text": "彼は集中を取り戻すため、\n3か月ネットを断った。", "hl": "3か月ネットを断った", "say": "彼は集中を取り戻すため、さんかげつ、ネットを断った。"},
+   "en": {"text": "To get his focus back, he went\noffline for three months.", "hl": "offline for three months"}},
+  {"scene": "battery", "args": {"from": 0.2, "to": 0.9, "label": "FOCUS"},
+   "ja": {"text": "すると、本をじっくり読む力が\n少しずつ戻ってきた。", "hl": "少しずつ戻ってきた"},
+   "en": {"text": "Slowly, he could read\nfor long stretches again.", "hl": "long stretches"}},
+  {"scene": "clock", "args": {"spin": 3, "label": "TIME-LOCK BOX"},
+   "ja": {"text": "戻ってからは、スマホを\n時間つきの箱にしまった。", "hl": "時間つきの箱"},
+   "en": {"text": "Back home, he locked his phone\nin a timed box.", "hl": "a timed box"}},
+  {"scene": "checklist", "args": {"items": ["通知を切る", "スマホは別の部屋", "決めた時間は開けない"], "items_en": ["Notifications off", "Phone in another room", "Locked for set time"]},
+   "ja": {"text": "集中は気合いじゃなく、\n先に「決めて」守るもの。", "hl": "先に「決めて」"},
+   "en": {"text": "Focus isn't about grit.\nYou protect it in advance.", "hl": "in advance"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホが手元にあると、\n集中はすぐ持っていかれる。", "hl": "持っていかれる"},
+   "en": {"text": "But with your phone nearby,\nyour focus gets pulled away.", "hl": "pulled away"}},
+  {"scene": "split", "args": {"left": "自分を責める", "right": "仕組みを変える", "left_en": "BLAME YOURSELF", "right_en": "FIX THE SETUP", "left_pose": "slump", "right_pose": "cheer"},
+   "ja": {"text": "自分を責めるより、\nまわりの仕組みを変えよう。", "hl": "仕組みを変えよう"},
+   "en": {"text": "Stop blaming yourself.\nChange your setup.", "hl": "Change your setup"}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "hero": true},
+   "ja": {"text": "集中力は取り戻せる。\n今日、通知を1つ切ってみて。", "hl": "通知を1つ切って", "say": "集中力は取り戻せる。今日、通知をひとつ切ってみて。"},
+   "en": {"text": "You can win your focus back.\nTurn off one notification today.", "hl": "one notification"}}
+ ]
+}

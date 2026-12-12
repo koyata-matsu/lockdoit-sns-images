@@ -1,0 +1,42 @@
+{
+ "id": "a040",
+ "theme": "行動・先延ばし",
+ "ending": "A",
+ "hud": {"ja": "HABIT STACKING", "en": "HABIT STACKING"},
+ "caption": {
+  "ja": "新しい習慣が3日で消えるのは、やる気より「きっかけ」がないから☕ 『Atomic Habits』のJames Clearがすすめる「習慣の積み重ね」。いつもの習慣の後ろに、新しい習慣をくっつけるだけ。保存して📌 App Storeで「Lock Do it」🔍 #習慣化 #先延ばし #AtomicHabits #LockDoit VOICEVOX:青山龍星",
+  "en": "New habit gone by day 3? It's not motivation, it's a missing cue ☕ James Clear's habit stacking from Atomic Habits: attach the new habit to one you already do. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #habits #procrastination #atomichabits #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "think", "to": "slump", "cloud": "また忘れた…", "cloud_en": "Forgot again..."},
+   "ja": {"text": "新しい習慣、3日たったら\nやるのを忘れてない？", "hl": "忘れてない？", "say": "新しい習慣、みっかたったら、やるのを忘れてない？"},
+   "en": {"text": "New habit, day 3...\nalready forgot to do it?", "hl": "forgot"}},
+  {"scene": "bulb", "args": {"label": "NO CUE"},
+   "ja": {"text": "続かない理由は、やる気より\n「きっかけ」がないこと。", "hl": "「きっかけ」"},
+   "en": {"text": "It's not your motivation.\nIt's a missing cue.", "hl": "a missing cue"}},
+  {"scene": "book", "args": {"title": "Atomic Habits", "author": "James Clear"},
+   "ja": {"text": "『Atomic Habits』で\nJames Clearがすすめる方法。", "hl": "すすめる方法", "say": "アトミック・ハビッツで、ジェームズ・クリアがすすめる方法。"},
+   "en": {"text": "In Atomic Habits, James Clear\nhas a simple fix.", "hl": "a simple fix"}},
+  {"scene": "title", "args": {"big": "習慣の積み重ね", "big_en": "STACK IT", "sub": "HABIT STACKING"},
+   "ja": {"text": "それが「習慣の積み重ね」。\nいつもの習慣にくっつける。", "hl": "くっつける"},
+   "en": {"text": "It's called habit stacking:\nattach it to an old habit.", "hl": "habit stacking"}},
+  {"scene": "split", "args": {"left": "コーヒーを入れたら", "right": "英単語を5個", "left_en": "AFTER COFFEE", "right_en": "5 NEW WORDS", "left_pose": "stand", "right_pose": "cheer"},
+   "ja": {"text": "「コーヒーを入れたら、\n英単語を5個」と決める。", "hl": "英単語を5個", "say": "コーヒーを入れたら、英単語をごこ、と決める。"},
+   "en": {"text": "\"After I pour my coffee,\nI'll learn 5 new words.\"", "hl": "After I pour my coffee"}},
+  {"scene": "checklist", "args": {"items": ["歯みがき→スクワット5回", "席に着く→ToDoを書く", "布団→3行日記"], "items_en": ["Brush teeth → 5 squats", "Sit down → write to-dos", "In bed → 3-line journal"]},
+   "ja": {"text": "毎日かならずやることを\n合図にするのがコツ。", "hl": "合図"},
+   "en": {"text": "Use things you already do\nevery day as your trigger.", "hl": "trigger"}},
+  {"scene": "clock", "args": {"spin": 2, "label": "SAME TIME, SAME PLACE"},
+   "ja": {"text": "時間と場所が決まるから、\n迷わずに体が動く。", "hl": "迷わずに"},
+   "en": {"text": "The time and place are set,\nso you just move.", "hl": "just move"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開いた瞬間、\nその合図が通知に上書きされる。", "hl": "上書き"},
+   "en": {"text": "But open your phone, and\nnotifications bury the cue.", "hl": "bury the cue"}},
+  {"scene": "stairs", "args": {"steps": 5, "label": "STACK ONE MORE"},
+   "ja": {"text": "1つ続いたら、その後ろに\nもう1つ重ねていけばいい。", "hl": "もう1つ", "say": "ひとつ続いたら、その後ろに、もうひとつ重ねていけばいい。"},
+   "en": {"text": "Once one sticks, stack\nanother one on top.", "hl": "stack"}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "hero": true},
+   "ja": {"text": "やる気は待たなくていい。\nいつもの習慣に、くっつけよう。", "hl": "くっつけよう"},
+   "en": {"text": "Don't wait for motivation.\nStack it on a habit.", "hl": "Stack it"}}
+ ]
+}
