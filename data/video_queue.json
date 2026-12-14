@@ -819,6 +819,42 @@
     "slot": null
    },
    "created": "2026-12-12T18:52:15+09:00"
+  },
+  {
+   "id": "a042",
+   "theme": "自己啓発",
+   "title_ja": "週120分の自然で心が軽くなる（White 2019）",
+   "title_en": "120 minutes a week in nature",
+   "ending": "C",
+   "ja": {
+    "file": "videos/auto/out/a042_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a042_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-14T18:51:08+09:00"
+  },
+  {
+   "id": "a043",
+   "theme": "ToDo・やることの整理",
+   "title_ja": "週1回のウィークリーレビュー（GTD）",
+   "title_en": "The GTD Weekly Review",
+   "ending": "A",
+   "ja": {
+    "file": "videos/auto/out/a043_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a043_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-14T18:51:08+09:00"
   }
  ]
 }

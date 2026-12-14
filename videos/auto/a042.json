@@ -1,0 +1,42 @@
+{
+ "id": "a042",
+ "theme": "自己啓発",
+ "ending": "C",
+ "hud": {"ja": "NATURE 120", "en": "NATURE 120"},
+ "caption": {
+  "ja": "休みの日、家でスマホを見て終わってない？🌳 イギリスで約2万人を調べた研究では、自然の中で週120分すごす人ほど、健康と幸せの感じ方が高かった。1日にすると17分ほど。近くの公園で十分。スマホはポケットに入れて歩こう。保存して📌 App Storeで「Lock Do it」🔍 #自己啓発 #散歩 #メンタルケア #LockDoit VOICEVOX:青山龍星",
+  "en": "Spending your day off scrolling at home? 🌳 A study of about 20,000 people in England found those who spent 120 minutes a week in nature reported better health and well-being. That's about 17 minutes a day. A local park counts. Phone in your pocket, eyes on the trees. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #selfimprovement #nature #mentalhealth #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "phone", "to": "slump", "cloud": "なんか疲れた…", "cloud_en": "So tired..."},
+   "ja": {"text": "休みの日、ずっと家で\nスマホを見て終わってない？", "hl": "スマホを見て終わって"},
+   "en": {"text": "Did your day off end with\nyou scrolling at home again?", "hl": "scrolling at home"}},
+  {"scene": "title", "args": {"big": "2万人", "big_en": "20,000", "sub": "STUDY"},
+   "ja": {"text": "イギリスで約2万人を\n調べた研究がある。", "hl": "約2万人", "say": "イギリスで、やく、にまんにんを調べた研究がある。"},
+   "en": {"text": "A study looked at about\n20,000 people in England.", "hl": "20,000 people"}},
+  {"scene": "bars", "args": {"values": [3, 4, 7], "labels": ["0分", "60分", "120分"], "labels_en": ["0 MIN", "60 MIN", "120 MIN"], "hl": 2},
+   "ja": {"text": "自然の中で週120分すごす人は、\n健康と幸せの感じ方が高かった。", "hl": "週120分", "say": "自然の中で、しゅう、ひゃくにじゅっぷん過ごす人は、健康と幸せの感じ方が高かった。"},
+   "en": {"text": "Those with 120 minutes a week\nin nature felt healthier, happier.", "hl": "120 minutes a week"}},
+  {"scene": "clock", "args": {"spin": 1, "label": "17 MIN / DAY"},
+   "ja": {"text": "1日にすると、\nたった17分ほど。", "hl": "17分ほど", "say": "いちにちにすると、たった、じゅうななふんほど。"},
+   "en": {"text": "That's only about\n17 minutes a day.", "hl": "17 minutes"}},
+  {"scene": "person", "args": {"pose": "walk"},
+   "ja": {"text": "一度にまとめても、\n何回かに分けてもいい。", "hl": "分けてもいい", "say": "いちどにまとめても、なんかいかに分けてもいい。"},
+   "en": {"text": "All at once or in small bits,\neither way works.", "hl": "small bits"}},
+  {"scene": "checklist", "args": {"items": ["近所の公園", "木のある道", "川沿い"], "items_en": ["Local park", "Tree-lined street", "Riverside"]},
+   "ja": {"text": "遠くの山じゃなくていい。\n近くの公園や川沿いで十分。", "hl": "近くの公園"},
+   "en": {"text": "No mountains needed.\nA local park is enough.", "hl": "A local park"}},
+  {"scene": "door", "args": {},
+   "ja": {"text": "まずは昼休みに、\n10分だけ外へ出てみる。", "hl": "10分だけ外へ", "say": "まずは昼休みに、じゅっぷんだけ外へ出てみる。"},
+   "en": {"text": "Start with 10 minutes\noutside at lunch.", "hl": "10 minutes"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でも歩きながらスマホを見たら、\n景色は目に入らない。", "hl": "景色は目に入らない"},
+   "en": {"text": "But if you're staring at your\nphone, you miss the view.", "hl": "miss the view"}},
+  {"scene": "split", "args": {"left": "画面を見る", "right": "空を見る", "left_en": "EYES ON SCREEN", "right_en": "EYES ON SKY", "left_pose": "phone", "right_pose": "walk"},
+   "ja": {"text": "スマホはポケットに入れて、\n空や木を見て歩こう。", "hl": "空や木を見て"},
+   "en": {"text": "Phone in your pocket.\nLook at the sky and trees.", "hl": "sky and trees"}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "hero": true},
+   "ja": {"text": "週120分の自然が、\n疲れた心を少し軽くする。", "hl": "少し軽くする", "say": "しゅう、ひゃくにじゅっぷんの自然が、疲れた心を少し軽くする。"},
+   "en": {"text": "120 minutes of nature a week\ncan lighten a tired mind.", "hl": "lighten a tired mind"}}
+ ]
+}

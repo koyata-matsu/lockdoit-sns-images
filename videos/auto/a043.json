@@ -1,0 +1,42 @@
+{
+ "id": "a043",
+ "theme": "ToDo・やることの整理",
+ "ending": "A",
+ "hud": {"ja": "WEEKLY REVIEW", "en": "WEEKLY REVIEW"},
+ "caption": {
+  "ja": "ToDoリスト、作ったのに見なくなる…📝 『Getting Things Done』のDavid Allenがすすめるのが、週に1回の「ウィークリーレビュー」。メモを集めて、終わったものを消して、来週の予定を見る。まずは日曜の夜に30分だけ。保存して📌 App Storeで「Lock Do it」🔍 #ToDoリスト #タスク管理 #GTD #LockDoit VOICEVOX:青山龍星",
+  "en": "Made a to-do list and stopped looking at it? 📝 In Getting Things Done, David Allen recommends a Weekly Review: gather your notes, clear what's done, check next week. Start with 30 minutes on Sunday night. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #todolist #productivity #gtd #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "phone", "to": "think", "cloud": "何するんだっけ…", "cloud_en": "What was it..."},
+   "ja": {"text": "ToDoリスト、作ったのに\nいつの間にか見なくなる。", "hl": "見なくなる", "say": "トゥドゥーリスト、作ったのに、いつの間にか見なくなる。"},
+   "en": {"text": "You made a to-do list,\nthen stopped looking at it.", "hl": "stopped looking"}},
+  {"scene": "book", "args": {"title": "Getting Things Done", "author": "David Allen"},
+   "ja": {"text": "名著『GTD』で\nDavid Allenがすすめる習慣。", "hl": "すすめる習慣", "say": "名著、ジーティーディーで、デビッド・アレンがすすめる習慣。"},
+   "en": {"text": "In Getting Things Done,\nDavid Allen suggests a habit.", "hl": "a habit"}},
+  {"scene": "title", "args": {"big": "週1回", "big_en": "WEEKLY", "sub": "REVIEW"},
+   "ja": {"text": "それが、週に1回の\n「ウィークリーレビュー」。", "hl": "ウィークリーレビュー", "say": "それが、しゅうにいっかいの、ウィークリーレビュー。"},
+   "en": {"text": "It's called\nthe Weekly Review.", "hl": "Weekly Review"}},
+  {"scene": "bulb", "args": {"label": "TRUSTED LIST"},
+   "ja": {"text": "見直さないリストは古くなり、\n頭が信用しなくなるから。", "hl": "信用しなくなる"},
+   "en": {"text": "An old list can't be trusted,\nso your brain stops using it.", "hl": "stops using it"}},
+  {"scene": "checklist", "args": {"items": ["メモを全部集める", "終わったものを消す", "来週の予定を見る"], "items_en": ["Gather all notes", "Clear what's done", "Check next week"]},
+   "ja": {"text": "やることは3つだけ。\n集める、消す、予定を見る。", "hl": "3つだけ", "say": "やることはみっつだけ。集める、消す、予定を見る。"},
+   "en": {"text": "Just three steps: gather,\nclear, check next week.", "hl": "three steps"}},
+  {"scene": "clock", "args": {"spin": 2, "label": "30 MIN"},
+   "ja": {"text": "まずは日曜の夜などに、\n30分だけでいい。", "hl": "30分だけ", "say": "まずは日曜の夜などに、さんじゅっぷんだけでいい。"},
+   "en": {"text": "Start with just 30 minutes,\nlike on Sunday night.", "hl": "30 minutes"}},
+  {"scene": "stairs", "args": {"steps": 4},
+   "ja": {"text": "最後に、来週いちばん大事な\nことを1つ決めて終わり。", "hl": "1つ決めて", "say": "最後に、来週いちばん大事なことをひとつ決めて終わり。"},
+   "en": {"text": "Then pick the one thing\nthat matters most next week.", "hl": "the one thing"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開くと、\n見直すはずの30分が消える。", "hl": "30分が消える", "say": "でもスマホを開くと、見直すはずの、さんじゅっぷんが消える。"},
+   "en": {"text": "But open your phone, and\nthose 30 minutes vanish.", "hl": "vanish"}},
+  {"scene": "target", "args": {"label": "LESS GUESSING"},
+   "ja": {"text": "週1回整えるだけで、\n毎日の迷いがぐっと減る。", "hl": "迷いがぐっと減る", "say": "しゅういっかい整えるだけで、毎日の迷いがぐっと減る。"},
+   "en": {"text": "One review a week means\nless guessing every day.", "hl": "less guessing"}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "hero": true},
+   "ja": {"text": "今週の見直し、\n今夜さっそくやってみよう。", "hl": "今夜さっそく"},
+   "en": {"text": "Try your first weekly review\ntonight.", "hl": "tonight"}}
+ ]
+}
