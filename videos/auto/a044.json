@@ -1,0 +1,167 @@
+{
+ "id": "a044",
+ "theme": "自己効力感",
+ "ending": "B",
+ "hud": {
+  "ja": "GIVE ADVICE",
+  "en": "GIVE ADVICE"
+ },
+ "caption": {
+  "ja": "自信がない日は、教わるより「教える側」に回ってみて✉️ 高校生1,982人の研究（Eskreis-Winklerら, 2019）では、年下の子に勉強のアドバイスを書いた生徒のほうが、数学などの成績が少し高かった。保存して今夜3行だけ書いてみて📌 App Storeで「Lock Do it」🔍 #自己効力感 #自信 #勉強垢 #LockDoit VOICEVOX:青山龍星",
+  "en": "Low on confidence? Try giving advice instead of getting it ✉️ In a study of 1,982 high schoolers (Eskreis-Winkler et al., 2019), those who wrote study advice for a younger student earned slightly higher grades in math and a class they chose. Save this and write 3 lines tonight 📌 Search \"Lock Do it\" on the App Store 🔍 #confidence #selfefficacy #studytips #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "slump",
+    "to": "think",
+    "cloud": "自信ない…",
+    "cloud_en": "I can't..."
+   },
+   "ja": {
+    "text": "自信がない時ほど、人に\nアドバイスしたほうがいい。",
+    "hl": "アドバイスしたほうがいい"
+   },
+   "en": {
+    "text": "Feeling low on confidence?\nTry giving advice.",
+    "hl": "giving advice"
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "1,982人",
+    "big_en": "1,982",
+    "sub": "HIGH SCHOOL STUDENTS"
+   },
+   "ja": {
+    "text": "アメリカの高校生、\n約2000人で試した研究がある。",
+    "hl": "約2000人",
+    "say": "アメリカの高校生、やくにせんにんで試した研究がある。"
+   },
+   "en": {
+    "text": "Researchers tested this on\nnearly 2,000 high schoolers.",
+    "hl": "nearly 2,000"
+   }
+  },
+  {
+   "scene": "clock",
+   "args": {
+    "spin": 1,
+    "label": "ABOUT 8 MINUTES"
+   },
+   "ja": {
+    "text": "年下の子に、勉強のコツを\n8分ほどで書いてもらった。",
+    "hl": "8分ほど",
+    "say": "年下の子に、勉強のコツを、はっぷんほどで書いてもらった。"
+   },
+   "en": {
+    "text": "Some spent about 8 minutes\nwriting tips for a younger kid.",
+    "hl": "about 8 minutes"
+   }
+  },
+  {
+   "scene": "split",
+   "args": {
+    "left": "書かなかった子",
+    "right": "書いた子",
+    "left_en": "NO ADVICE",
+    "right_en": "GAVE ADVICE",
+    "left_pose": "stand",
+    "right_pose": "cheer"
+   },
+   "ja": {
+    "text": "すると、書いた本人の\n数学の成績が少し上がった。",
+    "hl": "書いた本人",
+    "say": "すると、書いた本人の、数学の成績が少し上がった。"
+   },
+   "en": {
+    "text": "The ones who wrote it got\nslightly better math grades.",
+    "hl": "The ones who wrote it"
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {
+    "label": "YOU ALREADY KNOW"
+   },
+   "ja": {
+    "text": "教えようとすると、自分が\nもう知ってることに気づく。",
+    "hl": "もう知ってること"
+   },
+   "en": {
+    "text": "Giving advice reminds you\nhow much you already know.",
+    "hl": "you already know"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "同じことで悩む友だちへ",
+     "自分ならどう始める？",
+     "3行だけ書く"
+    ],
+    "items_en": [
+     "To a friend, same problem",
+     "How would I start?",
+     "Write just 3 lines"
+    ]
+   },
+   "ja": {
+    "text": "やり方は簡単。同じ悩みの\n友だちに3行だけ書く。",
+    "hl": "3行だけ書く",
+    "say": "やり方は簡単。同じ悩みの友だちに、さんぎょうだけ書く。"
+   },
+   "en": {
+    "text": "So write three lines to a friend\nwith the same problem.",
+    "hl": "three lines"
+   }
+  },
+  {
+   "scene": "target",
+   "args": {
+    "label": "DO IT YOURSELF"
+   },
+   "ja": {
+    "text": "送らなくていい。\nそれを、今日自分がやる。",
+    "hl": "今日自分がやる",
+    "say": "送らなくていい。それを、きょう、自分がやる。"
+   },
+   "en": {
+    "text": "You don't have to send it.\nJust follow it yourself today.",
+    "hl": "follow it yourself"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホを開いた瞬間、\n他人の言葉で頭がいっぱいに。",
+    "hl": "他人の言葉",
+    "say": "でも、スマホを開いた瞬間、たにんの言葉で、頭がいっぱいに。"
+   },
+   "en": {
+    "text": "But open your phone, and\nother people's words take over.",
+    "hl": "other people's words"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "cheer",
+    "hero": true
+   },
+   "ja": {
+    "text": "答えは、意外と\n自分の中にある。",
+    "hl": "自分の中"
+   },
+   "en": {
+    "text": "You may already have\nthe answer inside you.",
+    "hl": "the answer"
+   }
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "id": "a045",
+ "theme": "行動・先延ばし",
+ "ending": "C",
+ "hud": {
+  "ja": "HEAD START",
+  "en": "HEAD START"
+ },
+ "caption": {
+  "ja": "ToDoが進まない日は、最初の1個を「もう終わったこと」にする✅ 洗車のスタンプカードの研究（Nunes & Drèze, 2006）では、必要な回数は同じでも、最初から2個押してあるカードのほうが最後まで貯まった（19%→34%）。保存して明日のToDoで試してみて📌 App Storeで「Lock Do it」🔍 #先延ばし #ToDoリスト #習慣化 #LockDoit VOICEVOX:青山龍星",
+  "en": "Stuck on your to-do list? Make the first item something you've already done ✅ In a car wash study (Nunes & Drèze, 2006), cards with 2 free stamps were finished more often (34% vs 19%), even though both needed 8 more washes. Save this for tomorrow's list 📌 Search \"Lock Do it\" on the App Store 🔍 #procrastination #todolist #productivity #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "bars",
+   "args": {
+    "values": [
+     19,
+     34
+    ],
+    "labels": [
+     "19%",
+     "34%"
+    ],
+    "label": "CARDS COMPLETED"
+   },
+   "ja": {
+    "text": "スタンプを2個おまけしたら、\n最後まで続く人が増えた。",
+    "hl": "2個おまけ",
+    "say": "スタンプをにこ、おまけしたら、最後まで続く人が増えた。"
+   },
+   "en": {
+    "text": "Two free stamps made\nmore people finish the card.",
+    "hl": "Two free stamps"
+   }
+  },
+  {
+   "scene": "split",
+   "args": {
+    "left": "0 / 8個",
+    "right": "2 / 10個",
+    "left_en": "0 / 8",
+    "right_en": "2 / 10",
+    "left_pose": "think",
+    "right_pose": "walk"
+   },
+   "ja": {
+    "text": "洗車のカードの実験。\n残りは、どちらも8個。",
+    "hl": "どちらも8個",
+    "say": "洗車のカードの実験。残りは、どちらもはちこ。"
+   },
+   "en": {
+    "text": "It was a car wash card test.\nBoth cards needed 8 more.",
+    "hl": "Both cards needed 8 more"
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "19→34%",
+    "sub": "SAME 8 WASHES LEFT"
+   },
+   "ja": {
+    "text": "なのに、貯めきった人は\n19%から34%に。",
+    "hl": "34%",
+    "say": "なのに、貯めきった人は、じゅうきゅうパーセントから、さんじゅうよんパーセントに。"
+   },
+   "en": {
+    "text": "Yet completion went from\n19% to 34%.",
+    "hl": "34%"
+   }
+  },
+  {
+   "scene": "stairs",
+   "args": {
+    "steps": 5
+   },
+   "ja": {
+    "text": "人は「もう進んでる」と思うと、\n続けたくなる。",
+    "hl": "「もう進んでる」"
+   },
+   "en": {
+    "text": "When you feel already started,\nyou want to keep going.",
+    "hl": "already started"
+   }
+  },
+  {
+   "scene": "boulder",
+   "args": {
+    "split": false,
+    "label": "STARTING FROM ZERO"
+   },
+   "ja": {
+    "text": "逆に、ゼロからのスタートは\nやけに重く感じる。",
+    "hl": "ゼロから"
+   },
+   "en": {
+    "text": "Starting from zero\nfeels so much heavier.",
+    "hl": "from zero"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "顔を洗った",
+     "机に座った",
+     "ノートを開いた"
+    ],
+    "items_en": [
+     "Washed my face",
+     "Sat at my desk",
+     "Opened my notebook"
+    ]
+   },
+   "ja": {
+    "text": "だからToDoの最初に、\nもう終わったことを書く。",
+    "hl": "もう終わったこと",
+    "say": "だからトゥドゥーの最初に、もう終わったことを書く。"
+   },
+   "en": {
+    "text": "So start your to-do list with\nthings you've already done.",
+    "hl": "already done"
+   }
+  },
+  {
+   "scene": "battery",
+   "args": {
+    "from": 0.0,
+    "to": 0.4,
+    "label": "HEAD START"
+   },
+   "ja": {
+    "text": "チェックを入れれば、\nもうゼロじゃない。",
+    "hl": "もうゼロじゃない"
+   },
+   "en": {
+    "text": "Check them off,\nand you're not at zero anymore.",
+    "hl": "not at zero"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもそこでスマホを開いた瞬間、\nその勢いは止まる。",
+    "hl": "止まる",
+    "say": "でも、そこでスマホを開いた瞬間、その勢いは止まる。"
+   },
+   "en": {
+    "text": "But open your phone now,\nand that momentum stops.",
+    "hl": "stops"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "walk",
+    "hero": true
+   },
+   "ja": {
+    "text": "ゼロから始めなくていい。\nもう、一歩進んでる。",
+    "hl": "一歩進んでる",
+    "say": "ゼロから始めなくていい。もう、いっぽ進んでる。"
+   },
+   "en": {
+    "text": "You don't start from zero.\nYou're one step in already.",
+    "hl": "one step in"
+   }
+  }
+ ]
+}
