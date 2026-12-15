@@ -756,8 +756,8 @@
       "ending": "B",
       "ja": {
         "file": "videos/auto/out/a038_ja.mp4",
-        "status": "ok",
-        "slot": null
+        "status": "scheduled",
+        "slot": "2026-12-17 12:15"
       },
       "en": {
         "file": "videos/auto/out/a038_en.mp4",
@@ -774,8 +774,8 @@
       "ending": "C",
       "ja": {
         "file": "videos/auto/out/a039_ja.mp4",
-        "status": "ok",
-        "slot": null
+        "status": "scheduled",
+        "slot": "2026-12-17 20:00"
       },
       "en": {
         "file": "videos/auto/out/a039_en.mp4",
