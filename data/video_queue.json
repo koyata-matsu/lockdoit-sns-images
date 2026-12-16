@@ -666,8 +666,8 @@
       "ending": "C",
       "ja": {
         "file": "videos/auto/out/a033_ja.mp4",
-        "status": "ok",
-        "slot": null
+        "status": "scheduled",
+        "slot": "2026-12-18 12:15"
       },
       "en": {
         "file": "videos/auto/out/a033_en.mp4",
@@ -792,8 +792,8 @@
       "ending": "A",
       "ja": {
         "file": "videos/auto/out/a040_ja.mp4",
-        "status": "ok",
-        "slot": null
+        "status": "scheduled",
+        "slot": "2026-12-18 20:00"
       },
       "en": {
         "file": "videos/auto/out/a040_en.mp4",
@@ -810,8 +810,8 @@
       "ending": "B",
       "ja": {
         "file": "videos/auto/out/a041_ja.mp4",
-        "status": "ok",
-        "slot": null
+        "status": "scheduled",
+        "slot": "2026-12-19 12:15"
       },
       "en": {
         "file": "videos/auto/out/a041_en.mp4",
@@ -828,8 +828,8 @@
       "ending": "C",
       "ja": {
         "file": "videos/auto/out/a042_ja.mp4",
-        "status": "ok",
-        "slot": null
+        "status": "scheduled",
+        "slot": "2026-12-19 20:00"
       },
       "en": {
         "file": "videos/auto/out/a042_en.mp4",
@@ -846,8 +846,8 @@
       "ending": "A",
       "ja": {
         "file": "videos/auto/out/a043_ja.mp4",
-        "status": "ok",
-        "slot": null
+        "status": "scheduled",
+        "slot": "2026-12-20 20:00"
       },
       "en": {
         "file": "videos/auto/out/a043_en.mp4",
@@ -864,8 +864,8 @@
       "ending": "B",
       "ja": {
         "file": "videos/auto/out/a044_ja.mp4",
-        "status": "ok",
-        "slot": null
+        "status": "scheduled",
+        "slot": "2026-12-20 12:15"
       },
       "en": {
         "file": "videos/auto/out/a044_en.mp4",
@@ -882,8 +882,8 @@
       "ending": "C",
       "ja": {
         "file": "videos/auto/out/a045_ja.mp4",
-        "status": "ok",
-        "slot": null
+        "status": "scheduled",
+        "slot": "2026-12-21 20:00"
       },
       "en": {
         "file": "videos/auto/out/a045_en.mp4",
@@ -900,8 +900,8 @@
       "ending": "A",
       "ja": {
         "file": "videos/auto/out/a046_ja.mp4",
-        "status": "ok",
-        "slot": null
+        "status": "scheduled",
+        "slot": "2026-12-21 12:15"
       },
       "en": {
         "file": "videos/auto/out/a046_en.mp4",
