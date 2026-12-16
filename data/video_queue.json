@@ -828,12 +828,12 @@
       "ending": "C",
       "ja": {
         "file": "videos/auto/out/a042_ja.mp4",
-        "status": "review",
+        "status": "ok",
         "slot": null
       },
       "en": {
         "file": "videos/auto/out/a042_en.mp4",
-        "status": "review",
+        "status": "ok",
         "slot": null
       },
       "created": "2026-12-14T18:51:08+09:00"
@@ -846,12 +846,12 @@
       "ending": "A",
       "ja": {
         "file": "videos/auto/out/a043_ja.mp4",
-        "status": "review",
+        "status": "ok",
         "slot": null
       },
       "en": {
         "file": "videos/auto/out/a043_en.mp4",
-        "status": "review",
+        "status": "ok",
         "slot": null
       },
       "created": "2026-12-14T18:51:08+09:00"
@@ -864,12 +864,12 @@
       "ending": "B",
       "ja": {
         "file": "videos/auto/out/a044_ja.mp4",
-        "status": "review",
+        "status": "ok",
         "slot": null
       },
       "en": {
         "file": "videos/auto/out/a044_en.mp4",
-        "status": "review",
+        "status": "ok",
         "slot": null
       },
       "created": "2026-12-15T18:55:49+09:00"
@@ -882,12 +882,12 @@
       "ending": "C",
       "ja": {
         "file": "videos/auto/out/a045_ja.mp4",
-        "status": "review",
+        "status": "ok",
         "slot": null
       },
       "en": {
         "file": "videos/auto/out/a045_en.mp4",
-        "status": "review",
+        "status": "ok",
         "slot": null
       },
       "created": "2026-12-15T18:55:49+09:00"
@@ -900,12 +900,12 @@
       "ending": "A",
       "ja": {
         "file": "videos/auto/out/a046_ja.mp4",
-        "status": "review",
+        "status": "ok",
         "slot": null
       },
       "en": {
         "file": "videos/auto/out/a046_en.mp4",
-        "status": "review",
+        "status": "ok",
         "slot": null
       },
       "created": "2026-12-16T18:55:16+09:00"
@@ -918,12 +918,12 @@
       "ending": "B",
       "ja": {
         "file": "videos/auto/out/a047_ja.mp4",
-        "status": "review",
+        "status": "ok",
         "slot": null
       },
       "en": {
         "file": "videos/auto/out/a047_en.mp4",
-        "status": "review",
+        "status": "ok",
         "slot": null
       },
       "created": "2026-12-16T18:55:16+09:00"
