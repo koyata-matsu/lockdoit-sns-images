@@ -891,6 +891,42 @@
         "slot": null
       },
       "created": "2026-12-15T18:55:49+09:00"
+    },
+    {
+      "id": "a046",
+      "theme": "本の内容",
+      "title_ja": "『Essentialism』迷ったら90点ルール（90点より下は0点と同じ）",
+      "title_en": "Essentialism: The 90 Percent Rule",
+      "ending": "A",
+      "ja": {
+        "file": "videos/auto/out/a046_ja.mp4",
+        "status": "review",
+        "slot": null
+      },
+      "en": {
+        "file": "videos/auto/out/a046_en.mp4",
+        "status": "review",
+        "slot": null
+      },
+      "created": "2026-12-16T18:55:16+09:00"
+    },
+    {
+      "id": "a047",
+      "theme": "自己啓発",
+      "title_ja": "人は思ったほど見ていない（スポットライト効果）",
+      "title_en": "The Spotlight Effect: fewer people notice than you think",
+      "ending": "B",
+      "ja": {
+        "file": "videos/auto/out/a047_ja.mp4",
+        "status": "review",
+        "slot": null
+      },
+      "en": {
+        "file": "videos/auto/out/a047_en.mp4",
+        "status": "review",
+        "slot": null
+      },
+      "created": "2026-12-16T18:55:16+09:00"
     }
   ]
 }

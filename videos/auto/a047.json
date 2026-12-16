@@ -1,0 +1,176 @@
+{
+ "id": "a047",
+ "theme": "自己啓発",
+ "ending": "B",
+ "hud": {
+  "ja": "SPOTLIGHT EFFECT",
+  "en": "SPOTLIGHT EFFECT"
+ },
+ "caption": {
+  "ja": "人の目が気になって動けない人へ🔦 はずかしいTシャツで部屋に入った学生は「半分くらいに気づかれた」と思ったのに、実際に気づいたのは4人に1人くらいだった（Gilovichら, 2000）。心理学で「スポットライト効果」と呼ばれるもの。保存して、緊張する日に見返して📌 App Storeで「Lock Do it」🔍 #自己啓発 #人の目が気になる #心理学 #LockDoit VOICEVOX:青山龍星",
+  "en": "Worried what people think? 🔦 Students who walked into a room in an embarrassing T-shirt guessed about half the room noticed. Only about a quarter did (Gilovich et al., 2000). It's called the spotlight effect. Save this for a nervous day 📌 Search \"Lock Do it\" on the App Store 🔍 #spotlighteffect #psychology #selfimprovement #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "slump",
+    "cloud": "見られてる…",
+    "cloud_en": "They saw..."
+   },
+   "ja": {
+    "text": "人は、あなたの失敗を\n思ったほど見ていない。",
+    "hl": "思ったほど見ていない"
+   },
+   "en": {
+    "text": "People notice your mistakes\nless than you think.",
+    "hl": "less than you think"
+   }
+  },
+  {
+   "scene": "door",
+   "args": {
+    "label": "THE T-SHIRT STUDY"
+   },
+   "ja": {
+    "text": "ある実験で、学生が\nはずかしいTシャツで部屋に入った。",
+    "hl": "はずかしいTシャツ",
+    "say": "ある実験で、学生が、はずかしいティーシャツで部屋に入った。"
+   },
+   "en": {
+    "text": "In one study, students entered a\nroom in an embarrassing T-shirt.",
+    "hl": "embarrassing T-shirt"
+   }
+  },
+  {
+   "scene": "bars",
+   "args": {
+    "values": [
+     46,
+     23
+    ],
+    "labels": [
+     "GUESS",
+     "REAL"
+    ],
+    "hl": 1,
+    "label": "WHO NOTICED?"
+   },
+   "ja": {
+    "text": "本人の予想は、約半分。\n気づいたのは4人に1人ほど。",
+    "hl": "4人に1人ほど",
+    "say": "本人の予想は、やく半分。気づいたのは、よにんにひとりほど。"
+   },
+   "en": {
+    "text": "They guessed half would notice.\nOnly about a quarter did.",
+    "hl": "about a quarter"
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "スポットライト",
+    "big_en": "SPOTLIGHT",
+    "sub": "THE SPOTLIGHT EFFECT"
+   },
+   "ja": {
+    "text": "これが\nスポットライト効果。",
+    "hl": "スポットライト効果",
+    "say": "これが、スポットライトこうか。"
+   },
+   "en": {
+    "text": "It's called\nthe spotlight effect.",
+    "hl": "spotlight effect"
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {
+    "label": "IT FEELS BRIGHTER"
+   },
+   "ja": {
+    "text": "自分だけ照らされてる気がする。\nでも、みんな自分のことで忙しい。",
+    "hl": "自分のことで忙しい"
+   },
+   "en": {
+    "text": "It feels like all eyes are on you.\nBut they're busy with themselves.",
+    "hl": "busy with themselves"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "手をあげて質問する",
+     "ひとりで運動を始める",
+     "下手でも出してみる"
+    ],
+    "items_en": [
+     "Ask the question",
+     "Work out alone",
+     "Share the rough draft"
+    ]
+   },
+   "ja": {
+    "text": "だから、人目が気になって\nやめてたことを1つ選ぶ。",
+    "hl": "1つ選ぶ",
+    "say": "だから、ひとめが気になって、やめてたことを、ひとつ選ぶ。"
+   },
+   "en": {
+    "text": "So pick one thing you avoid\nbecause people might look.",
+    "hl": "pick one thing"
+   }
+  },
+  {
+   "scene": "split",
+   "args": {
+    "left": "見られてる",
+    "right": "半分で考える",
+    "left_en": "ALL EYES",
+    "right_en": "CUT IT IN HALF",
+    "left_pose": "slump",
+    "right_pose": "walk"
+   },
+   "ja": {
+    "text": "こわくなったら、\n「見てるのは予想の半分」と思う。",
+    "hl": "予想の半分",
+    "say": "こわくなったら、見てるのは、予想の半分、と思う。"
+   },
+   "en": {
+    "text": "Nervous? Tell yourself:\n\"Half as many are watching.\"",
+    "hl": "Half as many"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホを開いた瞬間、\nまた人の目が気になりだす。",
+    "hl": "人の目",
+    "say": "でも、スマホを開いた瞬間、また、ひとのめが気になりだす。"
+   },
+   "en": {
+    "text": "But open your phone, and you\nstart worrying about them again.",
+    "hl": "worrying"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "cheer",
+    "hero": true
+   },
+   "ja": {
+    "text": "思ったより、自由に動ける。\n今日、1つだけやってみよう。",
+    "hl": "自由に動ける",
+    "say": "思ったより、自由に動ける。今日、ひとつだけやってみよう。"
+   },
+   "en": {
+    "text": "You're freer than you think.\nTry one thing today.",
+    "hl": "freer than you think"
+   }
+  }
+ ]
+}

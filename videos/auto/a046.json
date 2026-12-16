@@ -1,0 +1,178 @@
+{
+ "id": "a046",
+ "theme": "本の内容",
+ "ending": "A",
+ "hud": {
+  "ja": "90 PERCENT RULE",
+  "en": "90 PERCENT RULE"
+ },
+ "caption": {
+  "ja": "断れなくて予定がパンパンな人へ📚 Greg McKeown『Essentialism』の「90点ルール」。やるか迷ったら100点満点で点数をつけて、90点より下は0点と同じにする。保存して、次に誘われたとき使ってみて📌 App Storeで「Lock Do it」🔍 #時間術 #断り方 #読書 #LockDoit VOICEVOX:青山龍星",
+  "en": "Too many plans because you can't say no? 📚 Try the 90 percent rule from Greg McKeown's Essentialism: score it from 0 to 100, and treat anything under 90 as a zero. Save this for your next invite 📌 Search \"Lock Do it\" on the App Store 🔍 #essentialism #timemanagement #booktok #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "stand",
+    "to": "slump",
+    "cloud": "またOKした…",
+    "cloud_en": "Said yes again"
+   },
+   "ja": {
+    "text": "「まあ、いいか」で引き受けて\nあとで後悔してない？",
+    "hl": "後悔"
+   },
+   "en": {
+    "text": "Ever say \"sure, why not\"\nand regret it later?",
+    "hl": "regret it"
+   }
+  },
+  {
+   "scene": "battery",
+   "args": {
+    "from": 0.9,
+    "to": 0.12,
+    "label": "YOUR TIME"
+   },
+   "ja": {
+    "text": "そこそこの用事が増えると、\n大事なことの時間が減る。",
+    "hl": "大事なことの時間"
+   },
+   "en": {
+    "text": "Every so-so yes\neats time for what matters.",
+    "hl": "what matters"
+   }
+  },
+  {
+   "scene": "book",
+   "args": {
+    "title": "Essentialism",
+    "author": "Greg McKeown"
+   },
+   "ja": {
+    "text": "そんな人に効く本が\n『Essentialism』。",
+    "hl": "Essentialism",
+    "say": "そんな人に効く本が、エッセンシャリズム。"
+   },
+   "en": {
+    "text": "In Essentialism, Greg McKeown\nhas a simple fix.",
+    "hl": "Essentialism"
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "90点",
+    "big_en": "90%",
+    "sub": "THE 90 PERCENT RULE"
+   },
+   "ja": {
+    "text": "迷ったら、100点満点で\n点数をつける。",
+    "hl": "点数をつける",
+    "say": "迷ったら、ひゃくてんまんてんで、点数をつける。"
+   },
+   "en": {
+    "text": "Not sure? Score it\nfrom 0 to 100.",
+    "hl": "Score it"
+   }
+  },
+  {
+   "scene": "bars",
+   "args": {
+    "values": [
+     65,
+     80,
+     95
+    ],
+    "labels": [
+     "65",
+     "80",
+     "95"
+    ],
+    "hl": 2,
+    "label": "ONLY 90+ COUNTS"
+   },
+   "ja": {
+    "text": "90点より下は、\n全部0点と同じにする。",
+    "hl": "0点と同じ",
+    "say": "九十点より下は、全部、ゼロ点と同じにする。"
+   },
+   "en": {
+    "text": "Anything under 90\ncounts as a zero.",
+    "hl": "a zero"
+   }
+  },
+  {
+   "scene": "split",
+   "args": {
+    "left": "65点の用事",
+    "right": "95点の用事",
+    "left_en": "A 65",
+    "right_en": "A 95",
+    "left_pose": "slump",
+    "right_pose": "cheer"
+   },
+   "ja": {
+    "text": "65点の用事を断るから、\n95点に本気を出せる。",
+    "hl": "95点に本気",
+    "say": "六十五点の用事を断るから、九十五点に、本気を出せる。"
+   },
+   "en": {
+    "text": "Say no to the 65s, and you can\ngo all in on the 95s.",
+    "hl": "all in"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "今日の用事を書く",
+     "点数をつける",
+     "90点以上だけ残す"
+    ],
+    "items_en": [
+     "Write today's tasks",
+     "Give each a score",
+     "Keep only the 90s"
+    ]
+   },
+   "ja": {
+    "text": "今日のToDoにも使える。\n点数をつけて、上だけ残す。",
+    "hl": "上だけ残す",
+    "say": "今日のトゥドゥーにも使える。点数をつけて、上だけ残す。"
+   },
+   "en": {
+    "text": "Try it on today's to-dos.\nScore them, keep the top ones.",
+    "hl": "keep the top ones"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホを開いた瞬間、\n30点の動画に時間が消える。",
+    "hl": "30点の動画",
+    "say": "でも、スマホを開いた瞬間、三十点の動画に、時間が消える。"
+   },
+   "en": {
+    "text": "But open your phone, and a\n30-point video eats your evening.",
+    "hl": "30-point video"
+   }
+  },
+  {
+   "scene": "target",
+   "args": {
+    "label": "LESS, BUT BETTER"
+   },
+   "ja": {
+    "text": "減らすのは、サボりじゃない。\n大事なものを選ぶこと。",
+    "hl": "大事なものを選ぶ"
+   },
+   "en": {
+    "text": "Doing less isn't lazy.\nIt's choosing what matters.",
+    "hl": "choosing what matters"
+   }
+  }
+ ]
+}
