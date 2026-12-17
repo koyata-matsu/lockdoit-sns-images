@@ -927,6 +927,42 @@
         "slot": null
       },
       "created": "2026-12-16T18:55:16+09:00"
+    },
+    {
+      "id": "a048",
+      "theme": "ToDo・やることの整理",
+      "title_ja": "忘れ物は「家を出る前の表」で防ぐ（手術チェックリストの研究）",
+      "title_en": "Checklists beat memory (the surgery checklist study)",
+      "ending": "C",
+      "ja": {
+        "file": "videos/auto/out/a048_ja.mp4",
+        "status": "review",
+        "slot": null
+      },
+      "en": {
+        "file": "videos/auto/out/a048_en.mp4",
+        "status": "review",
+        "slot": null
+      },
+      "created": "2026-12-17T18:52:59+09:00"
+    },
+    {
+      "id": "a049",
+      "theme": "自己効力感",
+      "title_ja": "うまくいった自分より「やってる自分」を想像する（Pham & Taylorの実験）",
+      "title_en": "Picture the process, not just the win (Pham & Taylor)",
+      "ending": "A",
+      "ja": {
+        "file": "videos/auto/out/a049_ja.mp4",
+        "status": "review",
+        "slot": null
+      },
+      "en": {
+        "file": "videos/auto/out/a049_en.mp4",
+        "status": "review",
+        "slot": null
+      },
+      "created": "2026-12-17T18:52:59+09:00"
     }
   ]
 }

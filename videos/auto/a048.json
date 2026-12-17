@@ -1,0 +1,39 @@
+{
+ "id": "a048",
+ "theme": "ToDo・やることの整理",
+ "ending": "C",
+ "hud": {"ja": "CHECKLIST", "en": "CHECKLIST"},
+ "caption": {
+  "ja": "「あ、忘れてた」が多い人へ📝 世界8つの病院で手術に19項目のチェックリストを取り入れたら、手術後の死亡率が1.5%から0.8%に下がったという研究がある（Haynesら, 2009）。プロでも、記憶だけに頼らない。まずは「家を出る前の表」を1つ作ってみて。保存して今夜作ってみて📌 App Storeで「Lock Do it」🔍 #ToDoリスト #忘れ物防止 #仕事術 #LockDoit VOICEVOX:青山龍星",
+  "en": "Always forgetting something? 📝 When eight hospitals around the world started using a 19-item surgery checklist, deaths after surgery went from 1.5% to 0.8% (Haynes et al., 2009). Even pros don't rely on memory alone. Start with one list for leaving home. Save this and make yours tonight 📌 Search \"Lock Do it\" on the App Store 🔍 #checklist #todolist #productivity #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "think", "to": "slump", "cloud": "あ、忘れてた", "cloud_en": "Oh no, I forgot"},
+   "ja": {"text": "「あ、忘れてた」は、\n記憶力のせいじゃない。", "hl": "記憶力のせいじゃない", "say": "あ、忘れてた、は、記憶力のせいじゃない。"},
+   "en": {"text": "\"Oh no, I forgot\" isn't\na memory problem.", "hl": "isn't"}},
+  {"scene": "title", "args": {"big": "19", "sub": "ITEMS / 8 HOSPITALS"},
+   "ja": {"text": "世界8つの病院が、手術で\n19項目の確認表を使った。", "hl": "19項目の確認表", "say": "世界やっつの病院が、手術で、じゅうきゅう項目の確認ひょうを使った。"},
+   "en": {"text": "Eight hospitals tried a\n19-item checklist in surgery.", "hl": "19-item checklist"}},
+  {"scene": "bars", "args": {"values": [1.5, 0.8], "labels": ["1.5%", "0.8%"], "hl": 1, "label": "BEFORE / AFTER"},
+   "ja": {"text": "すると、手術後の死亡率が\n1.5%から0.8%に下がった。", "hl": "0.8%", "say": "すると、手術後の死亡率が、いってんごパーセントから、れいてんはちパーセントに下がった。"},
+   "en": {"text": "Deaths after surgery went\nfrom 1.5% to 0.8%.", "hl": "0.8%"}},
+  {"scene": "bulb", "args": {"label": "EVEN PROS SKIP STEPS"},
+   "ja": {"text": "プロでも、慣れた作業ほど\nうっかり抜けることがある。", "hl": "うっかり抜ける"},
+   "en": {"text": "Even pros skip a step\nwhen the work feels routine.", "hl": "skip a step"}},
+  {"scene": "split", "args": {"left": "頭で覚える", "right": "表を見る", "left_en": "REMEMBER IT", "right_en": "READ IT", "left_pose": "think", "right_pose": "cheer"},
+   "ja": {"text": "だから、毎回やることは\n覚えずに、書き出しておく。", "hl": "書き出しておく"},
+   "en": {"text": "So if you do it every time,\nwrite it down once.", "hl": "write it down"}},
+  {"scene": "checklist", "args": {"items": ["財布とカギ", "充電器", "今日出す書類"], "items_en": ["Wallet and keys", "Charger", "Today's papers"]},
+   "ja": {"text": "まずは1つだけ。\n「家を出る前の表」を作る。", "hl": "家を出る前の表", "say": "まずはひとつだけ。家を出る前の、ひょうを作る。"},
+   "en": {"text": "Start with just one:\na list for leaving home.", "hl": "leaving home"}},
+  {"scene": "target", "args": {"label": "KEEP IT SHORT"},
+   "ja": {"text": "短くていい。\n抜けたら困ることだけ書く。", "hl": "抜けたら困ることだけ"},
+   "en": {"text": "Keep it short. Only list\nwhat really hurts to miss.", "hl": "Keep it short"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開いた瞬間、\n何をするか忘れてしまう。", "hl": "忘れてしまう"},
+   "en": {"text": "But open your phone, and you\nforget what you came to do.", "hl": "forget"}},
+  {"scene": "person", "args": {"pose": "stand", "to": "cheer", "hero": true},
+   "ja": {"text": "全部覚えなくていい。\n見れば、ちゃんとできる。", "hl": "ちゃんとできる"},
+   "en": {"text": "You don't have to remember it all.\nJust look, and do it.", "hl": "Just look"}}
+ ]
+}

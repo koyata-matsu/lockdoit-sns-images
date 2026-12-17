@@ -1,0 +1,39 @@
+{
+ "id": "a049",
+ "theme": "自己効力感",
+ "ending": "A",
+ "hud": {"ja": "PICTURE THE PROCESS", "en": "PICTURE THE PROCESS"},
+ "caption": {
+  "ja": "うまくいった自分より、「やってる自分」を想像してみて💭 大学生101人の実験（Pham & Taylor, 1999）では、試験前に「勉強する自分」を毎日5分想像した人のほうが、「いい点を取る自分」だけを想像した人より点数が高かった（平均 約81点と約73点）。いつ・どこで・何からやるかまで思い浮かべるのがコツ。保存して今夜5分やってみて📌 App Storeで「Lock Do it」🔍 #自己効力感 #勉強法 #イメトレ #LockDoit VOICEVOX:青山龍星",
+  "en": "Don't just picture winning. Picture doing the work 💭 In a study of 101 college students (Pham & Taylor, 1999), those who spent 5 minutes a day picturing themselves studying scored higher than those who only pictured a good grade (about 81 vs 73). Picture when, where, and what comes first. Save this and try it tonight 📌 Search \"Lock Do it\" on the App Store 🔍 #selfefficacy #studytips #visualization #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "think", "cloud": "合格した！", "cloud_en": "I passed!"},
+   "ja": {"text": "うまくいった自分を想像する。\nそれだけだと、逆効果かも。", "hl": "逆効果かも"},
+   "en": {"text": "Only picturing your success?\nIt might backfire.", "hl": "backfire"}},
+  {"scene": "title", "args": {"big": "101人", "big_en": "101", "sub": "COLLEGE STUDENTS"},
+   "ja": {"text": "大学生101人に、試験前の\n想像のしかたを変えてもらった。", "hl": "想像のしかた", "say": "大学生ひゃくいちにんに、試験前の、想像のしかたを変えてもらった。"},
+   "en": {"text": "Before an exam, 101 students\ntried picturing different things.", "hl": "101 students"}},
+  {"scene": "split", "args": {"left": "いい点を取る", "right": "勉強する", "left_en": "GOOD GRADE", "right_en": "STUDYING", "left_pose": "cheer", "right_pose": "sit"},
+   "ja": {"text": "「いい点を取る自分」か、\n「勉強している自分」か。", "hl": "勉強している自分", "say": "いい点を取る自分か、勉強している自分か。"},
+   "en": {"text": "Some pictured a good grade.\nSome pictured studying.", "hl": "studying"}},
+  {"scene": "clock", "args": {"spin": 1, "label": "5 MIN / DAY"},
+   "ja": {"text": "やるのは、\n1日たった5分。", "hl": "たった5分", "say": "やるのは、いちにちたったごふん。"},
+   "en": {"text": "It took just\n5 minutes a day.", "hl": "5 minutes"}},
+  {"scene": "bars", "args": {"values": [73, 81], "labels": ["GRADE: 73", "STUDY: 81"], "hl": 1, "label": "EXAM SCORE"},
+   "ja": {"text": "点数が高かったのは、\n「勉強している自分」のほう。", "hl": "勉強している自分", "say": "点数が高かったのは、勉強している自分、のほう。"},
+   "en": {"text": "The ones who pictured\nstudying scored higher.", "hl": "scored higher"}},
+  {"scene": "bulb", "args": {"label": "LESS WORRY, BETTER PLAN"},
+   "ja": {"text": "段取りが見えると不安が減り、\n「できそう」に変わる。", "hl": "できそう", "say": "だんどりが見えると不安が減り、できそう、に変わる。"},
+   "en": {"text": "When you can see the steps,\nit feels doable.", "hl": "doable"}},
+  {"scene": "checklist", "args": {"items": ["いつ：夜8時に", "どこで：机で", "何から：1問だけ"], "items_en": ["When: 8 PM", "Where: at my desk", "First: one question"]},
+   "ja": {"text": "思い浮かべるのは3つ。\nいつ、どこで、何からやるか。", "hl": "いつ、どこで、何から", "say": "思い浮かべるのはみっつ。いつ、どこで、なにからやるか。"},
+   "en": {"text": "Picture three things:\nwhen, where, and what's first.", "hl": "three things"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開いた瞬間、\nその段取りは消えてしまう。", "hl": "消えてしまう", "say": "でもスマホを開いた瞬間、そのだんどりは消えてしまう。"},
+   "en": {"text": "But open your phone,\nand that plan disappears.", "hl": "disappears"}},
+  {"scene": "stairs", "args": {"steps": 4, "label": "SEE THE STEPS"},
+   "ja": {"text": "ゴールより、次の一歩を。\n自信はそこから育つ。", "hl": "次の一歩", "say": "ゴールより、つぎのいっぽを。自信はそこから育つ。"},
+   "en": {"text": "Picture the next step.\nConfidence grows from there.", "hl": "next step"}}
+ ]
+}
