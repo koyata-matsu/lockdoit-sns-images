@@ -1,0 +1,39 @@
+{
+ "id": "a051",
+ "theme": "本の内容",
+ "ending": "C",
+ "hud": {"ja": "NEVER MISS TWICE", "en": "NEVER MISS TWICE"},
+ "caption": {
+  "ja": "習慣が1日途切れても大丈夫🙆 『Atomic Habits』（James Clear）のルールは「2回続けて休まない」。研究（Lally et al., 2010）でも、1日休んでも習慣づくりにはほぼ影響がなかった。休んだ次の日は、腕立て1回・本1ページでもOK。保存して、休んだ日に見返して📌 App Storeで「Lock Do it」🔍 #習慣化 #AtomicHabits #自己啓発 #LockDoit VOICEVOX:青山龍星",
+  "en": "Missed a day? Your habit isn't ruined 🙆 James Clear's rule from Atomic Habits: never miss twice. Research (Lally et al., 2010) found one missed day barely affected habit building. The day after a miss, do one push-up or one page. Save this for your off days 📌 Search \"Lock Do it\" on the App Store 🔍 #habits #atomichabits #selfimprovement #lockdoit"
+ },
+ "lines": [
+  {"scene": "chain", "args": {"n": 14, "miss": 9, "label": "1 DAY MISSED"},
+   "ja": {"text": "習慣が1日途切れた。\nそこで全部やめていませんか？", "hl": "全部やめて", "say": "習慣がいちにち途切れた。そこで全部やめていませんか？"},
+   "en": {"text": "You missed one day.\nSo you quit the whole habit?", "hl": "quit"}},
+  {"scene": "book", "args": {"title": "Atomic Habits", "author": "James Clear"},
+   "ja": {"text": "『Atomic Habits』の著者、\nJames Clearはこう言う。", "hl": "Atomic Habits", "say": "アトミック・ハビッツの著者、ジェームズ・クリアーは、こう言う。"},
+   "en": {"text": "James Clear, author of\nAtomic Habits, says this:", "hl": "Atomic Habits"}},
+  {"scene": "title", "args": {"big": "2回続けない", "big_en": "NEVER MISS TWICE", "sub": "JAMES CLEAR"},
+   "ja": {"text": "「1回休むのはいい。\nでも2回続けて休まない」", "hl": "2回続けて休まない", "say": "いっかい休むのはいい。でも、にかい続けて休まない。"},
+   "en": {"text": "\"Missing once is an accident.\nNever miss twice.\"", "hl": "Never miss twice"}},
+  {"scene": "stairs", "args": {"steps": 6, "label": "LALLY ET AL., 2010"},
+   "ja": {"text": "研究でも、1日休んでも\n習慣づくりにほぼ影響はなかった。", "hl": "ほぼ影響はなかった", "say": "研究でも、いちにち休んでも、習慣づくりにほぼ影響はなかった。"},
+   "en": {"text": "Research agrees: one missed day\nbarely affects a habit.", "hl": "barely affects"}},
+  {"scene": "boulder", "args": {"split": false, "label": "MISS TWICE"},
+   "ja": {"text": "こわいのは2回目。\n休むのが「新しい習慣」になる。", "hl": "新しい習慣", "say": "こわいのはにかいめ。休むのが、新しい習慣になる。"},
+   "en": {"text": "The danger is the second miss.\nSkipping becomes the habit.", "hl": "Skipping becomes the habit"}},
+  {"scene": "person", "args": {"pose": "slump", "to": "stand", "cloud": "1分だけやる", "cloud_en": "Just 1 minute"},
+   "ja": {"text": "だから休んだ次の日は、\n小さくてもいいから必ずやる。", "hl": "必ずやる"},
+   "en": {"text": "So the day after a miss,\ndo it, even if it's tiny.", "hl": "even if it's tiny"}},
+  {"scene": "checklist", "args": {"items": ["腕立て1回", "本を1ページ", "単語を1つ"], "items_en": ["1 push-up", "1 page", "1 new word"]},
+   "ja": {"text": "腕立て1回、本1ページ。\nゼロにしなければ続いている。", "hl": "ゼロにしなければ", "say": "腕立ていっかい、本いちページ。ゼロにしなければ、続いている。"},
+   "en": {"text": "One push-up. One page.\nAnything but zero counts.", "hl": "Anything but zero"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開いた瞬間、\nその「1回」が消えてしまう。", "hl": "消えてしまう", "say": "でもスマホを開いた瞬間、そのいっかいが、消えてしまう。"},
+   "en": {"text": "But open your phone,\nand that one rep never happens.", "hl": "never happens"}},
+  {"scene": "target", "args": {"label": "NEVER MISS TWICE"},
+   "ja": {"text": "完璧じゃなくていい。\n2回続けなければ大丈夫。", "hl": "2回続けなければ", "say": "完璧じゃなくていい。にかい続けなければ、大丈夫。"},
+   "en": {"text": "You don't need perfect.\nJust never miss twice.", "hl": "never miss twice"}}
+ ]
+}

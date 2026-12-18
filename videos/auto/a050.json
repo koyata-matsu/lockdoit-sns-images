@@ -1,0 +1,39 @@
+{
+ "id": "a050",
+ "theme": "行動・先延ばし",
+ "ending": "B",
+ "hud": {"ja": "SELF-FORGIVENESS", "en": "SELF-FORGIVENESS"},
+ "caption": {
+  "ja": "先延ばしした自分、責めてない？🙅 大学1年生を2回の試験で調べた研究（Wohl, Pychyl & Bennett, 2010）では、1回目で先延ばしした自分を許せた人ほど、2回目の試験前の先延ばしが少なかった。「誰にでもある」→次にやる時間を決める→1分だけやる。保存して、次に先延ばししたとき思い出して📌 App Storeで「Lock Do it」🔍 #先延ばし #セルフコンパッション #勉強法 #LockDoit VOICEVOX:青山龍星",
+  "en": "Stop beating yourself up for procrastinating 🙅 In a study of first-year students across two exams (Wohl, Pychyl & Bennett, 2010), those who forgave themselves for procrastinating on the first exam procrastinated less before the second. Say \"it happens\", pick a time to restart, do one minute. Save this for next time 📌 Search \"Lock Do it\" on the App Store 🔍 #procrastination #selfcompassion #studytips #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "slump", "cloud": "またやってしまった…", "cloud_en": "Not again..."},
+   "ja": {"text": "先延ばしした自分を責めるほど、\n次もまた先延ばししやすい。", "hl": "次もまた"},
+   "en": {"text": "The more you beat yourself up,\nthe more you procrastinate.", "hl": "procrastinate"}},
+  {"scene": "title", "args": {"big": "2回の試験", "big_en": "2 EXAMS", "sub": "WOHL ET AL., 2010"},
+   "ja": {"text": "大学1年生の、2回の試験で\n先延ばしを調べた研究がある。", "hl": "2回の試験", "say": "大学いちねんせいの、にかいの試験で、先延ばしを調べた研究がある。"},
+   "en": {"text": "A study tracked first-year\nstudents across two exams.", "hl": "two exams"}},
+  {"scene": "split", "args": {"left": "責めた", "right": "許した", "left_en": "BLAMED", "right_en": "FORGAVE", "left_pose": "slump", "right_pose": "stand"},
+   "ja": {"text": "1回目で先延ばししたあと、\n自分を許せた人ほど…", "hl": "自分を許せた", "say": "いっかいめで先延ばししたあと、自分を許せた人ほど。"},
+   "en": {"text": "Those who forgave themselves\nafter the first one...", "hl": "forgave themselves"}},
+  {"scene": "door", "args": {"label": "NEXT EXAM"},
+   "ja": {"text": "2回目の試験では、\n先延ばしが少なかった。", "hl": "少なかった", "say": "にかいめの試験では、先延ばしが少なかった。"},
+   "en": {"text": "procrastinated less\nbefore the second exam.", "hl": "less"}},
+  {"scene": "bulb", "args": {"label": "GUILT → AVOID"},
+   "ja": {"text": "責めると嫌な気分が残り、\nその課題から逃げたくなるから。", "hl": "逃げたくなる"},
+   "en": {"text": "Guilt makes the task feel bad,\nso you avoid it even more.", "hl": "avoid it"}},
+  {"scene": "person", "args": {"pose": "think", "to": "stand", "cloud": "誰にでもある", "cloud_en": "It happens."},
+   "ja": {"text": "先延ばししたら、まず\n「誰にでもある」と言う。", "hl": "誰にでもある", "say": "先延ばししたら、まず、誰にでもある、と言う。"},
+   "en": {"text": "So first, tell yourself:\n\"It happens to everyone.\"", "hl": "It happens to everyone"}},
+  {"scene": "checklist", "args": {"items": ["誰にでもある", "次は夜8時から", "まず1分だけ"], "items_en": ["It happens", "Next: 8 PM", "Just 1 minute"]},
+   "ja": {"text": "次にやる時間を決めて、\nまず1分だけ手をつける。", "hl": "1分だけ", "say": "次にやる時間を決めて、まずいっぷんだけ手をつける。"},
+   "en": {"text": "Pick a time to restart,\nthen do just one minute.", "hl": "one minute"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開いた瞬間、\nまた次の先延ばしが始まる。", "hl": "次の先延ばし"},
+   "en": {"text": "But open your phone,\nand the next delay begins.", "hl": "next delay"}},
+  {"scene": "stairs", "args": {"steps": 4, "label": "FORGIVE, THEN START"},
+   "ja": {"text": "責めるより、許して次へ。\nそれがいちばんの近道。", "hl": "許して次へ", "say": "責めるより、許してつぎへ。それがいちばんの近道。"},
+   "en": {"text": "Forgive, then move on.\nThat's the fastest way back.", "hl": "move on"}}
+ ]
+}
