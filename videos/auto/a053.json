@@ -1,0 +1,39 @@
+{
+ "id": "a053",
+ "theme": "ToDo・やることの整理",
+ "ending": "B",
+ "hud": {"ja": "PARKINSON'S LAW", "en": "PARKINSON'S LAW"},
+ "caption": {
+  "ja": "時間がある日ほど終わらない…それ「パーキンソンの法則」⏰ 仕事は使える時間いっぱいに膨らむ（C. N. Parkinson, 1955）。ToDoに「終わる時刻」も書く→タイマー→鳴ったら次へ。保存して、明日のToDoで試して📌 App Storeで「Lock Do it」🔍 #ToDoリスト #時間管理 #仕事術 #LockDoit VOICEVOX:青山龍星",
+  "en": "Why free days get nothing done ⏰ Parkinson's Law: work expands to fill the time available (C. N. Parkinson, 1955). Write an end time next to each to-do, set a timer, move on when it rings. Save this for tomorrow's list 📌 Search \"Lock Do it\" on the App Store 🔍 #todolist #timemanagement #productivity #lockdoit"
+ },
+ "lines": [
+  {"scene": "clock", "args": {"spin": 3, "label": "ALL DAY"},
+   "ja": {"text": "時間がたっぷりある日ほど、\nなぜか仕事が終わらない。", "hl": "終わらない"},
+   "en": {"text": "Ever notice that on free days,\nnothing gets finished?", "hl": "nothing gets finished"}},
+  {"scene": "title", "args": {"big": "パーキンソンの法則", "big_en": "PARKINSON'S LAW", "sub": "C. N. PARKINSON, 1955"},
+   "ja": {"text": "仕事は、使える時間いっぱいに\n膨らむ。パーキンソンの法則。", "hl": "パーキンソンの法則", "say": "仕事は、使える時間いっぱいにふくらむ。パーキンソンの法則。"},
+   "en": {"text": "\"Work expands to fill\nthe time available.\"", "hl": "expands"}},
+  {"scene": "person", "args": {"pose": "sit", "to": "think", "cloud": "まだ時間あるし", "cloud_en": "Plenty of time..."},
+   "ja": {"text": "締切が遠いと、迷ったり\n細かく直したりが増えるから。", "hl": "迷ったり"},
+   "en": {"text": "A far-off deadline invites\nextra fussing and second-guessing.", "hl": "fussing"}},
+  {"scene": "checklist", "args": {"items": ["メール 9:30まで", "資料 11:00まで", "買い物 18:00まで"], "items_en": ["Email - by 9:30", "Slides - by 11:00", "Groceries - by 6 PM"]},
+   "ja": {"text": "だからToDoには、やることと\n一緒に「終わる時刻」を書く。", "hl": "終わる時刻", "say": "だからトゥドゥーには、やることと一緒に、終わる時刻を書く。"},
+   "en": {"text": "So next to each to-do,\nwrite an end time.", "hl": "end time"}},
+  {"scene": "target", "args": {"label": "TIMEBOX"},
+   "ja": {"text": "決めた時間だけ使う。\n小さな締切が集中を作る。", "hl": "小さな締切"},
+   "en": {"text": "Give it a fixed box of time.\nA small deadline creates focus.", "hl": "small deadline"}},
+  {"scene": "door", "args": {"label": "NEXT TASK"},
+   "ja": {"text": "タイマーが鳴ったら、\n一度区切って次へ進む。", "hl": "次へ進む"},
+   "en": {"text": "When the timer rings,\nwrap it up and move on.", "hl": "move on"}},
+  {"scene": "boulder", "args": {"pieces": 4, "label": "30 MIN EACH"},
+   "ja": {"text": "大きな仕事も、30分ずつの\n枠に分けると進みやすい。", "hl": "30分ずつ", "say": "大きな仕事も、さんじゅっぷんずつの枠に分けると進みやすい。"},
+   "en": {"text": "Break big work into\n30-minute boxes.", "hl": "30-minute"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開いた瞬間、\n決めた枠がどんどん崩れる。", "hl": "崩れる"},
+   "en": {"text": "But open your phone,\nand those time boxes crumble.", "hl": "crumble"}},
+  {"scene": "person", "args": {"pose": "cheer", "hero": true},
+   "ja": {"text": "時間を決めた人から、\n仕事は終わっていく。", "hl": "時間を決めた"},
+   "en": {"text": "Set the time,\nand the work gets done.", "hl": "gets done"}}
+ ]
+}

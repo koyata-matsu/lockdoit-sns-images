@@ -1,0 +1,167 @@
+{
+ "id": "a052",
+ "theme": "自己啓発",
+ "ending": "A",
+ "hud": {
+  "ja": "AFFECT LABELING",
+  "en": "AFFECT LABELING"
+ },
+ "caption": {
+  "ja": "モヤモヤしたら、気持ちに名前をつけて🏷️ 感情が出た顔の写真を見て「怒り」「恐れ」と言葉を選んだとき、脳の警報役（扁桃体）の反応が弱まった研究（Lieberman et al., 2007）。心の中で「いま焦ってる」と言うだけでOK。保存して、モヤッとしたとき思い出して📌 App Storeで「Lock Do it」🔍 #メンタル #自己啓発 #心理学 #LockDoit VOICEVOX:青山龍星",
+  "en": "Feeling overwhelmed? Name the feeling 🏷️ In a brain-scan study (Lieberman et al., 2007), putting words to emotional faces (\"angry\", \"scared\") calmed the amygdala, the brain's alarm center. Just say \"I'm feeling anxious\" in your head. Save this for your next rough moment 📌 Search \"Lock Do it\" on the App Store 🔍 #mentalhealth #selfimprovement #psychology #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "slump",
+    "cloud": "もうイヤだ…",
+    "cloud_en": "Ugh..."
+   },
+   "ja": {
+    "text": "イライラやモヤモヤ、\n頭の中でぐるぐるしてない？",
+    "hl": "ぐるぐる"
+   },
+   "en": {
+    "text": "Anger or worry\nlooping in your head?",
+    "hl": "looping"
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "言葉にする",
+    "big_en": "NAME IT",
+    "sub": "LIEBERMAN ET AL., 2007"
+   },
+   "ja": {
+    "text": "実は、気持ちに名前をつけると\n心が落ち着きやすい。",
+    "hl": "名前をつける"
+   },
+   "en": {
+    "text": "Naming a feeling\nhelps calm it down.",
+    "hl": "Naming"
+   }
+  },
+  {
+   "scene": "split",
+   "args": {
+    "left": "見るだけ",
+    "right": "言葉にする",
+    "left_en": "JUST LOOK",
+    "right_en": "NAME IT",
+    "left_pose": "slump",
+    "right_pose": "stand"
+   },
+   "ja": {
+    "text": "怒った顔の写真に\n「怒り」と言葉をつけると…",
+    "hl": "言葉をつける",
+    "say": "怒った顔の写真に、いかり、と言葉をつけると。"
+   },
+   "en": {
+    "text": "In one study, labeling an angry\nface with the word \"angry\"...",
+    "hl": "labeling"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "slump",
+    "to": "stand"
+   },
+   "ja": {
+    "text": "脳の「警報」の部分の\n反応が弱まった。",
+    "hl": "反応が弱まった",
+    "say": "脳の、警報の部分の、反応が弱まった。"
+   },
+   "en": {
+    "text": "calmed the brain's\nalarm center.",
+    "hl": "calmed"
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {
+    "label": "NAME IT TO TAME IT"
+   },
+   "ja": {
+    "text": "気持ちを外から見る形になり、\n少し冷静になれるから。",
+    "hl": "冷静"
+   },
+   "en": {
+    "text": "Naming it lets you step back\nand see it from outside.",
+    "hl": "step back"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "think",
+    "to": "stand",
+    "cloud": "いま、焦ってる",
+    "cloud_en": "I'm anxious."
+   },
+   "ja": {
+    "text": "モヤッとしたら、心の中で\n「いま焦ってる」と言う。",
+    "hl": "いま焦ってる",
+    "say": "モヤッとしたら、心の中で、いまあせってる、と言う。"
+   },
+   "en": {
+    "text": "When it hits, say in your head:\n\"I'm feeling anxious.\"",
+    "hl": "I'm feeling anxious"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "焦り",
+     "不安",
+     "イライラ"
+    ],
+    "items_en": [
+     "Anxious",
+     "Worried",
+     "Irritated"
+    ]
+   },
+   "ja": {
+    "text": "「焦り」「不安」「イライラ」、\n短い言葉で書いてもいい。",
+    "hl": "短い言葉",
+    "say": "あせり、不安、イライラ。短い言葉で書いてもいい。"
+   },
+   "en": {
+    "text": "Or jot it down in one word:\nanxious, worried, irritated.",
+    "hl": "one word"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホを開くと、気持ちに\n向き合う前に流されてしまう。",
+    "hl": "流されて"
+   },
+   "en": {
+    "text": "But open your phone, and the\nfeeling just gets buried.",
+    "hl": "buried"
+   }
+  },
+  {
+   "scene": "stairs",
+   "args": {
+    "steps": 4,
+    "label": "NAME IT, THEN ACT"
+   },
+   "ja": {
+    "text": "気持ちに名前をつけたら、\n次の一歩はもう軽い。",
+    "hl": "名前をつけたら",
+    "say": "気持ちに名前をつけたら、次のいっぽはもう軽い。"
+   },
+   "en": {
+    "text": "Name the feeling,\nand the next step gets lighter.",
+    "hl": "lighter"
+   }
+  }
+ ]
+}
