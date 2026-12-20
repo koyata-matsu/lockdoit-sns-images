@@ -1035,6 +1035,42 @@
     "slot": null
    },
    "created": "2026-12-19T18:50:42+09:00"
+  },
+  {
+   "id": "a054",
+   "theme": "自己効力感",
+   "title_ja": "「できない」より「しない」と言う（Patrick & Hagtvedtの研究）",
+   "title_en": "Say \"I don't,\" not \"I can't\" (Patrick & Hagtvedt)",
+   "ending": "C",
+   "ja": {
+    "file": "videos/auto/out/a054_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a054_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-20T18:53:24+09:00"
+  },
+  {
+   "id": "a055",
+   "theme": "行動・先延ばし",
+   "title_ja": "始める日は自分で作れる（フレッシュスタート効果）",
+   "title_en": "Make your own fresh start (Fresh Start Effect)",
+   "ending": "A",
+   "ja": {
+    "file": "videos/auto/out/a055_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a055_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-20T18:53:24+09:00"
   }
  ]
 }

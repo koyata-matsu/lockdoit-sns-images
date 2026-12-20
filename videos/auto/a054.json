@@ -1,0 +1,39 @@
+{
+ "id": "a054",
+ "theme": "自己効力感",
+ "ending": "C",
+ "hud": {"ja": "I DON'T vs I CAN'T", "en": "I DON'T vs I CAN'T"},
+ "caption": {
+  "ja": "「我慢しなきゃ」ほど負けちゃう…言い方を「できない」→「しない」に変えるだけで誘惑に強くなる（Patrick & Hagtvedt, 2012）🙅 「しない」は自分で選んでる言葉。自分のルールを「〜しない」で言ってみよう。保存して、今夜から試して📌 App Storeで「Lock Do it」🔍 #自己肯定感 #習慣化 #スマホ断ち #LockDoit VOICEVOX:青山龍星",
+  "en": "Trying hard not to check your phone? Change one word 🙅 Say \"I don't\" instead of \"I can't\" — research found it helps people resist temptation (Patrick & Hagtvedt, 2012). \"I don't\" means you're choosing. Save this and try it tonight 📌 Search \"Lock Do it\" on the App Store 🔍 #selfcontrol #habits #digitaldetox #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "phone", "to": "slump", "cloud": "見ちゃダメ…", "cloud_en": "Don't look..."},
+   "ja": {"text": "「スマホ見ちゃダメ」と思うほど、\nつい見てしまう。", "hl": "つい見てしまう"},
+   "en": {"text": "The harder you try not to\ncheck your phone, the more you do.", "hl": "the more you do"}},
+  {"scene": "title", "args": {"big": "できない→しない", "big_en": "I CAN'T → I DON'T", "sub": "PATRICK & HAGTVEDT, 2012"},
+   "ja": {"text": "言い方をひとつ変えるだけで、\n誘惑に強くなれます。", "hl": "誘惑に強く"},
+   "en": {"text": "Change one word,\nand temptation loses its grip.", "hl": "loses its grip"}},
+  {"scene": "split", "args": {"left": "できない", "right": "しない", "left_en": "I CAN'T", "right_en": "I DON'T", "left_pose": "slump", "right_pose": "stand"},
+   "ja": {"text": "「できない」は、誰かに\n止められている言い方。", "hl": "止められている"},
+   "en": {"text": "\"I can't\" sounds like\nsomeone is stopping you.", "hl": "stopping you"}},
+  {"scene": "bulb", "args": {"label": "MY CHOICE"},
+   "ja": {"text": "「しない」は、自分で\n選んでいる言い方です。", "hl": "選んでいる"},
+   "en": {"text": "\"I don't\" means\nyou're the one choosing.", "hl": "choosing"}},
+  {"scene": "stairs", "args": {"steps": 5, "label": "STUDY"},
+   "ja": {"text": "研究でも「しない」と言った人の\nほうが、誘惑に負けにくかった。", "hl": "負けにくかった"},
+   "en": {"text": "In studies, people who said\n\"I don't\" resisted better.", "hl": "resisted better"}},
+  {"scene": "checklist", "args": {"tick": false, "items": ["寝る前はスマホを見ない", "朝イチでSNSを開かない", "夜はお菓子を食べない"], "items_en": ["I don't scroll in bed", "I don't open SNS first", "I don't snack at night"]},
+   "ja": {"text": "自分のルールを\n「〜しない」で言ってみる。", "hl": "「〜しない」"},
+   "en": {"text": "Say your rules\nas \"I don't...\"", "hl": "\"I don't...\""}},
+  {"scene": "chain", "args": {"n": 7, "label": "I DON'T"},
+   "ja": {"text": "言うたびに、「自分は\n守れる人」と思えてくる。", "hl": "守れる人", "say": "言うたびに、自分はまもれる人と思えてくる。"},
+   "en": {"text": "Every time you say it,\nyou believe it a little more.", "hl": "believe it"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開いた瞬間、\n決めたルールが溶けていく。", "hl": "溶けていく"},
+   "en": {"text": "But open your phone,\nand your rules melt away.", "hl": "melt away"}},
+  {"scene": "person", "args": {"pose": "cheer", "hero": true},
+   "ja": {"text": "「できない」を「しない」に。\n選ぶ自分が、自信になる。", "hl": "選ぶ自分"},
+   "en": {"text": "Swap \"I can't\" for \"I don't.\"\nChoosing builds confidence.", "hl": "Choosing"}}
+ ]
+}

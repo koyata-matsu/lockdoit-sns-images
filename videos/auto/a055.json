@@ -1,0 +1,39 @@
+{
+ "id": "a055",
+ "theme": "行動・先延ばし",
+ "ending": "A",
+ "hud": {"ja": "FRESH START EFFECT", "en": "FRESH START EFFECT"},
+ "caption": {
+  "ja": "「年が明けたら本気出す」…それ「フレッシュスタート効果」🗓️ 月曜・月初め・誕生日などの区切りのあとは、始める人が増える（Dai, Milkman & Riis, 2014）。でも元日まで待たなくてOK。区切りは自分で作れる。カレンダーに「始める日」を書こう。保存して📌 App Storeで「Lock Do it」🔍 #先延ばし #習慣化 #新年の目標 #LockDoit VOICEVOX:青山龍星",
+  "en": "\"I'll start in the new year\" 🗓️ That's the Fresh Start Effect: after landmarks like Mondays, new months and birthdays, people are more likely to start new goals (Dai, Milkman & Riis, 2014). But you don't have to wait for January — make your own start day. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #procrastination #habits #newyeargoals #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "sit", "to": "phone", "cloud": "年明けから本気出す", "cloud_en": "New year, new me"},
+   "ja": {"text": "「年が明けたら本気出す」。\n言ったこと、ありませんか？", "hl": "年が明けたら", "say": "年が明けたら、本気だす。言ったこと、ありませんか？"},
+   "en": {"text": "\"I'll start in the new year.\"\nSound familiar?", "hl": "new year"}},
+  {"scene": "title", "args": {"big": "フレッシュスタート効果", "big_en": "FRESH START EFFECT", "sub": "DAI, MILKMAN & RIIS, 2014"},
+   "ja": {"text": "区切りの日は、始める力が\n強くなる。フレッシュスタート効果。", "hl": "フレッシュスタート効果"},
+   "en": {"text": "Fresh starts give you\na real push to begin.", "hl": "Fresh starts"}},
+  {"scene": "battery", "args": {"from": 0.2, "to": 0.9, "label": "MONDAY / 1ST / BIRTHDAY"},
+   "ja": {"text": "研究では、月曜や月初め、誕生日の\nあとに、ジムに行く人が増えた。", "hl": "ジムに行く人が増えた", "say": "研究では、月曜や月初め、誕生日のあとに、ジムに行く人が増えた。"},
+   "en": {"text": "Gym visits rise after Mondays,\nnew months and birthdays.", "hl": "Gym visits rise"}},
+  {"scene": "door", "args": {"label": "NEW START"},
+   "ja": {"text": "「ここから新しい自分」と\n区切れるから、動きやすい。", "hl": "動きやすい"},
+   "en": {"text": "A landmark draws a line:\nold me, new me. Easier to start.", "hl": "Easier to start"}},
+  {"scene": "person", "args": {"pose": "think", "cloud": "1月まで待つ？", "cloud_en": "Wait till January?"},
+   "ja": {"text": "でも、元日まで待つ必要はない。\n区切りは自分で作れる。", "hl": "自分で作れる", "say": "でも、がんじつまで待つ必要はない。区切りは、自分で作れる。"},
+   "en": {"text": "But no need to wait for January.\nYou can make your own.", "hl": "make your own"}},
+  {"scene": "checklist", "args": {"tick": false, "items": ["次の月曜の朝", "来月の1日", "部屋を片づけた日"], "items_en": ["Next Monday morning", "The 1st of the month", "The day you tidy up"]},
+   "ja": {"text": "次の月曜、来月の1日。\nカレンダーに「始める日」を書く。", "hl": "始める日", "say": "次の月曜、来月のついたち。カレンダーに、始める日を書く。"},
+   "en": {"text": "Next Monday, or the 1st:\ncircle your \"start day.\"", "hl": "start day"}},
+  {"scene": "stairs", "args": {"steps": 4, "label": "DAY 1"},
+   "ja": {"text": "その日にやる、小さな一歩も\n先に決めておく。", "hl": "小さな一歩"},
+   "en": {"text": "And decide one small step\nfor that day, in advance.", "hl": "small step"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開いた瞬間、\n新しいスタートが流されていく。", "hl": "流されていく"},
+   "en": {"text": "But open your phone,\nand your fresh start drifts away.", "hl": "drifts away"}},
+  {"scene": "person", "args": {"pose": "cheer", "hero": true},
+   "ja": {"text": "始める日は、自分で決めていい。\n今日からでも。", "hl": "自分で決めていい"},
+   "en": {"text": "You choose your start day.\nEven today.", "hl": "Even today"}}
+ ]
+}
