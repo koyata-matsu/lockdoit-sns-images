@@ -1071,6 +1071,42 @@
     "slot": null
    },
    "created": "2026-12-20T18:53:24+09:00"
+  },
+  {
+   "id": "a056",
+   "theme": "本の内容",
+   "title_ja": "『Deep Work』1日の終わりに「終わりの儀式」（シャットダウン・リチュアル）",
+   "title_en": "Deep Work: end your day with a shutdown ritual",
+   "ending": "B",
+   "ja": {
+    "file": "videos/auto/out/a056_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a056_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-21T18:52:34+09:00"
+  },
+  {
+   "id": "a057",
+   "theme": "自己啓発",
+   "title_ja": "1日は「終わり方」で決まる（ピーク・エンドの法則）",
+   "title_en": "The Peak-End Rule: end your day well",
+   "ending": "C",
+   "ja": {
+    "file": "videos/auto/out/a057_ja.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "en": {
+    "file": "videos/auto/out/a057_en.mp4",
+    "status": "review",
+    "slot": null
+   },
+   "created": "2026-12-21T18:52:34+09:00"
   }
  ]
 }

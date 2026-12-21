@@ -1,0 +1,39 @@
+{
+ "id": "a056",
+ "theme": "本の内容",
+ "ending": "B",
+ "hud": {"ja": "SHUTDOWN RITUAL", "en": "SHUTDOWN RITUAL"},
+ "caption": {
+  "ja": "仕事が終わっても頭が仕事のまま…それ『Deep Work』（Cal Newport）の「終わりの儀式」で区切れる🧠 残りのToDoを見て、明日やることを書いて、「今日はおしまい」と言う。やり残しは「次にいつやるか」を決めると頭から離れやすい（Masicampo & Baumeister, 2011）。保存して今夜やってみて📌 App Storeで「Lock Do it」🔍 #DeepWork #読書 #集中力 #LockDoit VOICEVOX:青山龍星",
+  "en": "Work's over but your brain won't switch off? 🧠 Cal Newport (Deep Work) ends every day with a shutdown ritual: review open to-dos, plan tomorrow, then say \"Shutdown complete.\" Deciding when you'll finish unfinished tasks helps your mind let go (Masicampo & Baumeister, 2011). Save this and try it tonight 📌 Search \"Lock Do it\" on the App Store 🔍 #deepwork #booktok #focus #lockdoit"
+ },
+ "lines": [
+  {"scene": "person", "args": {"pose": "slump", "to": "think", "cloud": "あのメール返したっけ…", "cloud_en": "Did I reply to that email?"},
+   "ja": {"text": "仕事が終わったのに、\n頭の中はまだ仕事のまま。", "hl": "頭の中はまだ仕事"},
+   "en": {"text": "Work's over,\nbut your mind is still at work.", "hl": "still at work"}},
+  {"scene": "book", "args": {"title": "DEEP WORK", "author": "CAL NEWPORT"},
+   "ja": {"text": "『Deep Work』の著者は、\n毎日「終わりの儀式」をする。", "hl": "終わりの儀式", "say": "ディープワークの著者、カル・ニューポートは、毎日、終わりの儀式をする。"},
+   "en": {"text": "Cal Newport, author of Deep Work,\nends every day with a ritual.", "hl": "ritual"}},
+  {"scene": "clock", "args": {"spin": 3, "label": "UNFINISHED"},
+   "ja": {"text": "やりかけの仕事は、終わるまで\n頭に残り続ける。", "hl": "頭に残り続ける"},
+   "en": {"text": "Unfinished tasks keep\nlooping in your head.", "hl": "looping"}},
+  {"scene": "bulb", "args": {},
+   "ja": {"text": "でも「次にいつやるか」を決めると、\n頭から離れやすくなる。", "hl": "頭から離れやすくなる"},
+   "en": {"text": "But deciding when you'll do them\nhelps your mind let go.", "hl": "let go"}},
+  {"scene": "checklist", "args": {"items": ["残りのToDoを見る", "明日やることを書く", "予定を確かめる"], "items_en": ["Review open to-dos", "Plan tomorrow", "Check your calendar"]},
+   "ja": {"text": "やり方は、残りのToDoを見て、\n明日やることを書き出す。", "hl": "明日やること", "say": "やり方は、残りのトゥドゥーを見て、明日やることを書き出す。"},
+   "en": {"text": "Check your open to-dos,\nand write tomorrow's plan.", "hl": "tomorrow's plan"}},
+  {"scene": "door", "args": {"label": "SHUTDOWN COMPLETE"},
+   "ja": {"text": "最後に「今日はおしまい」と\n声に出して区切る。", "hl": "今日はおしまい"},
+   "en": {"text": "Then say it out loud:\n\"Shutdown complete.\"", "hl": "Shutdown complete"}},
+  {"scene": "battery", "args": {"from": 0.2, "to": 0.9, "label": "RECHARGE"},
+   "ja": {"text": "頭がちゃんと休めるから、\n次の日また集中できる。", "hl": "また集中できる"},
+   "en": {"text": "Your brain gets real rest,\nso you can focus tomorrow.", "hl": "focus tomorrow"}},
+  {"scene": "phone", "args": {},
+   "ja": {"text": "でもスマホを開いた瞬間、\n通知ひとつで頭が引き戻される。", "hl": "引き戻される"},
+   "en": {"text": "But one notification on your phone\npulls you right back in.", "hl": "pulls you right back in"}},
+  {"scene": "person", "args": {"pose": "cheer", "hero": true},
+   "ja": {"text": "1日の終わりに区切りをつける。\nそれが明日の集中をつくる。", "hl": "明日の集中", "say": "いちにちの終わりに区切りをつける。それが、明日の集中をつくる。"},
+   "en": {"text": "End your day on purpose.\nIt builds tomorrow's focus.", "hl": "tomorrow's focus"}}
+ ]
+}

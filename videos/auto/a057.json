@@ -1,0 +1,165 @@
+{
+ "id": "a057",
+ "theme": "自己啓発",
+ "ending": "C",
+ "hud": {
+  "ja": "PEAK-END RULE",
+  "en": "PEAK-END RULE"
+ },
+ "caption": {
+  "ja": "楽しかった日も、最後がイマイチだと「疲れた日」に…それ「ピーク・エンドの法則」🌙 人は山場と最後の印象で思い出を決める（Kahneman）。冷たい水の実験では、長くても最後がマシな方をもう一度選んだ。1日の最後に小さな「よかった」を置こう。保存して今夜から📌 App Storeで「Lock Do it」🔍 #自己啓発 #心理学 #習慣化 #LockDoit VOICEVOX:青山龍星",
+  "en": "A great day can be remembered as a bad one if it ends badly 🌙 That's the Peak-End Rule (Kahneman): we judge experiences by the peak and the end. In a cold-water study, people chose to repeat the longer trial because it ended milder. End your day with one small good thing. Save this 📌 Search \"Lock Do it\" on the App Store 🔍 #selfimprovement #psychology #habits #lockdoit"
+ },
+ "lines": [
+  {
+   "scene": "person",
+   "args": {
+    "pose": "walk",
+    "to": "slump",
+    "cloud": "最後でぐったり…",
+    "cloud_en": "Ruined the ending..."
+   },
+   "ja": {
+    "text": "楽しかった旅行も、帰りの渋滞で\n「疲れた日」になる。",
+    "hl": "疲れた日"
+   },
+   "en": {
+    "text": "A fun trip, then traffic home.\nNow it's \"that tiring day.\"",
+    "hl": "tiring day"
+   }
+  },
+  {
+   "scene": "title",
+   "args": {
+    "big": "ピーク・エンドの法則",
+    "big_en": "PEAK-END RULE",
+    "sub": "DANIEL KAHNEMAN"
+   },
+   "ja": {
+    "text": "人は、いちばんの山場と\n最後の印象で、思い出を決める。",
+    "hl": "最後の印象",
+    "say": "人は、いちばんの山場と、最後の印象で、思い出を決める。"
+   },
+   "en": {
+    "text": "We judge memories by the peak\nand by how they end.",
+    "hl": "how they end"
+   }
+  },
+  {
+   "scene": "bars",
+   "args": {
+    "values": [
+     60,
+     90
+    ],
+    "labels": [
+     "60s",
+     "60s+30s"
+    ],
+    "hl": 1,
+    "label": "WHICH AGAIN?"
+   },
+   "ja": {
+    "text": "冷たい水に手を入れる実験では、\n長くても最後がマシな方を選んだ。",
+    "hl": "最後がマシな方"
+   },
+   "en": {
+    "text": "In a cold-water test, people chose\na longer trial with a milder end.",
+    "hl": "milder end"
+   }
+  },
+  {
+   "scene": "bulb",
+   "args": {},
+   "ja": {
+    "text": "つまり、終わり方しだいで\n1日の思い出は変わる。",
+    "hl": "終わり方しだい",
+    "say": "つまり、終わり方しだいで、いちにちの思い出は変わる。"
+   },
+   "en": {
+    "text": "So how your day ends\nshapes how you remember it.",
+    "hl": "how your day ends"
+   }
+  },
+  {
+   "scene": "checklist",
+   "args": {
+    "items": [
+     "できたことを1つ書く",
+     "机をさっと片づける",
+     "好きな曲を1曲聴く"
+    ],
+    "items_en": [
+     "Write down one win",
+     "Tidy your desk",
+     "Play one favorite song"
+    ]
+   },
+   "ja": {
+    "text": "寝る前に、小さな「よかった」を\n1つ置いてから1日を終える。",
+    "hl": "小さな「よかった」",
+    "say": "寝る前に、小さな、よかったを、ひとつ置いて、いちにちを終える。"
+   },
+   "en": {
+    "text": "Before bed, add one small\n\"good thing\" to end the day.",
+    "hl": "good thing"
+   }
+  },
+  {
+   "scene": "target",
+   "args": {
+    "label": "END STRONG"
+   },
+   "ja": {
+    "text": "勉強や仕事も、最後は\n簡単なタスクで「終わった！」に。",
+    "hl": "終わった！"
+   },
+   "en": {
+    "text": "At work or study, finish on\nan easy task: \"Done!\"",
+    "hl": "Done!"
+   }
+  },
+  {
+   "scene": "stairs",
+   "args": {
+    "steps": 5,
+    "label": "GOOD ENDINGS"
+   },
+   "ja": {
+    "text": "いい終わり方が続くと、\n毎日が「いい日」として残る。",
+    "hl": "いい日"
+   },
+   "en": {
+    "text": "Keep ending well,\nand you'll remember good days.",
+    "hl": "good days"
+   }
+  },
+  {
+   "scene": "phone",
+   "args": {},
+   "ja": {
+    "text": "でもスマホを開いた瞬間、\nダラダラ見て夜が終わっていく。",
+    "hl": "ダラダラ"
+   },
+   "en": {
+    "text": "But open your phone,\nand the night scrolls away.",
+    "hl": "scrolls away"
+   }
+  },
+  {
+   "scene": "person",
+   "args": {
+    "pose": "cheer",
+    "hero": true
+   },
+   "ja": {
+    "text": "今日の終わりを、\n自分の手でいい形にしよう。",
+    "hl": "いい形"
+   },
+   "en": {
+    "text": "Shape the end of today\nwith your own hands.",
+    "hl": "your own hands"
+   }
+  }
+ ]
+}
